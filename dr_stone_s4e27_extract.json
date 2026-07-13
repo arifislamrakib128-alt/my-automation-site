@@ -1,0 +1,3901 @@
+{
+  "created_at_utc": "2026-04-30T17:07:29.768728+00:00",
+  "requested_url": "https://animedekho.app/epi/dr-stone-4x27/",
+  "launch": {
+    "mode": "playwright-fallback-headless",
+    "chrome_path": "C:\\Users\\User\\AppData\\Local\\Google\\Chrome\\Application\\chrome.exe",
+    "user_data_dir": "C:\\Users\\User\\AppData\\Local\\Google\\Chrome\\User Data",
+    "used_profile_dir": "",
+    "profile_search_hint": "Arif Islam",
+    "profile_display_name": "Arif islam",
+    "profile_email": "arifislamrakib128@gmail.com",
+    "cdp_port": null,
+    "spawned_new_chrome_process": false
+  },
+  "launch_error": "Real Arif Islam Chrome profile-e attach kora gelo na. Sob Chrome window bondho kore abar run korun. Normal Chrome khola thakle debug port active hoy na, tai adblock/extension-o dhora pore na.",
+  "unlock": {
+    "attempted_verify": true,
+    "shortlink": "https://animedekho.app/24hr/verify.php?expires=1777572429&token=96b9d2edd5a895ac49ca0ec6272fed764d4c029b4d662ea0528a1a3d36cefc84",
+    "verification_value": "{\"value\":\"animedekho_123\",\"expiry\":1777651631917}",
+    "server_link_count": 11,
+    "data_src_count": 11,
+    "final_url": "https://animedekho.app/epi/dr-stone-4x27/"
+  },
+  "server_options": [
+    {
+      "index": 1,
+      "name": "VidStream",
+      "encoded": "aHR0cHM6Ly9hbmltZWRla2hvLmFwcC9lbWJlZC84NjAzMS80LTI3",
+      "decoded": "https://animedekho.app/embed/86031/4-27",
+      "href": "#!"
+    },
+    {
+      "index": 2,
+      "name": "MyCloud",
+      "encoded": "aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0xMiZ0cmlkPTU2OTU4JnRydHlwZT0y",
+      "decoded": "https://animedekho.app/?trdekho=12&trid=56958&trtype=2",
+      "href": "#!"
+    },
+    {
+      "index": 3,
+      "name": "HydraX",
+      "encoded": "aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0wJnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+      "decoded": "https://animedekho.app/?trdekho=0&trid=56958&trtype=2",
+      "href": "#!"
+    },
+    {
+      "index": 4,
+      "name": "Vidmoly",
+      "encoded": "aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz00JnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+      "decoded": "https://animedekho.app/?trdekho=4&trid=56958&trtype=2",
+      "href": "#!"
+    },
+    {
+      "index": 5,
+      "name": "VidSrc",
+      "encoded": "aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz04JnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+      "decoded": "https://animedekho.app/?trdekho=8&trid=56958&trtype=2",
+      "href": "#!"
+    },
+    {
+      "index": 6,
+      "name": "VidSrc-480p",
+      "encoded": "aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz02JnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+      "decoded": "https://animedekho.app/?trdekho=6&trid=56958&trtype=2",
+      "href": "#!"
+    },
+    {
+      "index": 7,
+      "name": "VidSrc-720p",
+      "encoded": "aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz03JnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+      "decoded": "https://animedekho.app/?trdekho=7&trid=56958&trtype=2",
+      "href": "#!"
+    },
+    {
+      "index": 8,
+      "name": "Omega",
+      "encoded": "aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz01JnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+      "decoded": "https://animedekho.app/?trdekho=5&trid=56958&trtype=2",
+      "href": "#!"
+    },
+    {
+      "index": 9,
+      "name": "MirrorBot",
+      "encoded": "aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0zJnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+      "decoded": "https://animedekho.app/?trdekho=3&trid=56958&trtype=2",
+      "href": "#!"
+    },
+    {
+      "index": 10,
+      "name": "VidCloud",
+      "encoded": "aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0yJnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+      "decoded": "https://animedekho.app/?trdekho=2&trid=56958&trtype=2",
+      "href": "#!"
+    },
+    {
+      "index": 11,
+      "name": "SRuby",
+      "encoded": "aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0xJnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+      "decoded": "https://animedekho.app/?trdekho=1&trid=56958&trtype=2",
+      "href": "#!"
+    }
+  ],
+  "pages": [
+    {
+      "title": "Watch Online Dr. STONE Season 4 Episode 27 in Hindi | AnimeDekho",
+      "url": "https://animedekho.app/epi/dr-stone-4x27/",
+      "frames": [
+        "https://animedekho.app/epi/dr-stone-4x27/",
+        "https://animedekho.app/embed/86031/4-27",
+        "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+      ],
+      "dom_urls": [
+        "https://animedekho.app/wp-content/plugins/search-in-place/css/codepeople_shearch_in_place.min.css?ver=1.5.2",
+        "https://animedekho.app/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.5",
+        "https://animedekho.app/wp-content/themes/toronites/resources/assets/css/pub.min.css?ver=1678090111",
+        "https://animedekho.app/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "https://animedekho.app/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+        "https://animedekho.app/wp-content/plugins/search-in-place/js/codepeople_shearch_in_place.min.js?ver=1.5.2",
+        "https://animedekho.app/wp-json/",
+        "https://animedekho.app/xmlrpc.php?rsd",
+        "https://animedekho.app/wp-content/uploads/2023/02/cropped-favicon-32x32.png",
+        "https://animedekho.app/wp-content/uploads/2023/02/cropped-favicon-192x192.png",
+        "https://animedekho.app/wp-content/uploads/2023/02/cropped-favicon-180x180.png",
+        "https://gmpg.org/xfn/11",
+        "https://www.googletagmanager.com/gtag/js?id=G-EJ4KLKMPZZ",
+        "https://animedekho.app/wp-includes/js/wp-emoji-release.min.js?ver=6.9.4",
+        "https://animedekho.app/category/crunchyroll/",
+        "https://animedekho.app/category/anime/",
+        "https://animedekho.app/category/cartoon/",
+        "https://animedekho.app/serie/",
+        "https://animedekho.app/movies/",
+        "https://animedekho.app/category/hindi-dub/",
+        "https://animedekho.app/category/tamil/",
+        "https://animedekho.app/category/telugu/",
+        "https://hindisubanime.co/",
+        "https://hentaidekho.com/",
+        "https://onepace.co",
+        "https://animedekho.app/",
+        "https://animedekho.app/wp-content/uploads/2023/07/AnimeDekho-Logo-300x-1.png",
+        "https://animedekho.app/home/",
+        "https://animedekho.app/video-playing-error/",
+        "https://animedekho.app",
+        "https://animedekho.app/series",
+        "https://animedekho.app/serie/dr-stone/",
+        "https://animedekho.app/epi/dr-stone-4x27/aHR0cHM6Ly9hbmltZWRla2hvLmFwcC9lbWJlZC84NjAzMS80LTI3",
+        "https://animedekho.app/epi/dr-stone-4x27/aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0xMiZ0cmlkPTU2OTU4JnRydHlwZT0y",
+        "https://animedekho.app/epi/dr-stone-4x27/aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0wJnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+        "https://animedekho.app/epi/dr-stone-4x27/aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz00JnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+        "https://animedekho.app/epi/dr-stone-4x27/aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz04JnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+        "https://animedekho.app/epi/dr-stone-4x27/aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz02JnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+        "https://animedekho.app/epi/dr-stone-4x27/aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz03JnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+        "https://animedekho.app/epi/dr-stone-4x27/aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz01JnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+        "https://animedekho.app/epi/dr-stone-4x27/aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0zJnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+        "https://animedekho.app/epi/dr-stone-4x27/aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0yJnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+        "https://animedekho.app/epi/dr-stone-4x27/aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0xJnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+        "https://animedekho.app/embed/86031/4-27",
+        "https://animedekho.app/epi/dr-stone-4x26/",
+        "https://animedekho.app/epi/dr-stone-4x28/",
+        "https://animedekho.app/download/dl1.php?url=https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz04JnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+        "https://animedekho.app/download/dl1.php?url=https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz02JnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+        "https://animedekho.app/download/dl1.php?url=https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz03JnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+        "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz04JnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+        "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz02JnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+        "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz03JnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+        "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0xMSZ0cmlkPTU2OTU4JnRydHlwZT0y",
+        "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz05JnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+        "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0xMCZ0cmlkPTU2OTU4JnRydHlwZT0y",
+        "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0zJnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+        "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0xMiZ0cmlkPTU2OTU4JnRydHlwZT0y",
+        "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0yJnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+        "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0wJnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+        "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0xJnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+        "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz00JnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+        "https://image.tmdb.org/t/p/w500/2C7lHKeWY7k1qEtTKecUHuqKv1X.jpg",
+        "https://animedekho.app/category/adventure/",
+        "https://animedekho.app/category/comedy/",
+        "https://animedekho.app/category/sci-fi/",
+        "https://animedekho.app/category/shounen/",
+        "https://animedekho.app/category/survival/",
+        "https://animedekho.app/cast_tv/yusuke-kobayashi/",
+        "https://image.tmdb.org/t/p/w92/58EudfXv38HfupYBpfn8txOlZpO.jpg",
+        "https://image.tmdb.org/t/p/w185/jNdIdz4cKsAvxJRh0QWocGaKN66.jpg",
+        "https://animedekho.app/epi/dr-stone-1x1/",
+        "https://image.tmdb.org/t/p/w185/l7BW5GPY9EcnoxBZKHXWZfEKeOA.jpg",
+        "https://animedekho.app/epi/dr-stone-1x2/",
+        "https://image.tmdb.org/t/p/w185/n5lpLE1e4njZIn0d6jmb55OWwKH.jpg",
+        "https://animedekho.app/epi/dr-stone-1x3/",
+        "https://image.tmdb.org/t/p/w185/30pMZkqgpxvpxysB1nlOuKWWTgA.jpg",
+        "https://animedekho.app/epi/dr-stone-1x4/",
+        "https://image.tmdb.org/t/p/w185/mM4UPEQJhUcFp3oTAYgQW90nQDz.jpg",
+        "https://animedekho.app/epi/dr-stone-1x5/",
+        "https://image.tmdb.org/t/p/w185/71MPjVE59eUssTmByfFBYC5p8ad.jpg",
+        "https://animedekho.app/epi/dr-stone-1x6/",
+        "https://image.tmdb.org/t/p/w185/w3Ybj8vPIEViNhvCjqmyGCj67ZT.jpg",
+        "https://animedekho.app/epi/dr-stone-1x7/",
+        "https://image.tmdb.org/t/p/w185/vgeIE6xvK8wTDH345bBsz6eMIOO.jpg",
+        "https://animedekho.app/epi/dr-stone-1x8/",
+        "https://image.tmdb.org/t/p/w185/kVRz1t86UbFH6ILg9Lw9z1sqxL1.jpg",
+        "https://animedekho.app/epi/dr-stone-1x9/",
+        "https://image.tmdb.org/t/p/w185/sxqp8JCFDumCKbyQvX9hgGHqxsN.jpg",
+        "https://animedekho.app/epi/dr-stone-1x10/",
+        "https://image.tmdb.org/t/p/w185/bTpVChtIatCqNywNRdKMo1q612Z.jpg",
+        "https://animedekho.app/epi/dr-stone-1x11/",
+        "https://image.tmdb.org/t/p/w185/yRZzEHHNfA9ZrxzgcxD0TS6ANJ6.jpg",
+        "https://animedekho.app/epi/dr-stone-1x12/",
+        "https://image.tmdb.org/t/p/w185/9gbwAqikwaXPcOUoe9Xbr4WjlJE.jpg",
+        "https://animedekho.app/epi/dr-stone-1x13/",
+        "https://image.tmdb.org/t/p/w185/mtoDxCqcZJGk2tDZZlMQrOLpwaI.jpg",
+        "https://animedekho.app/epi/dr-stone-1x14/",
+        "https://image.tmdb.org/t/p/w185/b4JdwngG7o59Pp3fOXO0oC1vZD3.jpg",
+        "https://animedekho.app/epi/dr-stone-1x15/",
+        "https://image.tmdb.org/t/p/w185/28Yz2QuiXD0Y9QmwnumXx82Xa2t.jpg",
+        "https://animedekho.app/epi/dr-stone-1x16/",
+        "https://image.tmdb.org/t/p/w185/qBxFPTtuh1jIBR9SXHuKeA4Lgxq.jpg",
+        "https://animedekho.app/epi/dr-stone-1x17/",
+        "https://image.tmdb.org/t/p/w185/ojACONcUoDGtDTAGdjeRhyNM38g.jpg",
+        "https://animedekho.app/epi/dr-stone-1x18/",
+        "https://image.tmdb.org/t/p/w185/pflOejXjo7Sv6M30ONwpnR9hAzd.jpg",
+        "https://animedekho.app/epi/dr-stone-1x19/",
+        "https://image.tmdb.org/t/p/w185/r4CvVy6gVY7WBPbZic2IPrV8Wcs.jpg",
+        "https://animedekho.app/epi/dr-stone-1x20/",
+        "https://image.tmdb.org/t/p/w185/vKq2lSipWkHjwz6dtzAKIiZYTya.jpg",
+        "https://animedekho.app/epi/dr-stone-1x21/",
+        "https://image.tmdb.org/t/p/w185/pzYT1Dynwqp99Md54mch3l9HLzE.jpg",
+        "https://animedekho.app/epi/dr-stone-1x22/",
+        "https://image.tmdb.org/t/p/w185/fmsDl2bBSCy6g2WyQ6ecTjkIeOY.jpg",
+        "https://animedekho.app/epi/dr-stone-1x23/",
+        "https://image.tmdb.org/t/p/w185/asefdjjj0dJC5M2CpEPFLEhcCA3.jpg",
+        "https://animedekho.app/epi/dr-stone-1x24/",
+        "https://image.tmdb.org/t/p/w92/a1gQ45ZJELpIpFwOmRC1763rrGb.jpg",
+        "https://image.tmdb.org/t/p/w185/1sRPbZNMdbbWiZ8rjKTsLiNyYVR.jpg",
+        "https://animedekho.app/epi/dr-stone-2x1/",
+        "https://image.tmdb.org/t/p/w185/kyRkW4ICLl1AZwvWk5lo9IAJwQj.jpg",
+        "https://animedekho.app/epi/dr-stone-2x2/",
+        "https://image.tmdb.org/t/p/w185/fOM5gNKdSaFAOtetiZpUUP2ZZaW.jpg",
+        "https://animedekho.app/epi/dr-stone-2x3/",
+        "https://image.tmdb.org/t/p/w185/7W3gH6WhfPED2iCimeI5zOI7yZQ.jpg",
+        "https://animedekho.app/epi/dr-stone-2x4/",
+        "https://image.tmdb.org/t/p/w185/xdDdZDajj5l0o7sOnovnGEi7Sov.jpg",
+        "https://animedekho.app/epi/dr-stone-2x5/",
+        "https://image.tmdb.org/t/p/w185/5wtdap5BlXlgmIIseNTSFFFhgEo.jpg",
+        "https://animedekho.app/epi/dr-stone-2x6/",
+        "https://image.tmdb.org/t/p/w185/dLDk4u9n6aXCmP2TDgS4BodHYRo.jpg",
+        "https://animedekho.app/epi/dr-stone-2x7/",
+        "https://image.tmdb.org/t/p/w185/oZusPVxwvyvnbwfPXQAlWUox8OB.jpg",
+        "https://animedekho.app/epi/dr-stone-2x8/",
+        "https://image.tmdb.org/t/p/w185/1pMkShY92cz8P4nrWAd3MlkKo9V.jpg",
+        "https://animedekho.app/epi/dr-stone-2x9/",
+        "https://image.tmdb.org/t/p/w185/8Na2zGSLtavAygx3MuAeOj651QS.jpg",
+        "https://animedekho.app/epi/dr-stone-2x10/",
+        "https://image.tmdb.org/t/p/w185/1ZAvZGt0teLnh4R0W9yhS3EjwK3.jpg",
+        "https://animedekho.app/epi/dr-stone-2x11/",
+        "https://image.tmdb.org/t/p/w92/rMaKC95DrnJRUGnW3ROTRkgwNST.jpg",
+        "https://image.tmdb.org/t/p/w185/iYLB5J6Z5g4NyHQ9cwmR07B2PtQ.jpg",
+        "https://animedekho.app/epi/dr-stone-3x00/",
+        "https://image.tmdb.org/t/p/w185/x3hrsz8A6WX1crKV5WLiMkvUuvo.jpg",
+        "https://animedekho.app/epi/dr-stone-3x1/",
+        "https://image.tmdb.org/t/p/w185/o15nnT0jmjhMfxLPn00PgkSisR7.jpg",
+        "https://animedekho.app/epi/dr-stone-3x2/",
+        "https://image.tmdb.org/t/p/w185/7uRDjro0Z42MHQFT5AyFaUxvY6M.jpg",
+        "https://animedekho.app/epi/dr-stone-3x3/",
+        "https://image.tmdb.org/t/p/w185/aVA397LlFUhOTIrEt9k3F7OKk6M.jpg",
+        "https://animedekho.app/epi/dr-stone-3x4/",
+        "https://image.tmdb.org/t/p/w185/3IjMInLbkq1mygdPzWSmj6Mrdp8.jpg",
+        "https://animedekho.app/epi/dr-stone-3x5/",
+        "https://image.tmdb.org/t/p/w185/v8hh3pmeXKH4MtPFajLqOQ3Hvqr.jpg",
+        "https://animedekho.app/epi/dr-stone-3x6/",
+        "https://image.tmdb.org/t/p/w185/4fgL5cLY8SqjUOyO3KC1ycPSBaB.jpg",
+        "https://animedekho.app/epi/dr-stone-3x7/",
+        "https://image.tmdb.org/t/p/w185/n1yumf39DunOziTGMZWcCkgkS4b.jpg",
+        "https://animedekho.app/epi/dr-stone-3x8/",
+        "https://image.tmdb.org/t/p/w185/7LhbWIVc3mJf0cjshNwpVWJDLAQ.jpg",
+        "https://animedekho.app/epi/dr-stone-3x9/",
+        "https://image.tmdb.org/t/p/w185/7OeCecH8SqkaKXDV9aS9vyMyKQz.jpg",
+        "https://animedekho.app/epi/dr-stone-3x10/",
+        "https://image.tmdb.org/t/p/w185/b577K4Y15J2zop96edjtQRjeG5S.jpg",
+        "https://animedekho.app/epi/dr-stone-3x11/",
+        "https://image.tmdb.org/t/p/w185/wK4bbwqbPk1PbLljcazH6KzWVvx.jpg",
+        "https://animedekho.app/epi/dr-stone-3x12/",
+        "https://image.tmdb.org/t/p/w185/gTfHFLH8RNvq2KirV7aPemhzXW8.jpg",
+        "https://animedekho.app/epi/dr-stone-3x13/",
+        "https://image.tmdb.org/t/p/w185/mHFWnsigkolhX6GyhV8Z4wb9rtp.jpg",
+        "https://animedekho.app/epi/dr-stone-3x14/",
+        "https://image.tmdb.org/t/p/w185/i5WrLPDOESOxntDuoJ1AqVgYR9I.jpg",
+        "https://animedekho.app/epi/dr-stone-3x15/",
+        "https://image.tmdb.org/t/p/w185/uJGNLytepCwHWmUXl7MjPfOtZAa.jpg",
+        "https://animedekho.app/epi/dr-stone-3x16/",
+        "https://image.tmdb.org/t/p/w185/6v7V8kljFknyT2NhVRsHK9tESC1.jpg",
+        "https://animedekho.app/epi/dr-stone-3x17/",
+        "https://image.tmdb.org/t/p/w185/93wkryYnttiGIYLbBpfK1ZsRtWV.jpg",
+        "https://animedekho.app/epi/dr-stone-3x18/",
+        "https://image.tmdb.org/t/p/w185/4PlCnfRS4V6Ij8RR7qLtK2akqKW.jpg",
+        "https://animedekho.app/epi/dr-stone-3x19/",
+        "https://image.tmdb.org/t/p/w185/8nhV9hoZ1k6qcUVHMZ5MV8jc0TJ.jpg",
+        "https://animedekho.app/epi/dr-stone-3x20/",
+        "https://image.tmdb.org/t/p/w185/r2YtNnc9wgcbC6pZTrFhi5LBHpm.jpg",
+        "https://animedekho.app/epi/dr-stone-3x21/",
+        "https://image.tmdb.org/t/p/w185/2GB1NNoz7KsQC6yaMOpQs8xvVZO.jpg",
+        "https://animedekho.app/epi/dr-stone-3x22/",
+        "https://image.tmdb.org/t/p/w92/2C7lHKeWY7k1qEtTKecUHuqKv1X.jpg",
+        "https://image.tmdb.org/t/p/w185/nEe13H2dzeMLZsKgxoZWtMLsN5y.jpg",
+        "https://animedekho.app/epi/dr-stone-4x1/",
+        "https://image.tmdb.org/t/p/w185/9g0A6XVGIkXNXz56w9xjCp3zVOq.jpg",
+        "https://animedekho.app/epi/dr-stone-4x2/",
+        "https://image.tmdb.org/t/p/w185/jroZEcETT7etBtv03Kf1SsydZ4.jpg",
+        "https://animedekho.app/epi/dr-stone-4x3/",
+        "https://image.tmdb.org/t/p/w185/ttjeTBt1ZLIUjhaOu1PO6S74Zw0.jpg",
+        "https://animedekho.app/epi/dr-stone-4x4/",
+        "https://image.tmdb.org/t/p/w185/w0Cf0omdaTfnxKikdLOHTLCeKtB.jpg",
+        "https://animedekho.app/epi/dr-stone-4x5/",
+        "https://image.tmdb.org/t/p/w185/lLFi5q8mRqS48TXOQdxc8VG9Tpl.jpg",
+        "https://animedekho.app/epi/dr-stone-4x6/",
+        "https://image.tmdb.org/t/p/w185/53oHxXkmiPselcrT9A74SGItjt4.jpg",
+        "https://animedekho.app/epi/dr-stone-4x7/",
+        "https://image.tmdb.org/t/p/w185/8QuD8JwRQKVutOVNCQi6cP0wHrV.jpg",
+        "https://animedekho.app/epi/dr-stone-4x8/",
+        "https://image.tmdb.org/t/p/w185/hG4fOlbgdt7EmD54N3AxjLmkouI.jpg",
+        "https://animedekho.app/epi/dr-stone-4x9/",
+        "https://image.tmdb.org/t/p/w185/m8JSOafuanBZHm5AvYc5qzKZ7hO.jpg",
+        "https://animedekho.app/epi/dr-stone-4x10/",
+        "https://image.tmdb.org/t/p/w185/m41G97oBvIzc6eTfH8vXZdKo8Vh.jpg",
+        "https://animedekho.app/epi/dr-stone-4x11/",
+        "https://image.tmdb.org/t/p/w185/4f8yWqwIz2nu0XTaH8wPzjP8KCz.jpg",
+        "https://animedekho.app/epi/dr-stone-4x12/",
+        "https://image.tmdb.org/t/p/w185/x9Q7jNLYl1vYQrKHLGjrkplL3lc.jpg",
+        "https://animedekho.app/epi/dr-stone-4x13/",
+        "https://image.tmdb.org/t/p/w185/usXgtCw8S7vIdZFHiFPibh8cwuP.jpg",
+        "https://animedekho.app/epi/dr-stone-4x14/",
+        "https://image.tmdb.org/t/p/w185/A8DX2r9WMKB0mfw6jvxaZpXXisL.jpg",
+        "https://animedekho.app/epi/dr-stone-4x15/",
+        "https://image.tmdb.org/t/p/w185/3VdFxpg5qXwbwqByUFt8QcVSExT.jpg",
+        "https://animedekho.app/epi/dr-stone-4x16/",
+        "https://image.tmdb.org/t/p/w185/i1FRetXyFN5ssjk0j3JNMFLOTFp.jpg",
+        "https://animedekho.app/epi/dr-stone-4x17/",
+        "https://image.tmdb.org/t/p/w185/361yLkrsLhw4OccVhswCCnVMNFo.jpg",
+        "https://animedekho.app/epi/dr-stone-4x18/",
+        "https://image.tmdb.org/t/p/w185/sysrBgyqcTQAkIV0FyGbr8wGElU.jpg",
+        "https://animedekho.app/epi/dr-stone-4x19/",
+        "https://image.tmdb.org/t/p/w185/xCcnSYPMgYwx0kSXapNcExw9wUu.jpg",
+        "https://animedekho.app/epi/dr-stone-4x20/",
+        "https://image.tmdb.org/t/p/w185/wi00k5SHH4Rx1imtUnSnc3iHS7k.jpg",
+        "https://animedekho.app/epi/dr-stone-4x21/",
+        "https://image.tmdb.org/t/p/w185/3Y5FMnjRwZDPGE9QKPzzXNprljb.jpg",
+        "https://animedekho.app/epi/dr-stone-4x22/",
+        "https://image.tmdb.org/t/p/w185/3pU6DdwnNabhBVtzBCypFcM4omn.jpg",
+        "https://animedekho.app/epi/dr-stone-4x23/",
+        "https://image.tmdb.org/t/p/w185/FV01DRaIiI76EI2EPglHDMAkd4.jpg",
+        "https://animedekho.app/epi/dr-stone-4x24/",
+        "https://image.tmdb.org/t/p/w185/9SQwAuFoBSWvr9LauVe4zLbyRPb.jpg",
+        "https://animedekho.app/epi/dr-stone-4x25/",
+        "https://image.tmdb.org/t/p/w185/8hLkiFYfTh2p3oWPB8U25A4LdVP.jpg",
+        "https://image.tmdb.org/t/p/w185/gjuKWor2G4xZ1wivKtIereGD7Q9.jpg",
+        "https://animedekho.app/epi/dr-stone-4x27/",
+        "https://animedekho.app/wp-content/themes/toronites/resources/assets/img/cnt/episode.svg",
+        "https://animedekho.app/epi/dr-stone-4x29/",
+        "https://animedekho.app/letter/0-9",
+        "https://animedekho.app/letter/A",
+        "https://animedekho.app/letter/B",
+        "https://animedekho.app/letter/C",
+        "https://animedekho.app/letter/D",
+        "https://animedekho.app/letter/E",
+        "https://animedekho.app/letter/F",
+        "https://animedekho.app/letter/G",
+        "https://animedekho.app/letter/H",
+        "https://animedekho.app/letter/I",
+        "https://animedekho.app/letter/J",
+        "https://animedekho.app/letter/K",
+        "https://animedekho.app/letter/L",
+        "https://animedekho.app/letter/M",
+        "https://animedekho.app/letter/N",
+        "https://animedekho.app/letter/O",
+        "https://animedekho.app/letter/P",
+        "https://animedekho.app/letter/Q",
+        "https://animedekho.app/letter/R",
+        "https://animedekho.app/letter/S",
+        "https://animedekho.app/letter/T",
+        "https://animedekho.app/letter/U",
+        "https://animedekho.app/letter/V",
+        "https://animedekho.app/letter/W",
+        "https://animedekho.app/letter/X",
+        "https://animedekho.app/letter/Y",
+        "https://animedekho.app/letter/Z",
+        "https://hindisubanime.co/wp-content/uploads/2024/04/HindiSubbedAnime-logo-300.png",
+        "https://hentaidekho.com/wp-content/uploads/2025/03/hentaidekho_logo.png",
+        "https://animedekho.app/anime-dekho-android-app-download-apk/",
+        "https://animedekho.app/credits/",
+        "https://animedekho.app/privacy-policy/",
+        "https://animedekho.app/contact-us/",
+        "https://animedekho.app/dmca/",
+        "https://animedekho.co/dmca/",
+        "https://animedekho.app/wp-includes/js/dist/hooks.min.js?ver=dd5603f07f9220ed27f1",
+        "https://animedekho.app/wp-includes/js/dist/i18n.min.js?ver=c26c3dc7bed366793375",
+        "https://animedekho.app/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.5",
+        "https://animedekho.app/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.5",
+        "https://animedekho.app/wp-content/themes/toronites/js/my-ajax-script.js",
+        "https://animedekho.app/wp-content/themes/toronites/js/visited-epis2.js",
+        "https://animedekho.app/wp-content/themes/toronites/js/user-choice-4.js",
+        "https://animedekho.app/wp-content/themes/toronites/resources/assets/js/libs.min.js?ver=1635368204",
+        "https://animedekho.app/wp-content/themes/toronites/resources/assets/js/pub.min.js?ver=1636673886",
+        "https://t.me/animeupdatesindia",
+        "https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516"
+      ],
+      "performance_urls": [
+        "https://animedekho.app/cdn-cgi/speculation",
+        "https://animedekho.app/wp-content/plugins/search-in-place/css/codepeople_shearch_in_place.min.css?ver=1.5.2",
+        "https://animedekho.app/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.5",
+        "https://animedekho.app/wp-content/themes/toronites/resources/assets/css/pub.min.css?ver=1678090111",
+        "https://animedekho.app/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "https://animedekho.app/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+        "https://animedekho.app/wp-content/plugins/search-in-place/js/codepeople_shearch_in_place.min.js?ver=1.5.2",
+        "https://www.googletagmanager.com/gtag/js?id=G-EJ4KLKMPZZ",
+        "https://animedekho.app/wp-content/uploads/2023/07/AnimeDekho-Logo-300x-1.png",
+        "https://animedekho.app/wp-content/themes/toronites/resources/assets/fonts/fa-solid-900.woff",
+        "https://animedekho.app/cf-fonts/v/montserrat/5.0.16/latin/wght/normal.woff2",
+        "https://animedekho.app/embed/86031/4-27",
+        "https://animedekho.app/wp-content/themes/toronites/resources/assets/fonts/fa-brands-400.woff",
+        "https://image.tmdb.org/t/p/w500/2C7lHKeWY7k1qEtTKecUHuqKv1X.jpg",
+        "https://image.tmdb.org/t/p/w92/58EudfXv38HfupYBpfn8txOlZpO.jpg",
+        "https://image.tmdb.org/t/p/w92/rMaKC95DrnJRUGnW3ROTRkgwNST.jpg",
+        "https://image.tmdb.org/t/p/w92/a1gQ45ZJELpIpFwOmRC1763rrGb.jpg",
+        "https://image.tmdb.org/t/p/w92/2C7lHKeWY7k1qEtTKecUHuqKv1X.jpg",
+        "https://hindisubanime.co/wp-content/uploads/2024/04/HindiSubbedAnime-logo-300.png",
+        "https://hentaidekho.com/wp-content/uploads/2025/03/hentaidekho_logo.png",
+        "https://animedekho.app/wp-includes/js/dist/hooks.min.js?ver=dd5603f07f9220ed27f1",
+        "https://animedekho.app/wp-includes/js/dist/i18n.min.js?ver=c26c3dc7bed366793375",
+        "https://animedekho.app/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.5",
+        "https://animedekho.app/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.5",
+        "https://animedekho.app/wp-content/themes/toronites/js/my-ajax-script.js",
+        "https://animedekho.app/wp-content/themes/toronites/js/visited-epis2.js",
+        "https://animedekho.app/wp-content/themes/toronites/js/user-choice-4.js",
+        "https://animedekho.app/wp-content/themes/toronites/resources/assets/js/libs.min.js?ver=1635368204",
+        "https://animedekho.app/wp-content/themes/toronites/resources/assets/js/pub.min.js?ver=1636673886",
+        "https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516",
+        "https://animedekho.app/wp-includes/js/wp-emoji-release.min.js?ver=6.9.4",
+        "https://image.tmdb.org/t/p/w185/jNdIdz4cKsAvxJRh0QWocGaKN66.jpg",
+        "https://image.tmdb.org/t/p/w185/l7BW5GPY9EcnoxBZKHXWZfEKeOA.jpg",
+        "https://image.tmdb.org/t/p/w185/n5lpLE1e4njZIn0d6jmb55OWwKH.jpg",
+        "https://image.tmdb.org/t/p/w185/30pMZkqgpxvpxysB1nlOuKWWTgA.jpg",
+        "https://image.tmdb.org/t/p/w185/mM4UPEQJhUcFp3oTAYgQW90nQDz.jpg",
+        "https://image.tmdb.org/t/p/w185/71MPjVE59eUssTmByfFBYC5p8ad.jpg",
+        "https://image.tmdb.org/t/p/w185/w3Ybj8vPIEViNhvCjqmyGCj67ZT.jpg",
+        "https://image.tmdb.org/t/p/w185/vgeIE6xvK8wTDH345bBsz6eMIOO.jpg",
+        "https://image.tmdb.org/t/p/w185/kVRz1t86UbFH6ILg9Lw9z1sqxL1.jpg",
+        "https://animedekho.app/wp-admin/admin-ajax.php",
+        "https://animedekho.app/cdn-cgi/rum?",
+        "https://www.google-analytics.com/g/collect?v=2&tid=G-EJ4KLKMPZZ&gtm=45je64t0v9122792248za200zd9122792248&_p=1777568838946&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&are=1&cid=1291749277.1777568831&frm=0&pscdl=noapi&rcb=1&sr=1280x720&uaa=x86&uab=64&uafvl=Not%253AA-Brand%3B99.0.0.0%7CHeadlessChrome%3B145.0.7632.6%7CChromium%3B145.0.7632.6&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=en-us&_s=1&tag_exp=0~115616985~115938466~115938468~116363097~117266400~117512542~117884344&sid=1777568830&sct=1&seg=1&dl=https%3A%2F%2Fanimedekho.app%2Fepi%2Fdr-stone-4x27%2F&dt=Watch%20Online%20Dr.%20STONE%20Season%204%20Episode%2027%20in%20Hindi%20%7C%20AnimeDekho&en=page_view&_ee=1&gap.plf=5&tfd=6692"
+      ],
+      "runtime_urls": [
+        "https://animedekho.app/embed/86031/4-27"
+      ],
+      "candidate_urls": [
+        "https://animedekho.app/embed/86031/4-27",
+        "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2",
+        "https://animedekho.app/video-playing-error/",
+        "https://animedekho.app/download/dl1.php?url=https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz04JnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+        "https://animedekho.app/download/dl1.php?url=https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz02JnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+        "https://animedekho.app/download/dl1.php?url=https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz03JnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+        "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz04JnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+        "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz02JnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+        "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz03JnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+        "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0xMSZ0cmlkPTU2OTU4JnRydHlwZT0y",
+        "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz05JnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+        "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0xMCZ0cmlkPTU2OTU4JnRydHlwZT0y",
+        "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0zJnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+        "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0xMiZ0cmlkPTU2OTU4JnRydHlwZT0y",
+        "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0yJnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+        "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0wJnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+        "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0xJnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+        "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz00JnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+        "https://animedekho.app/anime-dekho-android-app-download-apk/",
+        "https://animedekho.app/wp-admin/admin-ajax.php"
+      ]
+    }
+  ],
+  "network_events": [
+    {
+      "url": "https://animedekho.app/epi/dr-stone-4x27/",
+      "source": "request",
+      "resource_type": "document",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "about:blank"
+    },
+    {
+      "url": "https://animedekho.app/epi/dr-stone-4x27/",
+      "source": "response",
+      "resource_type": "document",
+      "content_type": "text/html; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "about:blank"
+    },
+    {
+      "url": "https://animedekho.app/cdn-cgi/speculation",
+      "source": "request",
+      "resource_type": "other",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/plugins/search-in-place/css/codepeople_shearch_in_place.min.css?ver=1.5.2",
+      "source": "request",
+      "resource_type": "stylesheet",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.5",
+      "source": "request",
+      "resource_type": "stylesheet",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/themes/toronites/resources/assets/css/pub.min.css?ver=1678090111",
+      "source": "request",
+      "resource_type": "stylesheet",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://animedekho.app/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://animedekho.app/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/plugins/search-in-place/js/codepeople_shearch_in_place.min.js?ver=1.5.2",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://www.googletagmanager.com/gtag/js?id=G-EJ4KLKMPZZ",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/uploads/2023/07/AnimeDekho-Logo-300x-1.png",
+      "source": "request",
+      "resource_type": "image",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://hindisubanime.co/wp-content/uploads/2024/04/HindiSubbedAnime-logo-300.png",
+      "source": "request",
+      "resource_type": "image",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://hentaidekho.com/wp-content/uploads/2025/03/hentaidekho_logo.png",
+      "source": "request",
+      "resource_type": "image",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://animedekho.app/wp-includes/js/dist/hooks.min.js?ver=dd5603f07f9220ed27f1",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://animedekho.app/wp-includes/js/dist/i18n.min.js?ver=c26c3dc7bed366793375",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.5",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.5",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/themes/toronites/js/my-ajax-script.js",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/themes/toronites/js/visited-epis2.js",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/themes/toronites/js/user-choice-4.js",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/themes/toronites/resources/assets/js/libs.min.js?ver=1635368204",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/themes/toronites/resources/assets/js/pub.min.js?ver=1636673886",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://animedekho.app/cdn-cgi/speculation",
+      "source": "response",
+      "resource_type": "other",
+      "content_type": "application/speculationrules+json",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/plugins/search-in-place/css/codepeople_shearch_in_place.min.css?ver=1.5.2",
+      "source": "response",
+      "resource_type": "stylesheet",
+      "content_type": "text/css; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.5",
+      "source": "response",
+      "resource_type": "stylesheet",
+      "content_type": "text/css; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/themes/toronites/resources/assets/css/pub.min.css?ver=1678090111",
+      "source": "response",
+      "resource_type": "stylesheet",
+      "content_type": "text/css; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/uploads/2023/07/AnimeDekho-Logo-300x-1.png",
+      "source": "response",
+      "resource_type": "image",
+      "content_type": "image/png",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/plugins/search-in-place/js/codepeople_shearch_in_place.min.js?ver=1.5.2",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "text/javascript; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://animedekho.app/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "text/javascript; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://animedekho.app/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "text/javascript; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://youtube.com/embed/53ga7MRcQGg?si=oU6Icf8UcccLvEOG",
+      "source": "request",
+      "resource_type": "document",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": ""
+    },
+    {
+      "url": "https://www.youtube.com/embed/JLD8SyY3o6Q?si=VMwnBMHUmjePhEgm",
+      "source": "request",
+      "resource_type": "document",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": ""
+    },
+    {
+      "url": "https://animedekho.app/cf-fonts/v/montserrat/5.0.16/latin/wght/normal.woff2",
+      "source": "request",
+      "resource_type": "font",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/themes/toronites/resources/assets/fonts/fa-solid-900.woff",
+      "source": "request",
+      "resource_type": "font",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://hindisubanime.co/wp-content/uploads/2024/04/HindiSubbedAnime-logo-300.png",
+      "source": "response",
+      "resource_type": "image",
+      "content_type": "image/png",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://player.vimeo.com/video/1122154449",
+      "source": "request",
+      "resource_type": "document",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": ""
+    },
+    {
+      "url": "https://animedekho.app/wp-includes/js/dist/hooks.min.js?ver=dd5603f07f9220ed27f1",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "text/javascript; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://animedekho.app/wp-includes/js/dist/i18n.min.js?ver=c26c3dc7bed366793375",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "text/javascript; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.5",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "text/javascript; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/themes/toronites/js/user-choice-4.js",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "text/javascript; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/themes/toronites/js/visited-epis2.js",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "text/javascript; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/themes/toronites/js/my-ajax-script.js",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "text/javascript; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.5",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "text/javascript; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/themes/toronites/resources/assets/js/pub.min.js?ver=1636673886",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "text/javascript; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://hentaidekho.com/wp-content/uploads/2025/03/hentaidekho_logo.png",
+      "source": "response",
+      "resource_type": "image",
+      "content_type": "image/png",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/themes/toronites/resources/assets/js/libs.min.js?ver=1635368204",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "text/javascript; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "text/javascript;charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://animedekho.app/cf-fonts/v/montserrat/5.0.16/latin/wght/normal.woff2",
+      "source": "response",
+      "resource_type": "font",
+      "content_type": "font/woff2",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://youtube.com/embed/53ga7MRcQGg?si=oU6Icf8UcccLvEOG",
+      "source": "response",
+      "resource_type": "document",
+      "content_type": "application/binary",
+      "method": "GET",
+      "status": 301,
+      "frame_url": ""
+    },
+    {
+      "url": "https://www.youtube.com/embed/53ga7MRcQGg?si=oU6Icf8UcccLvEOG",
+      "source": "request",
+      "resource_type": "document",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": ""
+    },
+    {
+      "url": "https://animedekho.app/wp-content/themes/toronites/resources/assets/fonts/fa-solid-900.woff",
+      "source": "response",
+      "resource_type": "font",
+      "content_type": "font/woff",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://www.youtube.com/embed/JLD8SyY3o6Q?si=VMwnBMHUmjePhEgm",
+      "source": "response",
+      "resource_type": "document",
+      "content_type": "text/html; charset=utf-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": ""
+    },
+    {
+      "url": "https://animedekho.app/cdn-cgi/challenge-platform/scripts/jsd/main.js",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "about:blank"
+    },
+    {
+      "url": "https://animedekho.app/wp-admin/admin-ajax.php",
+      "source": "request",
+      "resource_type": "xhr",
+      "content_type": "",
+      "method": "POST",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://www.youtube.com/s/player/0980151a/www-player.css",
+      "source": "request",
+      "resource_type": "stylesheet",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://www.youtube.com/embed/JLD8SyY3o6Q?si=VMwnBMHUmjePhEgm"
+    },
+    {
+      "url": "https://www.youtube.com/s/_/ytembeds/_/ss/k=ytembeds.base.ITnmfK1zFcw.L.W.O/am=AAAABA/d=0/br=1/rs=AGKMywEuI4ZHMIG6h3X8HY9EtBW2S1cO1A",
+      "source": "request",
+      "resource_type": "stylesheet",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://www.youtube.com/embed/JLD8SyY3o6Q?si=VMwnBMHUmjePhEgm"
+    },
+    {
+      "url": "https://www.googletagmanager.com/gtag/js?id=G-EJ4KLKMPZZ",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "application/javascript; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://animedekho.app/cdn-cgi/challenge-platform/scripts/jsd/main.js",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": 302,
+      "frame_url": "about:blank"
+    },
+    {
+      "url": "https://animedekho.app/cdn-cgi/challenge-platform/h/b/scripts/jsd/0b8fb825cb67/main.js?",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "about:blank"
+    },
+    {
+      "url": "https://www.youtube.com/s/_/ytembeds/_/js/k=ytembeds.base.en_US.T7xgLB3eWuM.es5.O/am=AAAABA/d=1/br=1/rs=AGKMywHvwACIwdmN1NdghnuXqlueg3tX2Q/m=root,base",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://www.youtube.com/embed/JLD8SyY3o6Q?si=VMwnBMHUmjePhEgm"
+    },
+    {
+      "url": "https://www.youtube.com/s/player/0980151a/player_embed.vflset/bn_BD/base.js",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://www.youtube.com/embed/JLD8SyY3o6Q?si=VMwnBMHUmjePhEgm"
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-EJ4KLKMPZZ&gtm=45je64t0v9122792248za200zd9122792248&_p=1777568830358&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1291749277.1777568831&frm=0&pscdl=noapi&rcb=12&sr=1280x720&uaa=x86&uab=64&uafvl=Not%253AA-Brand%3B99.0.0.0%7CHeadlessChrome%3B145.0.7632.6%7CChromium%3B145.0.7632.6&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=en-us&_s=1&tag_exp=0~115938465~115938468~116363097~117266401~117384406~117512542&sid=1777568830&sct=1&seg=0&dl=https%3A%2F%2Fanimedekho.app%2Fepi%2Fdr-stone-4x27%2F&dt=Watch%20Online%20Dr.%20STONE%20Season%204%20Episode%2027%20in%20Hindi%20%7C%20AnimeDekho&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=1855",
+      "source": "request",
+      "resource_type": "fetch",
+      "content_type": "",
+      "method": "POST",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://www.youtube.com/s/_/ytembeds/_/ss/k=ytembeds.base.ITnmfK1zFcw.L.W.O/am=AAAABA/d=0/br=1/rs=AGKMywEuI4ZHMIG6h3X8HY9EtBW2S1cO1A",
+      "source": "response",
+      "resource_type": "stylesheet",
+      "content_type": "text/css; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://www.youtube.com/embed/JLD8SyY3o6Q?si=VMwnBMHUmjePhEgm"
+    },
+    {
+      "url": "https://www.youtube.com/s/player/0980151a/www-player.css",
+      "source": "response",
+      "resource_type": "stylesheet",
+      "content_type": "text/css",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://www.youtube.com/embed/JLD8SyY3o6Q?si=VMwnBMHUmjePhEgm"
+    },
+    {
+      "url": "https://animedekho.app/cdn-cgi/challenge-platform/h/b/scripts/jsd/0b8fb825cb67/main.js?",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "application/javascript; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "about:blank"
+    },
+    {
+      "url": "https://player.vimeo.com/video/1122154449",
+      "source": "response",
+      "resource_type": "document",
+      "content_type": "text/html;charset=UTF-8",
+      "method": "GET",
+      "status": 401,
+      "frame_url": ""
+    },
+    {
+      "url": "https://animedekho.app/cdn-cgi/challenge-platform/h/b/jsd/oneshot/0b8fb825cb67/0.3132472249646402:1777566842:xVBjEdL9h0B8PXckTGuo5Vq_0WGA8d8ICLJMPYjiu8M/9f48241e5bd7311c",
+      "source": "request",
+      "resource_type": "xhr",
+      "content_type": "",
+      "method": "POST",
+      "status": null,
+      "frame_url": "about:blank"
+    },
+    {
+      "url": "https://www.youtube.com/embed/53ga7MRcQGg?si=oU6Icf8UcccLvEOG",
+      "source": "response",
+      "resource_type": "document",
+      "content_type": "text/html; charset=utf-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": ""
+    },
+    {
+      "url": "https://challenges.cloudflare.com/turnstile/v0/api.js?onload=turnstileLoad",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://player.vimeo.com/video/1122154449"
+    },
+    {
+      "url": "https://www.youtube.com/s/_/ytembeds/_/js/k=ytembeds.base.en_US.T7xgLB3eWuM.es5.O/am=AAAABA/d=1/br=1/rs=AGKMywHvwACIwdmN1NdghnuXqlueg3tX2Q/m=root,base",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "text/javascript; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://www.youtube.com/embed/JLD8SyY3o6Q?si=VMwnBMHUmjePhEgm"
+    },
+    {
+      "url": "https://animedekho.app/wp-includes/js/wp-emoji-release.min.js?ver=6.9.4",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://www.youtube.com/s/player/0980151a/player_embed.vflset/bn_BD/base.js",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "text/javascript",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://www.youtube.com/embed/JLD8SyY3o6Q?si=VMwnBMHUmjePhEgm"
+    },
+    {
+      "url": "https://animedekho.app/24hr/verify.php?expires=1777572429&token=96b9d2edd5a895ac49ca0ec6272fed764d4c029b4d662ea0528a1a3d36cefc84",
+      "source": "request",
+      "resource_type": "document",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://animedekho.app/cdn-cgi/challenge-platform/h/b/jsd/oneshot/0b8fb825cb67/0.3132472249646402:1777566842:xVBjEdL9h0B8PXckTGuo5Vq_0WGA8d8ICLJMPYjiu8M/9f48241e5bd7311c",
+      "source": "response",
+      "resource_type": "xhr",
+      "content_type": "text/plain; charset=UTF-8",
+      "method": "POST",
+      "status": 200,
+      "frame_url": "about:blank"
+    },
+    {
+      "url": "https://challenges.cloudflare.com/turnstile/v0/api.js?onload=turnstileLoad",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": 302,
+      "frame_url": "https://player.vimeo.com/video/1122154449"
+    },
+    {
+      "url": "https://challenges.cloudflare.com/turnstile/v0/b/0b8fb825cb67/api.js",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://player.vimeo.com/video/1122154449"
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-EJ4KLKMPZZ&gtm=45je64t0v9122792248za200zd9122792248&_p=1777568830358&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1291749277.1777568831&frm=0&pscdl=noapi&rcb=12&sr=1280x720&uaa=x86&uab=64&uafvl=Not%253AA-Brand%3B99.0.0.0%7CHeadlessChrome%3B145.0.7632.6%7CChromium%3B145.0.7632.6&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=en-us&_s=1&tag_exp=0~115938465~115938468~116363097~117266401~117384406~117512542&sid=1777568830&sct=1&seg=0&dl=https%3A%2F%2Fanimedekho.app%2Fepi%2Fdr-stone-4x27%2F&dt=Watch%20Online%20Dr.%20STONE%20Season%204%20Episode%2027%20in%20Hindi%20%7C%20AnimeDekho&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=1855",
+      "source": "response",
+      "resource_type": "fetch",
+      "content_type": "text/plain",
+      "method": "POST",
+      "status": 204,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://googleads.g.doubleclick.net/pagead/id",
+      "source": "request",
+      "resource_type": "xhr",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://www.youtube.com/embed/JLD8SyY3o6Q?si=VMwnBMHUmjePhEgm"
+    },
+    {
+      "url": "https://static.doubleclick.net/instream/ad_status.js",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://www.youtube.com/embed/JLD8SyY3o6Q?si=VMwnBMHUmjePhEgm"
+    },
+    {
+      "url": "https://www.youtube.com/s/_/ytembeds/_/js/k=ytembeds.base.en_US.T7xgLB3eWuM.es5.O/am=AAAABA/d=1/exm=base,root/ed=1/br=1/rs=AGKMywHvwACIwdmN1NdghnuXqlueg3tX2Q/m=r78Drb",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://www.youtube.com/embed/JLD8SyY3o6Q?si=VMwnBMHUmjePhEgm"
+    },
+    {
+      "url": "https://animedekho.app/wp-includes/js/wp-emoji-release.min.js?ver=6.9.4",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "text/javascript; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://challenges.cloudflare.com/turnstile/v0/b/0b8fb825cb67/api.js",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "application/javascript; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://player.vimeo.com/video/1122154449"
+    },
+    {
+      "url": "https://animedekho.app/wp-admin/admin-ajax.php",
+      "source": "response",
+      "resource_type": "xhr",
+      "content_type": "text/html; charset=UTF-8",
+      "method": "POST",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://static.doubleclick.net/instream/ad_status.js",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "text/javascript",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://www.youtube.com/embed/JLD8SyY3o6Q?si=VMwnBMHUmjePhEgm"
+    },
+    {
+      "url": "https://googleads.g.doubleclick.net/pagead/id",
+      "source": "response",
+      "resource_type": "xhr",
+      "content_type": "text/html; charset=UTF-8",
+      "method": "GET",
+      "status": 302,
+      "frame_url": "https://www.youtube.com/embed/JLD8SyY3o6Q?si=VMwnBMHUmjePhEgm"
+    },
+    {
+      "url": "https://googleads.g.doubleclick.net/pagead/id?slf_rd=1",
+      "source": "request",
+      "resource_type": "xhr",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://www.youtube.com/embed/JLD8SyY3o6Q?si=VMwnBMHUmjePhEgm"
+    },
+    {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/ov2/av0/rch/ggp5q/0x4AAAAAAAbaszMygKLnGbeo/auto/fbE/new/normal?lang=auto",
+      "source": "request",
+      "resource_type": "document",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": ""
+    },
+    {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/ov2/av0/rch/ggp5q/0x4AAAAAAAbaszMygKLnGbeo/auto/fbE/new/normal?lang=auto",
+      "source": "response",
+      "resource_type": "document",
+      "content_type": "text/html; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": ""
+    },
+    {
+      "url": "https://www.youtube.com/s/_/ytembeds/_/js/k=ytembeds.base.en_US.T7xgLB3eWuM.es5.O/am=AAAABA/d=1/exm=base,root/ed=1/br=1/rs=AGKMywHvwACIwdmN1NdghnuXqlueg3tX2Q/m=r78Drb",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "text/javascript; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://www.youtube.com/embed/JLD8SyY3o6Q?si=VMwnBMHUmjePhEgm"
+    },
+    {
+      "url": "https://googleads.g.doubleclick.net/pagead/id?slf_rd=1",
+      "source": "response",
+      "resource_type": "xhr",
+      "content_type": "application/json; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://www.youtube.com/embed/JLD8SyY3o6Q?si=VMwnBMHUmjePhEgm"
+    },
+    {
+      "url": "https://animedekho.app/24hr/verify.php?expires=1777572429&token=96b9d2edd5a895ac49ca0ec6272fed764d4c029b4d662ea0528a1a3d36cefc84",
+      "source": "response",
+      "resource_type": "document",
+      "content_type": "text/html; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/cmg/1",
+      "source": "request",
+      "resource_type": "image",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/ov2/av0/rch/ggp5q/0x4AAAAAAAbaszMygKLnGbeo/auto/fbE/new/normal?lang=auto"
+    },
+    {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/cmg/1",
+      "source": "response",
+      "resource_type": "image",
+      "content_type": "image/png",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/ov2/av0/rch/ggp5q/0x4AAAAAAAbaszMygKLnGbeo/auto/fbE/new/normal?lang=auto"
+    },
+    {
+      "url": "https://animedekho.app/cdn-cgi/rum?",
+      "source": "request",
+      "resource_type": "xhr",
+      "content_type": "",
+      "method": "POST",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://www.youtube.com/youtubei/v1/log_event?alt=json",
+      "source": "request",
+      "resource_type": "xhr",
+      "content_type": "",
+      "method": "POST",
+      "status": null,
+      "frame_url": "https://www.youtube.com/embed/53ga7MRcQGg?si=oU6Icf8UcccLvEOG"
+    },
+    {
+      "url": "https://animedekho.app/cdn-cgi/rum?",
+      "source": "response",
+      "resource_type": "xhr",
+      "content_type": "text/plain",
+      "method": "POST",
+      "status": 204,
+      "frame_url": "https://animedekho.app/24hr/verify.php?expires=1777572429&token=96b9d2edd5a895ac49ca0ec6272fed764d4c029b4d662ea0528a1a3d36cefc84"
+    },
+    {
+      "url": "https://animedekho.app/",
+      "source": "request",
+      "resource_type": "document",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/24hr/verify.php?expires=1777572429&token=96b9d2edd5a895ac49ca0ec6272fed764d4c029b4d662ea0528a1a3d36cefc84"
+    },
+    {
+      "url": "https://animedekho.app/",
+      "source": "response",
+      "resource_type": "document",
+      "content_type": "text/html; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/24hr/verify.php?expires=1777572429&token=96b9d2edd5a895ac49ca0ec6272fed764d4c029b4d662ea0528a1a3d36cefc84"
+    },
+    {
+      "url": "https://animedekho.app/cdn-cgi/rum?",
+      "source": "request",
+      "resource_type": "ping",
+      "content_type": "",
+      "method": "POST",
+      "status": null,
+      "frame_url": "https://animedekho.app/24hr/verify.php?expires=1777572429&token=96b9d2edd5a895ac49ca0ec6272fed764d4c029b4d662ea0528a1a3d36cefc84"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/plugins/search-in-place/css/codepeople_shearch_in_place.min.css?ver=1.5.1",
+      "source": "request",
+      "resource_type": "stylesheet",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.4",
+      "source": "request",
+      "resource_type": "stylesheet",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/plugins/search-in-place/js/codepeople_shearch_in_place.min.js?ver=1.5.1",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css",
+      "source": "request",
+      "resource_type": "stylesheet",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/Swiper/5.4.4/css/swiper.min.css",
+      "source": "request",
+      "resource_type": "stylesheet",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/tooltipster/4.0.0/css/tooltipster.bundle.min.css",
+      "source": "request",
+      "resource_type": "stylesheet",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/themes/toronites/resources/assets/css/all.css",
+      "source": "request",
+      "resource_type": "stylesheet",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/jquery/1.12.4/jquery.min.js",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.6.1/js/bootstrap.bundle.min.js",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.4",
+      "source": "response",
+      "resource_type": "stylesheet",
+      "content_type": "text/css; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/plugins/search-in-place/js/codepeople_shearch_in_place.min.js?ver=1.5.1",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "text/javascript; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/plugins/search-in-place/css/codepeople_shearch_in_place.min.css?ver=1.5.1",
+      "source": "response",
+      "resource_type": "stylesheet",
+      "content_type": "text/css; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/themes/toronites/resources/assets/css/all.css",
+      "source": "response",
+      "resource_type": "stylesheet",
+      "content_type": "text/css; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css",
+      "source": "response",
+      "resource_type": "stylesheet",
+      "content_type": "text/css; charset=utf-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/tooltipster/4.0.0/css/tooltipster.bundle.min.css",
+      "source": "response",
+      "resource_type": "stylesheet",
+      "content_type": "text/css; charset=utf-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/Swiper/5.4.4/css/swiper.min.css",
+      "source": "response",
+      "resource_type": "stylesheet",
+      "content_type": "text/css; charset=utf-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/"
+    },
+    {
+      "url": "https://animedekho.app/cf-fonts/v/nunito/5.0.16/latin/wght/normal.woff2",
+      "source": "request",
+      "resource_type": "font",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/webfonts/fa-solid-900.woff2",
+      "source": "request",
+      "resource_type": "font",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/jquery/1.12.4/jquery.min.js",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "application/javascript; charset=utf-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.6.1/js/bootstrap.bundle.min.js",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "application/javascript; charset=utf-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/"
+    },
+    {
+      "url": "https://animedekho.app/cf-fonts/v/nunito/5.0.16/latin/wght/normal.woff2",
+      "source": "response",
+      "resource_type": "font",
+      "content_type": "font/woff2",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/webfonts/fa-solid-900.woff2",
+      "source": "response",
+      "resource_type": "font",
+      "content_type": "application/octet-stream; charset=utf-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/"
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-EJ4KLKMPZZ&gtm=45je64t0v9122792248za200zd9122792248&_p=1777568833617&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&are=1&cid=1291749277.1777568831&frm=0&pscdl=noapi&rcb=11&sr=1280x720&uaa=x86&uab=64&uafvl=Not%253AA-Brand%3B99.0.0.0%7CHeadlessChrome%3B145.0.7632.6%7CChromium%3B145.0.7632.6&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=en-us&_s=1&tag_exp=0~115938465~115938469~116363098~117266400~117512542&sid=1777568830&sct=1&seg=1&dl=https%3A%2F%2Fanimedekho.app%2F&dr=https%3A%2F%2Fanimedekho.app%2F24hr%2Fverify.php%3Fexpires%3D1777572429%26token%3D96b9d2edd5a895ac49ca0ec6272fed764d4c029b4d662ea0528a1a3d36cefc84&dt=AnimeDekho%20-%20Watch%20Online%20Cartoons%20Anime%20in%20Hindi%20Tamil%20Telugu%20Dubbed&en=page_view&_ee=1&tfd=5749",
+      "source": "request",
+      "resource_type": "fetch",
+      "content_type": "",
+      "method": "POST",
+      "status": null,
+      "frame_url": "https://animedekho.app/"
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-EJ4KLKMPZZ&gtm=45je64t0v9122792248za200zd9122792248&_p=1777568833617&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&are=1&cid=1291749277.1777568831&frm=0&pscdl=noapi&rcb=11&sr=1280x720&uaa=x86&uab=64&uafvl=Not%253AA-Brand%3B99.0.0.0%7CHeadlessChrome%3B145.0.7632.6%7CChromium%3B145.0.7632.6&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=en-us&_s=2&tag_exp=0~115938465~115938469~116363098~117266400~117512542&sid=1777568830&sct=1&seg=1&dl=https%3A%2F%2Fanimedekho.app%2F&dr=https%3A%2F%2Fanimedekho.app%2F24hr%2Fverify.php%3Fexpires%3D1777572429%26token%3D96b9d2edd5a895ac49ca0ec6272fed764d4c029b4d662ea0528a1a3d36cefc84&dt=AnimeDekho%20-%20Watch%20Online%20Cartoons%20Anime%20in%20Hindi%20Tamil%20Telugu%20Dubbed&en=user_engagement&_et=5065&tfd=5813",
+      "source": "request",
+      "resource_type": "fetch",
+      "content_type": "",
+      "method": "POST",
+      "status": null,
+      "frame_url": "https://animedekho.app/"
+    },
+    {
+      "url": "https://www.google.com/g/collect?v=2&tid=G-EJ4KLKMPZZ&gtm=45je64t0v9122792248za200zd9122792248&_p=1777568833617&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&are=1&cid=1291749277.1777568831&frm=0&pscdl=noapi&rcb=11&sr=1280x720&uaa=x86&uab=64&uafvl=Not%253AA-Brand%3B99.0.0.0%7CHeadlessChrome%3B145.0.7632.6%7CChromium%3B145.0.7632.6&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=en-us&_s=2&tag_exp=0%7E115938465%7E115938469%7E116363098%7E117266400%7E117512542&sid=1777568830&sct=1&seg=1&dl=https%3A%2F%2Fanimedekho.app%2F&dr=https%3A%2F%2Fanimedekho.app%2F24hr%2Fverify.php%3Fexpires%3D1777572429%26token%3D96b9d2edd5a895ac49ca0ec6272fed764d4c029b4d662ea0528a1a3d36cefc84&dt=AnimeDekho+-+Watch+Online+Cartoons+Anime+in+Hindi+Tamil+Telugu+Dubbed&en=user_engagement&_et=5065&tfd=5813&gaf=1",
+      "source": "request",
+      "resource_type": "fetch",
+      "content_type": "",
+      "method": "POST",
+      "status": null,
+      "frame_url": "https://animedekho.app/"
+    },
+    {
+      "url": "https://www.google.com/g/collect?v=2&tid=G-EJ4KLKMPZZ&gtm=45je64t0v9122792248za200zd9122792248&_p=1777568833617&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&are=1&cid=1291749277.1777568831&frm=0&pscdl=noapi&rcb=11&sr=1280x720&uaa=x86&uab=64&uafvl=Not%253AA-Brand%3B99.0.0.0%7CHeadlessChrome%3B145.0.7632.6%7CChromium%3B145.0.7632.6&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=en-us&_s=1&tag_exp=0%7E115938465%7E115938469%7E116363098%7E117266400%7E117512542&sid=1777568830&sct=1&seg=1&dl=https%3A%2F%2Fanimedekho.app%2F&dr=https%3A%2F%2Fanimedekho.app%2F24hr%2Fverify.php%3Fexpires%3D1777572429%26token%3D96b9d2edd5a895ac49ca0ec6272fed764d4c029b4d662ea0528a1a3d36cefc84&dt=AnimeDekho+-+Watch+Online+Cartoons+Anime+in+Hindi+Tamil+Telugu+Dubbed&en=page_view&_ee=1&tfd=5749&gaf=1",
+      "source": "request",
+      "resource_type": "fetch",
+      "content_type": "",
+      "method": "POST",
+      "status": null,
+      "frame_url": "https://animedekho.app/"
+    },
+    {
+      "url": "https://animedekho.app/embed/86031/4-27",
+      "source": "request",
+      "resource_type": "document",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": ""
+    },
+    {
+      "url": "https://animedekho.app/wp-content/themes/toronites/resources/assets/fonts/fa-brands-400.woff",
+      "source": "request",
+      "resource_type": "font",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w500/2C7lHKeWY7k1qEtTKecUHuqKv1X.jpg",
+      "source": "request",
+      "resource_type": "image",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w92/58EudfXv38HfupYBpfn8txOlZpO.jpg",
+      "source": "request",
+      "resource_type": "image",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w92/a1gQ45ZJELpIpFwOmRC1763rrGb.jpg",
+      "source": "request",
+      "resource_type": "image",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w92/rMaKC95DrnJRUGnW3ROTRkgwNST.jpg",
+      "source": "request",
+      "resource_type": "image",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w92/2C7lHKeWY7k1qEtTKecUHuqKv1X.jpg",
+      "source": "request",
+      "resource_type": "image",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/themes/toronites/resources/assets/fonts/fa-brands-400.woff",
+      "source": "response",
+      "resource_type": "font",
+      "content_type": "font/woff",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://animedekho.app/?trdekho=0&trid=56958&trtype=2",
+      "source": "request",
+      "resource_type": "document",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "about:blank"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w500/2C7lHKeWY7k1qEtTKecUHuqKv1X.jpg",
+      "source": "response",
+      "resource_type": "image",
+      "content_type": "image/webp",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w185/jNdIdz4cKsAvxJRh0QWocGaKN66.jpg",
+      "source": "request",
+      "resource_type": "image",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w185/l7BW5GPY9EcnoxBZKHXWZfEKeOA.jpg",
+      "source": "request",
+      "resource_type": "image",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w185/n5lpLE1e4njZIn0d6jmb55OWwKH.jpg",
+      "source": "request",
+      "resource_type": "image",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w185/30pMZkqgpxvpxysB1nlOuKWWTgA.jpg",
+      "source": "request",
+      "resource_type": "image",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w185/mM4UPEQJhUcFp3oTAYgQW90nQDz.jpg",
+      "source": "request",
+      "resource_type": "image",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w185/71MPjVE59eUssTmByfFBYC5p8ad.jpg",
+      "source": "request",
+      "resource_type": "image",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w185/w3Ybj8vPIEViNhvCjqmyGCj67ZT.jpg",
+      "source": "request",
+      "resource_type": "image",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w185/vgeIE6xvK8wTDH345bBsz6eMIOO.jpg",
+      "source": "request",
+      "resource_type": "image",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w185/kVRz1t86UbFH6ILg9Lw9z1sqxL1.jpg",
+      "source": "request",
+      "resource_type": "image",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w92/58EudfXv38HfupYBpfn8txOlZpO.jpg",
+      "source": "response",
+      "resource_type": "image",
+      "content_type": "image/webp",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w92/rMaKC95DrnJRUGnW3ROTRkgwNST.jpg",
+      "source": "response",
+      "resource_type": "image",
+      "content_type": "image/webp",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w92/a1gQ45ZJELpIpFwOmRC1763rrGb.jpg",
+      "source": "response",
+      "resource_type": "image",
+      "content_type": "image/webp",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w92/2C7lHKeWY7k1qEtTKecUHuqKv1X.jpg",
+      "source": "response",
+      "resource_type": "image",
+      "content_type": "image/webp",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://animedekho.app/embed/86031/4-27",
+      "source": "response",
+      "resource_type": "document",
+      "content_type": "text/html; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": ""
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w185/jNdIdz4cKsAvxJRh0QWocGaKN66.jpg",
+      "source": "response",
+      "resource_type": "image",
+      "content_type": "image/webp",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w185/l7BW5GPY9EcnoxBZKHXWZfEKeOA.jpg",
+      "source": "response",
+      "resource_type": "image",
+      "content_type": "image/webp",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w185/n5lpLE1e4njZIn0d6jmb55OWwKH.jpg",
+      "source": "response",
+      "resource_type": "image",
+      "content_type": "image/webp",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w185/30pMZkqgpxvpxysB1nlOuKWWTgA.jpg",
+      "source": "response",
+      "resource_type": "image",
+      "content_type": "image/webp",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w185/mM4UPEQJhUcFp3oTAYgQW90nQDz.jpg",
+      "source": "response",
+      "resource_type": "image",
+      "content_type": "image/webp",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w185/71MPjVE59eUssTmByfFBYC5p8ad.jpg",
+      "source": "response",
+      "resource_type": "image",
+      "content_type": "image/webp",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w185/w3Ybj8vPIEViNhvCjqmyGCj67ZT.jpg",
+      "source": "response",
+      "resource_type": "image",
+      "content_type": "image/webp",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w185/vgeIE6xvK8wTDH345bBsz6eMIOO.jpg",
+      "source": "response",
+      "resource_type": "image",
+      "content_type": "image/webp",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w185/kVRz1t86UbFH6ILg9Lw9z1sqxL1.jpg",
+      "source": "response",
+      "resource_type": "image",
+      "content_type": "image/webp",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://egotisticexcavateplywood.com/on.js",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/embed/86031/4-27"
+    },
+    {
+      "url": "https://egotisticexcavateplywood.com/on.js",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "application/javascript; charset=utf-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/embed/86031/4-27"
+    },
+    {
+      "url": "https://egotisticexcavateplywood.com/check.html",
+      "source": "request",
+      "resource_type": "document",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": ""
+    },
+    {
+      "url": "https://egotisticexcavateplywood.com/check.html",
+      "source": "response",
+      "resource_type": "document",
+      "content_type": "text/html; charset=utf-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": ""
+    },
+    {
+      "url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2",
+      "source": "request",
+      "resource_type": "document",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": ""
+    },
+    {
+      "url": "https://egotisticexcavateplywood.com/solid.gif?z=2095019&nojs=0&bavar=0&febuild=1.1.49-st&t=0&wcks=1&wgl=1&cnvs=1&os=-360&tz=UTC+360&ss=1&ls=1&bb=0&cti=2&fn=3&es=15&ge=2&th=Vj6&pcs=2&lang=en-US&pf=Win32&cd=24&vcv=Google%20Inc.%20(Google)&vcn=ANGLE%20(Google,%20Vulkan%201.3.0%20(SwiftShader%20Device%20(Subzero)%20(0x0000C0DE)),%20SwiftShader%20driver)&psr=6L1hC7zaHR0cHM6Ly9hbmltZWRla2hvLmFwcC9lcGkvZHItc3RvbmUtNHgyNy8&ix=0&x=801&y=801&md=0&psu=9CVaQDkaHR0cHM6Ly9hbmltZWRla2hvLmFwcC9lbWJlZC84NjAzMS80LTI3&afid=7153369169285380&dl=10&eclog=0&snc=0&ssc=0&vp=0&pkw=0&pload=1088&rlp=%5B0%2C26.900000002235174%2C125.5%2C64.5%2C713.1999999992549%2C858.6999999992549%2C698.5%2C301.5%2C0%5D&srw=1280&srh=720&im=1&cha=x86&chb=64&chbr=%22Not%3AA-Brand%22%3Bv%3D%2299%22%2C%20%22HeadlessChrome%22%3Bv%3D%22145%22%2C%20%22Chromium%22%3Bv%3D%22145%22&chf=%22Not%3AA-Brand%22%3Bv%3D%2299.0.0.0%22%2C%20%22HeadlessChrome%22%3Bv%3D%22145.0.7632.6%22%2C%20%22Chromium%22%3Bv%3D%22145.0.7632.6%22&chm=false&chmd=&chp=Windows&chv=19.0.0&cs=5",
+      "source": "request",
+      "resource_type": "ping",
+      "content_type": "",
+      "method": "POST",
+      "status": null,
+      "frame_url": "https://animedekho.app/embed/86031/4-27"
+    },
+    {
+      "url": "https://egotisticexcavateplywood.com/get/2095019?id=2095019&jp=_clmdkfaskmjdcsvknvdjva&dr=49&cuaa=1&nojs=0&bavar=0&febuild=1.1.49-st&t=0&wcks=1&wgl=1&cnvs=1&os=-360&tz=UTC+360&ss=1&ls=1&bb=0&cti=2&fn=3&es=15&ge=2&th=Vj6&pcs=2&lang=en-US&pf=Win32&cd=24&vcv=Google%20Inc.%20(Google)&vcn=ANGLE%20(Google,%20Vulkan%201.3.0%20(SwiftShader%20Device%20(Subzero)%20(0x0000C0DE)),%20SwiftShader%20driver)&psr=6L1hC7zaHR0cHM6Ly9hbmltZWRla2hvLmFwcC9lcGkvZHItc3RvbmUtNHgyNy8&ix=0&x=801&y=801&md=0&psu=9CVaQDkaHR0cHM6Ly9hbmltZWRla2hvLmFwcC9lbWJlZC84NjAzMS80LTI3&afid=7153369169285380&dl=10&eclog=0&snc=0&ssc=0&vp=0&pkw=0&pload=1088&rlp=%5B0%2C26.900000002235174%2C125.5%2C64.5%2C713.1999999992549%2C858.6999999992549%2C698.5%2C301.5%2C0%5D&srw=1280&srh=720&im=1&cha=x86&chb=64&chbr=%22Not%3AA-Brand%22%3Bv%3D%2299%22%2C%20%22HeadlessChrome%22%3Bv%3D%22145%22%2C%20%22Chromium%22%3Bv%3D%22145%22&chf=%22Not%3AA-Brand%22%3Bv%3D%2299.0.0.0%22%2C%20%22HeadlessChrome%22%3Bv%3D%22145.0.7632.6%22%2C%20%22Chromium%22%3Bv%3D%22145.0.7632.6%22&chm=false&chmd=&chp=Windows&chv=19.0.0&cs=5&uf=0",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/embed/86031/4-27"
+    },
+    {
+      "url": "https://egotisticexcavateplywood.com/solid.gif?z=2095019&nojs=0&bavar=0&febuild=1.1.49-st&t=0&wcks=1&wgl=1&cnvs=1&os=-360&tz=UTC+360&ss=1&ls=1&bb=0&cti=2&fn=3&es=15&ge=2&th=Vj6&pcs=2&lang=en-US&pf=Win32&cd=24&vcv=Google%20Inc.%20(Google)&vcn=ANGLE%20(Google,%20Vulkan%201.3.0%20(SwiftShader%20Device%20(Subzero)%20(0x0000C0DE)),%20SwiftShader%20driver)&psr=rFctGILaHR0cHM6Ly9hbmltZWRla2hvLmFwcC9lcGkvZHItc3RvbmUtNHgyNy8&ix=0&x=922&y=616&md=0&psu=GnV0xgHaHR0cHM6Ly9hbmltZWRla2hvLmFwcC9lbWJlZC84NjAzMS80LTI3&afid=3494194472029444&dl=10&eclog=0&snc=0&ssc=0&vp=0&pkw=0&pload=915&rlp=%5B0%2C0%2C0%2C0%2C864.1000000014901%2C837%2C548.5%2C0%2C0%5D&srw=1280&srh=720&im=1&cha=x86&chb=64&chbr=%22Not%3AA-Brand%22%3Bv%3D%2299%22%2C%20%22HeadlessChrome%22%3Bv%3D%22145%22%2C%20%22Chromium%22%3Bv%3D%22145%22&chf=%22Not%3AA-Brand%22%3Bv%3D%2299.0.0.0%22%2C%20%22HeadlessChrome%22%3Bv%3D%22145.0.7632.6%22%2C%20%22Chromium%22%3Bv%3D%22145.0.7632.6%22&chm=false&chmd=&chp=Windows&chv=19.0.0&cs=5",
+      "source": "request",
+      "resource_type": "ping",
+      "content_type": "",
+      "method": "POST",
+      "status": null,
+      "frame_url": "https://animedekho.app/embed/86031/4-27"
+    },
+    {
+      "url": "https://egotisticexcavateplywood.com/get/2095019?id=2095019&jp=_clvaoqlwitylwinhxfdpni&dr=49&cuaa=2&nojs=0&bavar=0&febuild=1.1.49-st&t=0&wcks=1&wgl=1&cnvs=1&os=-360&tz=UTC+360&ss=1&ls=1&bb=0&cti=2&fn=3&es=15&ge=2&th=Vj6&pcs=2&lang=en-US&pf=Win32&cd=24&vcv=Google%20Inc.%20(Google)&vcn=ANGLE%20(Google,%20Vulkan%201.3.0%20(SwiftShader%20Device%20(Subzero)%20(0x0000C0DE)),%20SwiftShader%20driver)&psr=rFctGILaHR0cHM6Ly9hbmltZWRla2hvLmFwcC9lcGkvZHItc3RvbmUtNHgyNy8&ix=0&x=922&y=616&md=0&psu=GnV0xgHaHR0cHM6Ly9hbmltZWRla2hvLmFwcC9lbWJlZC84NjAzMS80LTI3&afid=3494194472029444&dl=10&eclog=0&snc=0&ssc=0&vp=0&pkw=0&pload=915&rlp=%5B0%2C0%2C0%2C0%2C864.1000000014901%2C837%2C548.5%2C0%2C0%5D&srw=1280&srh=720&im=1&cha=x86&chb=64&chbr=%22Not%3AA-Brand%22%3Bv%3D%2299%22%2C%20%22HeadlessChrome%22%3Bv%3D%22145%22%2C%20%22Chromium%22%3Bv%3D%22145%22&chf=%22Not%3AA-Brand%22%3Bv%3D%2299.0.0.0%22%2C%20%22HeadlessChrome%22%3Bv%3D%22145.0.7632.6%22%2C%20%22Chromium%22%3Bv%3D%22145.0.7632.6%22&chm=false&chmd=&chp=Windows&chv=19.0.0&cs=5&uf=0",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/embed/86031/4-27"
+    },
+    {
+      "url": "https://egotisticexcavateplywood.com/solid.gif?z=2095019&nojs=0&bavar=0&febuild=1.1.49-st&t=0&wcks=1&wgl=1&cnvs=1&os=-360&tz=UTC+360&ss=1&ls=1&bb=0&cti=2&fn=3&es=15&ge=2&th=Vj6&pcs=2&lang=en-US&pf=Win32&cd=24&vcv=Google%20Inc.%20(Google)&vcn=ANGLE%20(Google,%20Vulkan%201.3.0%20(SwiftShader%20Device%20(Subzero)%20(0x0000C0DE)),%20SwiftShader%20driver)&psr=6L1hC7zaHR0cHM6Ly9hbmltZWRla2hvLmFwcC9lcGkvZHItc3RvbmUtNHgyNy8&ix=0&x=801&y=801&md=0&psu=9CVaQDkaHR0cHM6Ly9hbmltZWRla2hvLmFwcC9lbWJlZC84NjAzMS80LTI3&afid=7153369169285380&dl=10&eclog=0&snc=0&ssc=0&vp=0&pkw=0&pload=1088&rlp=%5B0%2C26.900000002235174%2C125.5%2C64.5%2C713.1999999992549%2C858.6999999992549%2C698.5%2C301.5%2C0%5D&srw=1280&srh=720&im=1&cha=x86&chb=64&chbr=%22Not%3AA-Brand%22%3Bv%3D%2299%22%2C%20%22HeadlessChrome%22%3Bv%3D%22145%22%2C%20%22Chromium%22%3Bv%3D%22145%22&chf=%22Not%3AA-Brand%22%3Bv%3D%2299.0.0.0%22%2C%20%22HeadlessChrome%22%3Bv%3D%22145.0.7632.6%22%2C%20%22Chromium%22%3Bv%3D%22145.0.7632.6%22&chm=false&chmd=&chp=Windows&chv=19.0.0&cs=5",
+      "source": "response",
+      "resource_type": "ping",
+      "content_type": "image/gif",
+      "method": "POST",
+      "status": 200,
+      "frame_url": "https://animedekho.app/embed/86031/4-27"
+    },
+    {
+      "url": "https://egotisticexcavateplywood.com/get/2095019?id=2095019&jp=_clmdkfaskmjdcsvknvdjva&dr=49&cuaa=1&nojs=0&bavar=0&febuild=1.1.49-st&t=0&wcks=1&wgl=1&cnvs=1&os=-360&tz=UTC+360&ss=1&ls=1&bb=0&cti=2&fn=3&es=15&ge=2&th=Vj6&pcs=2&lang=en-US&pf=Win32&cd=24&vcv=Google%20Inc.%20(Google)&vcn=ANGLE%20(Google,%20Vulkan%201.3.0%20(SwiftShader%20Device%20(Subzero)%20(0x0000C0DE)),%20SwiftShader%20driver)&psr=6L1hC7zaHR0cHM6Ly9hbmltZWRla2hvLmFwcC9lcGkvZHItc3RvbmUtNHgyNy8&ix=0&x=801&y=801&md=0&psu=9CVaQDkaHR0cHM6Ly9hbmltZWRla2hvLmFwcC9lbWJlZC84NjAzMS80LTI3&afid=7153369169285380&dl=10&eclog=0&snc=0&ssc=0&vp=0&pkw=0&pload=1088&rlp=%5B0%2C26.900000002235174%2C125.5%2C64.5%2C713.1999999992549%2C858.6999999992549%2C698.5%2C301.5%2C0%5D&srw=1280&srh=720&im=1&cha=x86&chb=64&chbr=%22Not%3AA-Brand%22%3Bv%3D%2299%22%2C%20%22HeadlessChrome%22%3Bv%3D%22145%22%2C%20%22Chromium%22%3Bv%3D%22145%22&chf=%22Not%3AA-Brand%22%3Bv%3D%2299.0.0.0%22%2C%20%22HeadlessChrome%22%3Bv%3D%22145.0.7632.6%22%2C%20%22Chromium%22%3Bv%3D%22145.0.7632.6%22&chm=false&chmd=&chp=Windows&chv=19.0.0&cs=5&uf=0",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "text/javascript; charset=utf-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/embed/86031/4-27"
+    },
+    {
+      "url": "https://egotisticexcavateplywood.com/sn/pr/2095019?id=2095019&jp=_clmdkfaskmjdcsvknvdjva&dr=49&cuaa=1&nojs=0&bavar=0&febuild=1.1.49-st&t=0&wcks=1&wgl=1&cnvs=1&os=-360&tz=UTC+360&ss=1&ls=1&bb=0&cti=2&fn=3&es=15&ge=2&th=Vj6&pcs=2&lang=en-US&pf=Win32&cd=24&vcv=Google%20Inc.%20(Google)&vcn=ANGLE%20(Google,%20Vulkan%201.3.0%20(SwiftShader%20Device%20(Subzero)%20(0x0000C0DE)),%20SwiftShader%20driver)&psr=6L1hC7zaHR0cHM6Ly9hbmltZWRla2hvLmFwcC9lcGkvZHItc3RvbmUtNHgyNy8&ix=0&x=801&y=801&md=0&psu=9CVaQDkaHR0cHM6Ly9hbmltZWRla2hvLmFwcC9lbWJlZC84NjAzMS80LTI3&afid=7153369169285380&dl=10&eclog=0&snc=0&ssc=0&vp=0&pkw=0&pload=1088&rlp=%5B0%2C26.900000002235174%2C125.5%2C64.5%2C713.1999999992549%2C858.6999999992549%2C698.5%2C301.5%2C0%5D&srw=1280&srh=720&im=1&cha=x86&chb=64&chbr=%22Not%3AA-Brand%22%3Bv%3D%2299%22%2C%20%22HeadlessChrome%22%3Bv%3D%22145%22%2C%20%22Chromium%22%3Bv%3D%22145%22&chf=%22Not%3AA-Brand%22%3Bv%3D%2299.0.0.0%22%2C%20%22HeadlessChrome%22%3Bv%3D%22145.0.7632.6%22%2C%20%22Chromium%22%3Bv%3D%22145.0.7632.6%22&chm=false&chmd=&chp=Windows&chv=19.0.0&cs=5&uf=0",
+      "source": "request",
+      "resource_type": "document",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": ""
+    },
+    {
+      "url": "https://egotisticexcavateplywood.com/profile.min.js",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/embed/86031/4-27"
+    },
+    {
+      "url": "https://egotisticexcavateplywood.com/solid.gif?z=2095019&nojs=0&bavar=0&febuild=1.1.49-st&t=0&wcks=1&wgl=1&cnvs=1&os=-360&tz=UTC+360&ss=1&ls=1&bb=0&cti=2&fn=3&es=15&ge=2&th=Vj6&pcs=2&lang=en-US&pf=Win32&cd=24&vcv=Google%20Inc.%20(Google)&vcn=ANGLE%20(Google,%20Vulkan%201.3.0%20(SwiftShader%20Device%20(Subzero)%20(0x0000C0DE)),%20SwiftShader%20driver)&psr=rFctGILaHR0cHM6Ly9hbmltZWRla2hvLmFwcC9lcGkvZHItc3RvbmUtNHgyNy8&ix=0&x=922&y=616&md=0&psu=GnV0xgHaHR0cHM6Ly9hbmltZWRla2hvLmFwcC9lbWJlZC84NjAzMS80LTI3&afid=3494194472029444&dl=10&eclog=0&snc=0&ssc=0&vp=0&pkw=0&pload=915&rlp=%5B0%2C0%2C0%2C0%2C864.1000000014901%2C837%2C548.5%2C0%2C0%5D&srw=1280&srh=720&im=1&cha=x86&chb=64&chbr=%22Not%3AA-Brand%22%3Bv%3D%2299%22%2C%20%22HeadlessChrome%22%3Bv%3D%22145%22%2C%20%22Chromium%22%3Bv%3D%22145%22&chf=%22Not%3AA-Brand%22%3Bv%3D%2299.0.0.0%22%2C%20%22HeadlessChrome%22%3Bv%3D%22145.0.7632.6%22%2C%20%22Chromium%22%3Bv%3D%22145.0.7632.6%22&chm=false&chmd=&chp=Windows&chv=19.0.0&cs=5",
+      "source": "response",
+      "resource_type": "ping",
+      "content_type": "image/gif",
+      "method": "POST",
+      "status": 200,
+      "frame_url": "https://animedekho.app/embed/86031/4-27"
+    },
+    {
+      "url": "https://egotisticexcavateplywood.com/get/2095019?id=2095019&jp=_clvaoqlwitylwinhxfdpni&dr=49&cuaa=2&nojs=0&bavar=0&febuild=1.1.49-st&t=0&wcks=1&wgl=1&cnvs=1&os=-360&tz=UTC+360&ss=1&ls=1&bb=0&cti=2&fn=3&es=15&ge=2&th=Vj6&pcs=2&lang=en-US&pf=Win32&cd=24&vcv=Google%20Inc.%20(Google)&vcn=ANGLE%20(Google,%20Vulkan%201.3.0%20(SwiftShader%20Device%20(Subzero)%20(0x0000C0DE)),%20SwiftShader%20driver)&psr=rFctGILaHR0cHM6Ly9hbmltZWRla2hvLmFwcC9lcGkvZHItc3RvbmUtNHgyNy8&ix=0&x=922&y=616&md=0&psu=GnV0xgHaHR0cHM6Ly9hbmltZWRla2hvLmFwcC9lbWJlZC84NjAzMS80LTI3&afid=3494194472029444&dl=10&eclog=0&snc=0&ssc=0&vp=0&pkw=0&pload=915&rlp=%5B0%2C0%2C0%2C0%2C864.1000000014901%2C837%2C548.5%2C0%2C0%5D&srw=1280&srh=720&im=1&cha=x86&chb=64&chbr=%22Not%3AA-Brand%22%3Bv%3D%2299%22%2C%20%22HeadlessChrome%22%3Bv%3D%22145%22%2C%20%22Chromium%22%3Bv%3D%22145%22&chf=%22Not%3AA-Brand%22%3Bv%3D%2299.0.0.0%22%2C%20%22HeadlessChrome%22%3Bv%3D%22145.0.7632.6%22%2C%20%22Chromium%22%3Bv%3D%22145.0.7632.6%22&chm=false&chmd=&chp=Windows&chv=19.0.0&cs=5&uf=0",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "text/javascript; charset=utf-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/embed/86031/4-27"
+    },
+    {
+      "url": "https://egotisticexcavateplywood.com/sn/pr/2095019?id=2095019&jp=_clvaoqlwitylwinhxfdpni&dr=49&cuaa=2&nojs=0&bavar=0&febuild=1.1.49-st&t=0&wcks=1&wgl=1&cnvs=1&os=-360&tz=UTC+360&ss=1&ls=1&bb=0&cti=2&fn=3&es=15&ge=2&th=Vj6&pcs=2&lang=en-US&pf=Win32&cd=24&vcv=Google%20Inc.%20(Google)&vcn=ANGLE%20(Google,%20Vulkan%201.3.0%20(SwiftShader%20Device%20(Subzero)%20(0x0000C0DE)),%20SwiftShader%20driver)&psr=rFctGILaHR0cHM6Ly9hbmltZWRla2hvLmFwcC9lcGkvZHItc3RvbmUtNHgyNy8&ix=0&x=922&y=616&md=0&psu=GnV0xgHaHR0cHM6Ly9hbmltZWRla2hvLmFwcC9lbWJlZC84NjAzMS80LTI3&afid=3494194472029444&dl=10&eclog=0&snc=0&ssc=0&vp=0&pkw=0&pload=915&rlp=%5B0%2C0%2C0%2C0%2C864.1000000014901%2C837%2C548.5%2C0%2C0%5D&srw=1280&srh=720&im=1&cha=x86&chb=64&chbr=%22Not%3AA-Brand%22%3Bv%3D%2299%22%2C%20%22HeadlessChrome%22%3Bv%3D%22145%22%2C%20%22Chromium%22%3Bv%3D%22145%22&chf=%22Not%3AA-Brand%22%3Bv%3D%2299.0.0.0%22%2C%20%22HeadlessChrome%22%3Bv%3D%22145.0.7632.6%22%2C%20%22Chromium%22%3Bv%3D%22145.0.7632.6%22&chm=false&chmd=&chp=Windows&chv=19.0.0&cs=5&uf=0",
+      "source": "request",
+      "resource_type": "document",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": ""
+    },
+    {
+      "url": "https://egotisticexcavateplywood.com/sn/pr/2095019?id=2095019&jp=_clmdkfaskmjdcsvknvdjva&dr=49&cuaa=1&nojs=0&bavar=0&febuild=1.1.49-st&t=0&wcks=1&wgl=1&cnvs=1&os=-360&tz=UTC+360&ss=1&ls=1&bb=0&cti=2&fn=3&es=15&ge=2&th=Vj6&pcs=2&lang=en-US&pf=Win32&cd=24&vcv=Google%20Inc.%20(Google)&vcn=ANGLE%20(Google,%20Vulkan%201.3.0%20(SwiftShader%20Device%20(Subzero)%20(0x0000C0DE)),%20SwiftShader%20driver)&psr=6L1hC7zaHR0cHM6Ly9hbmltZWRla2hvLmFwcC9lcGkvZHItc3RvbmUtNHgyNy8&ix=0&x=801&y=801&md=0&psu=9CVaQDkaHR0cHM6Ly9hbmltZWRla2hvLmFwcC9lbWJlZC84NjAzMS80LTI3&afid=7153369169285380&dl=10&eclog=0&snc=0&ssc=0&vp=0&pkw=0&pload=1088&rlp=%5B0%2C26.900000002235174%2C125.5%2C64.5%2C713.1999999992549%2C858.6999999992549%2C698.5%2C301.5%2C0%5D&srw=1280&srh=720&im=1&cha=x86&chb=64&chbr=%22Not%3AA-Brand%22%3Bv%3D%2299%22%2C%20%22HeadlessChrome%22%3Bv%3D%22145%22%2C%20%22Chromium%22%3Bv%3D%22145%22&chf=%22Not%3AA-Brand%22%3Bv%3D%2299.0.0.0%22%2C%20%22HeadlessChrome%22%3Bv%3D%22145.0.7632.6%22%2C%20%22Chromium%22%3Bv%3D%22145.0.7632.6%22&chm=false&chmd=&chp=Windows&chv=19.0.0&cs=5&uf=0",
+      "source": "response",
+      "resource_type": "document",
+      "content_type": "text/html; charset=utf-8",
+      "method": "GET",
+      "status": 302,
+      "frame_url": ""
+    },
+    {
+      "url": "https://coosync.com/sn/c?zoneid=2095019&eucx=3&srp=VSIlk3IIOokt0QH5vR7_M3P1EzJj3uycbM5-3JChPciP2fpV5TLXzleAfBb8xFc-wPrA4Zm_12JE_HuysYK6qxFwNKa9-f4Lab_l86OOE2sy-ysfVFaE_ODKoQOO2sQ=&im=1&wcks=1&ix=1",
+      "source": "request",
+      "resource_type": "document",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": ""
+    },
+    {
+      "url": "https://egotisticexcavateplywood.com/profile.min.js",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "application/javascript; charset=utf-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/embed/86031/4-27"
+    },
+    {
+      "url": "https://coosync.com/sn/c?zoneid=2095019&eucx=3&srp=VSIlk3IIOokt0QH5vR7_M3P1EzJj3uycbM5-3JChPciP2fpV5TLXzleAfBb8xFc-wPrA4Zm_12JE_HuysYK6qxFwNKa9-f4Lab_l86OOE2sy-ysfVFaE_ODKoQOO2sQ=&im=1&wcks=1&ix=1",
+      "source": "response",
+      "resource_type": "document",
+      "content_type": "text/html; charset=utf-8",
+      "method": "GET",
+      "status": 302,
+      "frame_url": ""
+    },
+    {
+      "url": "https://egotisticexcavateplywood.com/sn/ps/2095019?eucx=3&im=1&ix=1&puid=0&so=1&wcks=1",
+      "source": "request",
+      "resource_type": "document",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": ""
+    },
+    {
+      "url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2",
+      "source": "response",
+      "resource_type": "document",
+      "content_type": "text/html; charset=utf-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": ""
+    },
+    {
+      "url": "https://egotisticexcavateplywood.com/profile/2095019/avatar.gif?psp=X-aHR6rUra8C15-pPe8mbaJLOkMT42VLstELYVBvzA2dp2sHf_XcVVVTBD_L35ArriqC4rBKuR0xaiSZCByFFOCVyFPtTkjrjq5EQ2MZsUOa9W6nf_JTBKW1X1wy4Su0c537sz4QkYgoFf6Q2bl-2o7O2wbJwCOLRF8NtrjKk9GxOXeMg1i3Hl0xCqtKbRpmS-YJdfRrhd6s3tazt3y7iqkSx8Ob_xD5KeKbjKlv6PtimwgmkYJYt6_QKSpAbGdO_Od3RcwwdXWGZrtU_4165gGr5uLMcQUPKW7OIKmOYvD4bPm_WaqhAIw5P--4XjkCHFgmcgI8KdH0vbBeZNRgDFiA54zRqCXSt6zOn4K98PM1yoBE6_i122N4TaIeNtoF3sIA&eucx=3&nojs=0&bavar=0&febuild=1.1.49&t=0&wcks=1&wgl=1&cnvs=1&os=-360&tz=UTC+360&ss=1&ls=1&bb=0&cti=2&fn=3&es=15&ge=2&th=Vj6&pcs=2&lang=en-US&pf=Win32&cd=24&vcv=Google%20Inc.%20(Google)&vcn=ANGLE%20(Google,%20Vulkan%201.3.0%20(SwiftShader%20Device%20(Subzero)%20(0x0000C0DE)),%20SwiftShader%20driver)&psr=6GjtG0AaHR0cHM6Ly9hbmltZWRla2hvLmFwcC9lcGkvZHItc3RvbmUtNHgyNy8&ix=0&x=801&y=801&md=0&psu=gGsk6MQaHR0cHM6Ly9hbmltZWRla2hvLmFwcC9lbWJlZC84NjAzMS80LTI3&afid=2931244518624004&dl=10&eclog=1&tp=0&vp=0&pkw=0&pload=1098&rlp=%5B0%2C26.900000002235174%2C125.5%2C64.5%2C741.9999999962747%2C1220.6000000014901%2C1044.5%2C663.4000000022352%2C1%5D&srw=1280&srh=720&im=1&cha=x86&chb=64&chbr=%22Not%3AA-Brand%22%3Bv%3D%2299%22%2C%20%22HeadlessChrome%22%3Bv%3D%22145%22%2C%20%22Chromium%22%3Bv%3D%22145%22&chf=%22Not%3AA-Brand%22%3Bv%3D%2299.0.0.0%22%2C%20%22HeadlessChrome%22%3Bv%3D%22145.0.7632.6%22%2C%20%22Chromium%22%3Bv%3D%22145.0.7632.6%22&chm=false&chmd=&chp=Windows&chv=19.0.0&cs=5",
+      "source": "request",
+      "resource_type": "ping",
+      "content_type": "",
+      "method": "POST",
+      "status": null,
+      "frame_url": "https://animedekho.app/embed/86031/4-27"
+    },
+    {
+      "url": "https://code.jquery.com/jquery-1.12.4.min.js",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/countup",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn21.top/player/assets/scripts.php?v=7",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn21.top/player/assets/remodal/remodal.min.js",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn21.top/player/assets/remodal/remodal-default-theme.css",
+      "source": "request",
+      "resource_type": "stylesheet",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn21.top/player/assets/remodal/remodal.css",
+      "source": "request",
+      "resource_type": "stylesheet",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://maxcdn.bootstrapcdn.com/font-awesome/latest/css/font-awesome.min.css",
+      "source": "request",
+      "resource_type": "stylesheet",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn21.top/player/assets/jwplayer/subtitlemanager/close.png",
+      "source": "request",
+      "resource_type": "image",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://egotisticexcavateplywood.com/profile/2095019/avatar.gif?psp=QoLeRRSh7iLwzVjMI7FfED5ccvkVng6oJqeuxr5VcDJNTBXRCAIMXnuBE8PTMzdk2l9RWuxheVUfrH8160Gt_TGsLheM2Xi1T-FsZLYPokhQ1jj3cQeDVYmHRUJTSIu3BsPBdZa0Zv2fPgQTDgXKZCOdTWF2jon2ApHiFxcWqKDURPn70RCcMQA6BnmithWmd_J-K8Y_usRDse04WT3jmcwnGCfiDk8ngX27eKb5Z0Bu9TIoX2RGNueXsjLYLF3FOgBQ2s5Egj-jGkAJFgcYPUK3JpDhHe99kDIoVlCQ5WwevjGdxv28tNvQmcinnjDCW1fsEom-P94poVLaEnPrsLjMz3cNdCbQO0ebHOd7DSOE9ssEe6t4r7ySd5YHJFX5Eu6M&eucx=3&nojs=0&bavar=0&febuild=1.1.49&t=0&wcks=1&wgl=1&cnvs=1&os=-360&tz=UTC+360&ss=1&ls=1&bb=0&cti=2&fn=3&es=15&ge=2&th=Vj6&pcs=2&lang=en-US&pf=Win32&cd=24&vcv=Google%20Inc.%20(Google)&vcn=ANGLE%20(Google,%20Vulkan%201.3.0%20(SwiftShader%20Device%20(Subzero)%20(0x0000C0DE)),%20SwiftShader%20driver)&psr=Gse69TyaHR0cHM6Ly9hbmltZWRla2hvLmFwcC9lcGkvZHItc3RvbmUtNHgyNy8&ix=0&x=922&y=616&md=0&psu=IquEbQ4aHR0cHM6Ly9hbmltZWRla2hvLmFwcC9lbWJlZC84NjAzMS80LTI3&afid=7434844146028292&dl=10&eclog=1&tp=0&vp=0&pkw=0&pload=922&rlp=%5B0%2C0%2C0%2C0%2C896.3000000007451%2C1094.3999999947846%2C793.0999999977648%2C257.3999999947846%2C1%5D&srw=1280&srh=720&im=1&cha=x86&chb=64&chbr=%22Not%3AA-Brand%22%3Bv%3D%2299%22%2C%20%22HeadlessChrome%22%3Bv%3D%22145%22%2C%20%22Chromium%22%3Bv%3D%22145%22&chf=%22Not%3AA-Brand%22%3Bv%3D%2299.0.0.0%22%2C%20%22HeadlessChrome%22%3Bv%3D%22145.0.7632.6%22%2C%20%22Chromium%22%3Bv%3D%22145.0.7632.6%22&chm=false&chmd=&chp=Windows&chv=19.0.0&cs=5",
+      "source": "request",
+      "resource_type": "ping",
+      "content_type": "",
+      "method": "POST",
+      "status": null,
+      "frame_url": "https://animedekho.app/embed/86031/4-27"
+    },
+    {
+      "url": "https://maxcdn.bootstrapcdn.com/font-awesome/latest/css/font-awesome.min.css",
+      "source": "response",
+      "resource_type": "stylesheet",
+      "content_type": "text/css; charset=utf-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/countup",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "application/javascript; charset=utf-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://code.jquery.com/jquery-1.12.4.min.js",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "application/javascript; charset=utf-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn21.top/player/assets/remodal/remodal-default-theme.css",
+      "source": "response",
+      "resource_type": "stylesheet",
+      "content_type": "text/css",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn21.top/player/assets/remodal/remodal.css",
+      "source": "response",
+      "resource_type": "stylesheet",
+      "content_type": "text/css",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn21.top/player/assets/remodal/remodal.min.js",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "application/javascript",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://egotisticexcavateplywood.com/sn/pr/2095019?id=2095019&jp=_clvaoqlwitylwinhxfdpni&dr=49&cuaa=2&nojs=0&bavar=0&febuild=1.1.49-st&t=0&wcks=1&wgl=1&cnvs=1&os=-360&tz=UTC+360&ss=1&ls=1&bb=0&cti=2&fn=3&es=15&ge=2&th=Vj6&pcs=2&lang=en-US&pf=Win32&cd=24&vcv=Google%20Inc.%20(Google)&vcn=ANGLE%20(Google,%20Vulkan%201.3.0%20(SwiftShader%20Device%20(Subzero)%20(0x0000C0DE)),%20SwiftShader%20driver)&psr=rFctGILaHR0cHM6Ly9hbmltZWRla2hvLmFwcC9lcGkvZHItc3RvbmUtNHgyNy8&ix=0&x=922&y=616&md=0&psu=GnV0xgHaHR0cHM6Ly9hbmltZWRla2hvLmFwcC9lbWJlZC84NjAzMS80LTI3&afid=3494194472029444&dl=10&eclog=0&snc=0&ssc=0&vp=0&pkw=0&pload=915&rlp=%5B0%2C0%2C0%2C0%2C864.1000000014901%2C837%2C548.5%2C0%2C0%5D&srw=1280&srh=720&im=1&cha=x86&chb=64&chbr=%22Not%3AA-Brand%22%3Bv%3D%2299%22%2C%20%22HeadlessChrome%22%3Bv%3D%22145%22%2C%20%22Chromium%22%3Bv%3D%22145%22&chf=%22Not%3AA-Brand%22%3Bv%3D%2299.0.0.0%22%2C%20%22HeadlessChrome%22%3Bv%3D%22145.0.7632.6%22%2C%20%22Chromium%22%3Bv%3D%22145.0.7632.6%22&chm=false&chmd=&chp=Windows&chv=19.0.0&cs=5&uf=0",
+      "source": "response",
+      "resource_type": "document",
+      "content_type": "text/html; charset=utf-8",
+      "method": "GET",
+      "status": 302,
+      "frame_url": ""
+    },
+    {
+      "url": "https://coosync.com/sn/c?zoneid=2095019&eucx=3&srp=oyuco1XxCM5RhbuLbRO42xgzfL37ZPF-WBMI8OrAtU9tOOPF_ruu8_CkpK65hptnz5Hu6thYVKKVaqgCmh8Bg6CqtZZsqMV7uBGoRgFEZMJ1n5T-e3R_OUKBYq-4D4o=&im=1&wcks=1&ix=1",
+      "source": "request",
+      "resource_type": "document",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": ""
+    },
+    {
+      "url": "https://egotisticexcavateplywood.com/sn/ps/2095019?eucx=3&im=1&ix=1&puid=0&so=1&wcks=1",
+      "source": "response",
+      "resource_type": "document",
+      "content_type": "text/html; charset=utf-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": ""
+    },
+    {
+      "url": "https://coosync.com/sn/c?zoneid=2095019&eucx=3&srp=oyuco1XxCM5RhbuLbRO42xgzfL37ZPF-WBMI8OrAtU9tOOPF_ruu8_CkpK65hptnz5Hu6thYVKKVaqgCmh8Bg6CqtZZsqMV7uBGoRgFEZMJ1n5T-e3R_OUKBYq-4D4o=&im=1&wcks=1&ix=1",
+      "source": "response",
+      "resource_type": "document",
+      "content_type": "text/html; charset=utf-8",
+      "method": "GET",
+      "status": 302,
+      "frame_url": ""
+    },
+    {
+      "url": "https://egotisticexcavateplywood.com/profile/2095019/avatar.gif?psp=X-aHR6rUra8C15-pPe8mbaJLOkMT42VLstELYVBvzA2dp2sHf_XcVVVTBD_L35ArriqC4rBKuR0xaiSZCByFFOCVyFPtTkjrjq5EQ2MZsUOa9W6nf_JTBKW1X1wy4Su0c537sz4QkYgoFf6Q2bl-2o7O2wbJwCOLRF8NtrjKk9GxOXeMg1i3Hl0xCqtKbRpmS-YJdfRrhd6s3tazt3y7iqkSx8Ob_xD5KeKbjKlv6PtimwgmkYJYt6_QKSpAbGdO_Od3RcwwdXWGZrtU_4165gGr5uLMcQUPKW7OIKmOYvD4bPm_WaqhAIw5P--4XjkCHFgmcgI8KdH0vbBeZNRgDFiA54zRqCXSt6zOn4K98PM1yoBE6_i122N4TaIeNtoF3sIA&eucx=3&nojs=0&bavar=0&febuild=1.1.49&t=0&wcks=1&wgl=1&cnvs=1&os=-360&tz=UTC+360&ss=1&ls=1&bb=0&cti=2&fn=3&es=15&ge=2&th=Vj6&pcs=2&lang=en-US&pf=Win32&cd=24&vcv=Google%20Inc.%20(Google)&vcn=ANGLE%20(Google,%20Vulkan%201.3.0%20(SwiftShader%20Device%20(Subzero)%20(0x0000C0DE)),%20SwiftShader%20driver)&psr=6GjtG0AaHR0cHM6Ly9hbmltZWRla2hvLmFwcC9lcGkvZHItc3RvbmUtNHgyNy8&ix=0&x=801&y=801&md=0&psu=gGsk6MQaHR0cHM6Ly9hbmltZWRla2hvLmFwcC9lbWJlZC84NjAzMS80LTI3&afid=2931244518624004&dl=10&eclog=1&tp=0&vp=0&pkw=0&pload=1098&rlp=%5B0%2C26.900000002235174%2C125.5%2C64.5%2C741.9999999962747%2C1220.6000000014901%2C1044.5%2C663.4000000022352%2C1%5D&srw=1280&srh=720&im=1&cha=x86&chb=64&chbr=%22Not%3AA-Brand%22%3Bv%3D%2299%22%2C%20%22HeadlessChrome%22%3Bv%3D%22145%22%2C%20%22Chromium%22%3Bv%3D%22145%22&chf=%22Not%3AA-Brand%22%3Bv%3D%2299.0.0.0%22%2C%20%22HeadlessChrome%22%3Bv%3D%22145.0.7632.6%22%2C%20%22Chromium%22%3Bv%3D%22145.0.7632.6%22&chm=false&chmd=&chp=Windows&chv=19.0.0&cs=5",
+      "source": "response",
+      "resource_type": "ping",
+      "content_type": "image/gif",
+      "method": "POST",
+      "status": 200,
+      "frame_url": "https://animedekho.app/embed/86031/4-27"
+    },
+    {
+      "url": "https://egotisticexcavateplywood.com/profile/2095019/avatar.gif?psp=QoLeRRSh7iLwzVjMI7FfED5ccvkVng6oJqeuxr5VcDJNTBXRCAIMXnuBE8PTMzdk2l9RWuxheVUfrH8160Gt_TGsLheM2Xi1T-FsZLYPokhQ1jj3cQeDVYmHRUJTSIu3BsPBdZa0Zv2fPgQTDgXKZCOdTWF2jon2ApHiFxcWqKDURPn70RCcMQA6BnmithWmd_J-K8Y_usRDse04WT3jmcwnGCfiDk8ngX27eKb5Z0Bu9TIoX2RGNueXsjLYLF3FOgBQ2s5Egj-jGkAJFgcYPUK3JpDhHe99kDIoVlCQ5WwevjGdxv28tNvQmcinnjDCW1fsEom-P94poVLaEnPrsLjMz3cNdCbQO0ebHOd7DSOE9ssEe6t4r7ySd5YHJFX5Eu6M&eucx=3&nojs=0&bavar=0&febuild=1.1.49&t=0&wcks=1&wgl=1&cnvs=1&os=-360&tz=UTC+360&ss=1&ls=1&bb=0&cti=2&fn=3&es=15&ge=2&th=Vj6&pcs=2&lang=en-US&pf=Win32&cd=24&vcv=Google%20Inc.%20(Google)&vcn=ANGLE%20(Google,%20Vulkan%201.3.0%20(SwiftShader%20Device%20(Subzero)%20(0x0000C0DE)),%20SwiftShader%20driver)&psr=Gse69TyaHR0cHM6Ly9hbmltZWRla2hvLmFwcC9lcGkvZHItc3RvbmUtNHgyNy8&ix=0&x=922&y=616&md=0&psu=IquEbQ4aHR0cHM6Ly9hbmltZWRla2hvLmFwcC9lbWJlZC84NjAzMS80LTI3&afid=7434844146028292&dl=10&eclog=1&tp=0&vp=0&pkw=0&pload=922&rlp=%5B0%2C0%2C0%2C0%2C896.3000000007451%2C1094.3999999947846%2C793.0999999977648%2C257.3999999947846%2C1%5D&srw=1280&srh=720&im=1&cha=x86&chb=64&chbr=%22Not%3AA-Brand%22%3Bv%3D%2299%22%2C%20%22HeadlessChrome%22%3Bv%3D%22145%22%2C%20%22Chromium%22%3Bv%3D%22145%22&chf=%22Not%3AA-Brand%22%3Bv%3D%2299.0.0.0%22%2C%20%22HeadlessChrome%22%3Bv%3D%22145.0.7632.6%22%2C%20%22Chromium%22%3Bv%3D%22145.0.7632.6%22&chm=false&chmd=&chp=Windows&chv=19.0.0&cs=5",
+      "source": "response",
+      "resource_type": "ping",
+      "content_type": "image/gif",
+      "method": "POST",
+      "status": 200,
+      "frame_url": "https://animedekho.app/embed/86031/4-27"
+    },
+    {
+      "url": "https://as-cdn21.top/player/assets/jwplayer/subtitlemanager/close.png",
+      "source": "response",
+      "resource_type": "image",
+      "content_type": "image/png",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn21.top/player/assets/scripts.php?v=7",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "application/javascript; charset=utf-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn21.top/player/assets/images/loading.svg",
+      "source": "request",
+      "resource_type": "image",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn21.top/player/index.php?data=9dcb6feace6c0d8d79ca29db1bcc5dd2&do=getVideo",
+      "source": "request",
+      "resource_type": "xhr",
+      "content_type": "",
+      "method": "POST",
+      "status": null,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn21.top/player/assets/images/loading.svg",
+      "source": "response",
+      "resource_type": "image",
+      "content_type": "image/svg+xml",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn21.top/cdn-cgi/rum?",
+      "source": "request",
+      "resource_type": "xhr",
+      "content_type": "",
+      "method": "POST",
+      "status": null,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn21.top/player/index.php?data=9dcb6feace6c0d8d79ca29db1bcc5dd2&do=getVideo",
+      "source": "response",
+      "resource_type": "xhr",
+      "content_type": "text/html; charset=utf-8",
+      "method": "POST",
+      "status": 200,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://ssl.p.jwpcdn.com/player/v/8.33.1/jwplayer.js",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn21.top/cdn-cgi/rum?",
+      "source": "response",
+      "resource_type": "xhr",
+      "content_type": "text/plain",
+      "method": "POST",
+      "status": 204,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://ssl.p.jwpcdn.com/player/v/8.33.1/jwplayer.js",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "application/javascript",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn21.top/player/assets/jwplayer/subtitlemanager/SubtitleManager.css",
+      "source": "request",
+      "resource_type": "stylesheet",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn21.top/player/assets/jwplayer/subtitlemanager/SubtitleManager.css",
+      "source": "response",
+      "resource_type": "stylesheet",
+      "content_type": "text/css",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn21.top/player/assets/jwplayer/subtitlemanager/SubtitleManager.js?v=4",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn21.top/player/assets/jwplayer/subtitlemanager/SubtitleManager.js?v=4",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "application/javascript",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://ssl.p.jwpcdn.com/player/v/8.33.1/jwpsrv.js",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://ssl.p.jwpcdn.com/player/v/8.33.1/jwplayer.core.controls.js",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://ssl.p.jwpcdn.com/player/v/8.33.1/provider.hlsjs.js",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://ssl.p.jwpcdn.com/player/v/8.33.1/jwpsrv.js",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "application/javascript",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://ssl.p.jwpcdn.com/player/v/8.33.1/jwplayer.core.controls.js",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "application/javascript",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://ssl.p.jwpcdn.com/player/v/8.33.1/provider.hlsjs.js",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "application/javascript",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn24.top/p/jZ8aGjs94uWYnyaODk64TmpyzryeQ4oduc2vgrdwhjVKN_Pg0LfQYdNYdncnB1gJ0Q_Ej3pCEvkw0Cr8Vwx5WeWYC9xCtXG6qMqi1_ndTGY.jpg",
+      "source": "request",
+      "resource_type": "xhr",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn24.top/p/jZ8aGjs94uWYnyaODk64TmpyzryeQ4oduc2vgrdwhjVKN_Pg0LfQYdNYdncnB1gJ0Q_Ej3pCEvkw0Cr8Vwx5WYTv7rCT9oO7k5V5VzGb7Wk.jpg",
+      "source": "request",
+      "resource_type": "xhr",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn24.top/p/jZ8aGjs94uWYnyaODk64TmpyzryeQ4oduc2vgrdwhjVKN_Pg0LfQYdNYdncnB1gJ0Q_Ej3pCEvkw0Cr8Vwx5WbFNtqQraibHKV-4iPK_I7Y.jpg",
+      "source": "request",
+      "resource_type": "xhr",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://ssl.p.jwpcdn.com/player/v/8.33.1/polyfills.webvtt.js",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn24.top/p/jZ8aGjs94uWYnyaODk64TmpyzryeQ4oduc2vgrdwhjUXbWc3FjN4VB6cDQ_icdwjvi_PZprz12h23i1drROYMQ.jpg",
+      "source": "request",
+      "resource_type": "xhr",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn21.top/player/assets/jwplayer/subtitlemanager/subtitle-settings.svg",
+      "source": "request",
+      "resource_type": "image",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn21.top/player/assets/normalize.css",
+      "source": "request",
+      "resource_type": "stylesheet",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn23.top/p/jZ8aGjs94uWYnyaODk64TmpyzryeQ4oduc2vgrdwhjUXbWc3FjN4VB6cDQ_icdwjTUWtb_-idNNbSzVwxwzXbQ.jpg",
+      "source": "request",
+      "resource_type": "image",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://ssl.p.jwpcdn.com/player/v/8.33.1/polyfills.webvtt.js",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "application/javascript",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn21.top/cdn/hls/c82e85783aa07e54b7b35629034e59c8/master.m3u8?md5=GlIbMdlBMg64bxEN0Sbg1g&expires=1777576042",
+      "source": "request",
+      "resource_type": "xhr",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn24.top/p/jZ8aGjs94uWYnyaODk64TmpyzryeQ4oduc2vgrdwhjVKN_Pg0LfQYdNYdncnB1gJ0Q_Ej3pCEvkw0Cr8Vwx5WeWYC9xCtXG6qMqi1_ndTGY.jpg",
+      "source": "response",
+      "resource_type": "xhr",
+      "content_type": "text/html",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn24.top/p/jZ8aGjs94uWYnyaODk64TmpyzryeQ4oduc2vgrdwhjVKN_Pg0LfQYdNYdncnB1gJ0Q_Ej3pCEvkw0Cr8Vwx5WYTv7rCT9oO7k5V5VzGb7Wk.jpg",
+      "source": "response",
+      "resource_type": "xhr",
+      "content_type": "text/html",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn24.top/p/jZ8aGjs94uWYnyaODk64TmpyzryeQ4oduc2vgrdwhjUXbWc3FjN4VB6cDQ_icdwjvi_PZprz12h23i1drROYMQ.jpg",
+      "source": "response",
+      "resource_type": "xhr",
+      "content_type": "",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn24.top/p/jZ8aGjs94uWYnyaODk64TmpyzryeQ4oduc2vgrdwhjUXbWc3FjN4VB6cDQ_icdwjzdh1UGjXpM65GGDApo7O-A.jpg",
+      "source": "request",
+      "resource_type": "image",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn24.top/p/jZ8aGjs94uWYnyaODk64TmpyzryeQ4oduc2vgrdwhjVKN_Pg0LfQYdNYdncnB1gJ0Q_Ej3pCEvkw0Cr8Vwx5WbFNtqQraibHKV-4iPK_I7Y.jpg",
+      "source": "response",
+      "resource_type": "xhr",
+      "content_type": "text/html",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn24.top/p/jZ8aGjs94uWYnyaODk64TmpyzryeQ4oduc2vgrdwhjUXbWc3FjN4VB6cDQ_icdwjzdh1UGjXpM65GGDApo7O-A.jpg",
+      "source": "response",
+      "resource_type": "image",
+      "content_type": "image/jpeg",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn21.top/player/assets/normalize.css",
+      "source": "response",
+      "resource_type": "stylesheet",
+      "content_type": "text/css",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn21.top/player/assets/style.css",
+      "source": "request",
+      "resource_type": "stylesheet",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn21.top/player/assets/jwplayer/subtitlemanager/subtitle-settings.svg",
+      "source": "response",
+      "resource_type": "image",
+      "content_type": "image/svg+xml",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn21.top/cdn/hls/c82e85783aa07e54b7b35629034e59c8/master.m3u8?md5=GlIbMdlBMg64bxEN0Sbg1g&expires=1777576042",
+      "source": "response",
+      "resource_type": "xhr",
+      "content_type": "application/x-mpegURL",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn21.top/hls/YWVhcDVqb1hKVFdIUU1seldvS3kwaGlTOS9YVmlCck8zSDlyMHg4VVN4aTJEZGN4Z2JIUWpEK2YxbjB4VHZ0Mmx5UWZSVTFEa3JOUDlzZjNTMFdadmtWVGxmS0J1YkY5UDAzbE5SQ1B2UFlqOVRxUExIV0RpQ0IwaVNwWm0rb1o3bWJhbkJNWDVxOTNsWE5GMndKdkVodnV2UE00b2xuajNndkkrMmMxU0dYd2dPdnhqNkVoVzhpRCswQkRxNFc4blM5cm0yempIYjRhdFMzSHE3NHRja2xMQVNCem1xcXhTdXV4WG92WG1iRTVhYmdtUHh1ZGFGZEtsT0w4TDlMREtIRWduRk92ZFM2TGJybFFpa0FpRGNNMkhEbERjRS9pZkFlNGliYWJxaDA9",
+      "source": "request",
+      "resource_type": "xhr",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn21.top/hls/YWVhcDVqb1hKVFdIUU1seldvS3kwaGlTOS9YVmlCck8zSDlyMHg4VVN4aTJEZGN4Z2JIUWpEK2YxbjB4VHZ0Mmg1N01mM096djdWZFRWaWh0NzVuRjVYKzRJRjhmMWhWazl4ZnkrVFRtdGQ2czNCWTdWZG1HdXN3VGx2WWlDblEzSnlHeTFjL1RRQ000ZUFQT0M4dEtQWW9pY2pqcEZURjE4dFdNaEYvS2ROdSs1WThYVnR5SGdqSVRyNjNxRmNpeFJsbWlGLzhHei8zVUVzN2FybkU3OGVyNExkQUV5NUZhbWhaY2tpTHdtdS9TczhlSlZzOWs5YnpiYTVobGdDNU9xQWc5Sk1vRUs3RXZjQytJT0pybXdGcEVrTVkrZmhnWG5HQUFBYXVpT1E9",
+      "source": "request",
+      "resource_type": "xhr",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://prd.jwpltx.com/v1/jwplayer6/ping.gif?h=-1297270642&e=cpt&n=1689551257006697&aid=I9GYCF3cEeOTIBIxOQfUww&amp=0&at=1&c=-1&ccp=0&cp=0&d=1&eb=1&ed=2&emi=1wewrdm1fo09&i=1&lid=195mwo7gbn98&lsa=set&mt=0&pbd=1&pbr=1&pgi=9t60yi1hgnnk&ph=0&pii=0&pl=616&plc=1&pli=zudghb12i6fi&pp=hlsjs&prc=1&ps=3&pss=1&pt=stream&pu=https%3A%2F%2Fanimedekho.app%2F&pv=8.33.1&pyc=0&s=0&sdk=0&stc=1&stpe=0&t=Dr.%20Stone%20S04E27%201080p%20x265%2010bit%20WEB-DL%20Multi%20Audio%20ESub.mkv&tv=4.0.3&vb=1&vi=0.7&vl=90&wd=922&sa=1777568844403",
+      "source": "request",
+      "resource_type": "image",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn23.top/p/jZ8aGjs94uWYnyaODk64TmpyzryeQ4oduc2vgrdwhjUXbWc3FjN4VB6cDQ_icdwjTUWtb_-idNNbSzVwxwzXbQ.jpg",
+      "source": "response",
+      "resource_type": "image",
+      "content_type": "image/jpeg",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn21.top/player/assets/style.css",
+      "source": "response",
+      "resource_type": "stylesheet",
+      "content_type": "text/css",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-EJ4KLKMPZZ&gtm=45je64t0v9122792248za200zd9122792248&_p=1777568838946&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&are=1&cid=1291749277.1777568831&frm=0&pscdl=noapi&rcb=1&sr=1280x720&uaa=x86&uab=64&uafvl=Not%253AA-Brand%3B99.0.0.0%7CHeadlessChrome%3B145.0.7632.6%7CChromium%3B145.0.7632.6&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=en-us&_s=1&tag_exp=0~115616985~115938466~115938468~116363097~117266400~117512542~117884344&sid=1777568830&sct=1&seg=1&dl=https%3A%2F%2Fanimedekho.app%2Fepi%2Fdr-stone-4x27%2F&dt=Watch%20Online%20Dr.%20STONE%20Season%204%20Episode%2027%20in%20Hindi%20%7C%20AnimeDekho&en=page_view&_ee=1&gap.plf=5&tfd=6692",
+      "source": "request",
+      "resource_type": "fetch",
+      "content_type": "",
+      "method": "POST",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://prd.jwpltx.com/v1/jwplayer6/ping.gif?h=-1297270642&e=cpt&n=1689551257006697&aid=I9GYCF3cEeOTIBIxOQfUww&amp=0&at=1&c=-1&ccp=0&cp=0&d=1&eb=1&ed=2&emi=1wewrdm1fo09&i=1&lid=195mwo7gbn98&lsa=set&mt=0&pbd=1&pbr=1&pgi=9t60yi1hgnnk&ph=0&pii=0&pl=616&plc=1&pli=zudghb12i6fi&pp=hlsjs&prc=1&ps=3&pss=1&pt=stream&pu=https%3A%2F%2Fanimedekho.app%2F&pv=8.33.1&pyc=0&s=0&sdk=0&stc=1&stpe=0&t=Dr.%20Stone%20S04E27%201080p%20x265%2010bit%20WEB-DL%20Multi%20Audio%20ESub.mkv&tv=4.0.3&vb=1&vi=0.7&vl=90&wd=922&sa=1777568844403",
+      "source": "response",
+      "resource_type": "image",
+      "content_type": "",
+      "method": "GET",
+      "status": 204,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn21.top/hls/YWVhcDVqb1hKVFdIUU1seldvS3kwaGlTOS9YVmlCck8zSDlyMHg4VVN4aTJEZGN4Z2JIUWpEK2YxbjB4VHZ0Mmg1N01mM096djdWZFRWaWh0NzVuRjVYKzRJRjhmMWhWazl4ZnkrVFRtdGQ2czNCWTdWZG1HdXN3VGx2WWlDblEzSnlHeTFjL1RRQ000ZUFQT0M4dEtQWW9pY2pqcEZURjE4dFdNaEYvS2ROdSs1WThYVnR5SGdqSVRyNjNxRmNpeFJsbWlGLzhHei8zVUVzN2FybkU3OGVyNExkQUV5NUZhbWhaY2tpTHdtdS9TczhlSlZzOWs5YnpiYTVobGdDNU9xQWc5Sk1vRUs3RXZjQytJT0pybXdGcEVrTVkrZmhnWG5HQUFBYXVpT1E9",
+      "source": "response",
+      "resource_type": "xhr",
+      "content_type": "application/x-mpegURL",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-EJ4KLKMPZZ&gtm=45je64t0v9122792248za200zd9122792248&_p=1777568838946&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&are=1&cid=1291749277.1777568831&frm=0&pscdl=noapi&rcb=1&sr=1280x720&uaa=x86&uab=64&uafvl=Not%253AA-Brand%3B99.0.0.0%7CHeadlessChrome%3B145.0.7632.6%7CChromium%3B145.0.7632.6&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=en-us&_s=1&tag_exp=0~115616985~115938466~115938468~116363097~117266400~117512542~117884344&sid=1777568830&sct=1&seg=1&dl=https%3A%2F%2Fanimedekho.app%2Fepi%2Fdr-stone-4x27%2F&dt=Watch%20Online%20Dr.%20STONE%20Season%204%20Episode%2027%20in%20Hindi%20%7C%20AnimeDekho&en=page_view&_ee=1&gap.plf=5&tfd=6692",
+      "source": "response",
+      "resource_type": "fetch",
+      "content_type": "text/plain",
+      "method": "POST",
+      "status": 204,
+      "frame_url": "https://animedekho.app/epi/dr-stone-4x27/"
+    },
+    {
+      "url": "https://as-cdn21.top/hls/YWVhcDVqb1hKVFdIUU1seldvS3kwaGlTOS9YVmlCck8zSDlyMHg4VVN4aTJEZGN4Z2JIUWpEK2YxbjB4VHZ0Mmx5UWZSVTFEa3JOUDlzZjNTMFdadmtWVGxmS0J1YkY5UDAzbE5SQ1B2UFlqOVRxUExIV0RpQ0IwaVNwWm0rb1o3bWJhbkJNWDVxOTNsWE5GMndKdkVodnV2UE00b2xuajNndkkrMmMxU0dYd2dPdnhqNkVoVzhpRCswQkRxNFc4blM5cm0yempIYjRhdFMzSHE3NHRja2xMQVNCem1xcXhTdXV4WG92WG1iRTVhYmdtUHh1ZGFGZEtsT0w4TDlMREtIRWduRk92ZFM2TGJybFFpa0FpRGNNMkhEbERjRS9pZkFlNGliYWJxaDA9",
+      "source": "response",
+      "resource_type": "xhr",
+      "content_type": "application/x-mpegURL",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn22.top/p/jZ8aGjs94uWYnyaODk64TmpyzryeQ4oduc2vgrdwhjWaUDOVWBDNfzpJnNmIHP6j_UNHdoBk5bb0-tUY3QgQfLYf4d6xKkY5udfdn9kebqI.js",
+      "source": "request",
+      "resource_type": "xhr",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn22.top/p/jZ8aGjs94uWYnyaODk64TmpyzryeQ4oduc2vgrdwhjUQhPgS6aiZDDlb523X3XyqyhCNbFjlNPESXllSf40nEE-CxVUKQA2MIcFEVsYkqVA.js",
+      "source": "request",
+      "resource_type": "xhr",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn21.top/hls/YWVhcDVqb1hKVFdIUU1seldvS3kwaGlTOS9YVmlCck8zSDlyMHg4VVN4aTJEZGN4Z2JIUWpEK2YxbjB4VHZ0Mmg1N01mM096djdWZFRWaWh0NzVuRjVYKzRJRjhmMWhWazl4ZnkrVFRtdGQ2czNCWTdWZG1HdXN3VGx2WWlDblEzSnlHeTFjL1RRQ000ZUFQT0M4dEtQWW9pY2pqcEZURjE4dFdNaEYvS2RPRUtvbTJKc0JRL1RkbEVYOHdQYk0vSmcwa29KNExOWnZTbGlmaUM1dFI4RStURXJ3M0x4WVY5S1NOZUpwaS8zRUt0VzBPdWFjUTcxQ2duamJqM2ZTTlBxTGcrUkdYZ0o3MHdjWVJkYW1qTUtaNGtUOStwdml2alFqeDZVZjJ3OE09",
+      "source": "request",
+      "resource_type": "xhr",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn21.top/hls/YWVhcDVqb1hKVFdIUU1seldvS3kwaGlTOS9YVmlCck8zSDlyMHg4VVN4aTJEZGN4Z2JIUWpEK2YxbjB4VHZ0Mmg1N01mM096djdWZFRWaWh0NzVuRjVYKzRJRjhmMWhWazl4ZnkrVFRtdGQ2czNCWTdWZG1HdXN3VGx2WWlDblEzSnlHeTFjL1RRQ000ZUFQT0M4dEtQWW9pY2pqcEZURjE4dFdNaEYvS2RPRUtvbTJKc0JRL1RkbEVYOHdQYk0vSmcwa29KNExOWnZTbGlmaUM1dFI4RStURXJ3M0x4WVY5S1NOZUpwaS8zRUt0VzBPdWFjUTcxQ2duamJqM2ZTTlBxTGcrUkdYZ0o3MHdjWVJkYW1qTUtaNGtUOStwdml2alFqeDZVZjJ3OE09",
+      "source": "response",
+      "resource_type": "xhr",
+      "content_type": "application/x-mpegURL",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn23.top/p/jZ8aGjs94uWYnyaODk64TmpyzryeQ4oduc2vgrdwhjUQhPgS6aiZDDlb523X3XyqODazoyFni10kTdtscBb4wPNcr6S4oupX0VJaLnYXLIU.css",
+      "source": "request",
+      "resource_type": "xhr",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn22.top/p/jZ8aGjs94uWYnyaODk64TmpyzryeQ4oduc2vgrdwhjWaUDOVWBDNfzpJnNmIHP6j_UNHdoBk5bb0-tUY3QgQfLYf4d6xKkY5udfdn9kebqI.js",
+      "source": "response",
+      "resource_type": "xhr",
+      "content_type": "application/javascript",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn23.top/p/jZ8aGjs94uWYnyaODk64TmpyzryeQ4oduc2vgrdwhjUQhPgS6aiZDDlb523X3XyqODazoyFni10kTdtscBb4wPNcr6S4oupX0VJaLnYXLIU.css",
+      "source": "response",
+      "resource_type": "xhr",
+      "content_type": "text/css",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn21.top/hls/YWVhcDVqb1hKVFdIUU1seldvS3kwaGlTOS9YVmlCck8zSDlyMHg4VVN4aTJEZGN4Z2JIUWpEK2YxbjB4VHZ0MmljRE5CRHVCNTRXQitFVjcxY1J0YVJwTUV2VEVQaHBnTjBmdmhIVXcyMWZza2MrL296d3MwNG5BRDVxRmUxOEJFekhvbEdFU29CV0ZhZG9RWXJwbllXZzFUQWROd3ZTK045S0lwTDZNbWpQN0wzTzl4dWpnWWl6czhDWkhzVndScUUxVzA0Ry9KeVg5QndyOTVaQk15RHhRY0IyTXlwWU9aNGpNank1ZHdrMWVyMzc0UEh2MWVYbFBuSWZOcGRBTE9XcHhabVNRellvcTkvTDZZSSs5YWFtdWlSZXNmREl1THdpWVpSL2cvTmM9",
+      "source": "request",
+      "resource_type": "xhr",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn22.top/p/jZ8aGjs94uWYnyaODk64TmpyzryeQ4oduc2vgrdwhjUQhPgS6aiZDDlb523X3Xyq5OvawcpzMA3aZRn0B2gp7KavUSyccNgvdv_YfnNjFeU.js",
+      "source": "request",
+      "resource_type": "xhr",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn22.top/p/jZ8aGjs94uWYnyaODk64TmpyzryeQ4oduc2vgrdwhjUQhPgS6aiZDDlb523X3Xyq5OvawcpzMA3aZRn0B2gp7KavUSyccNgvdv_YfnNjFeU.js",
+      "source": "response",
+      "resource_type": "xhr",
+      "content_type": "application/javascript",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn21.top/hls/YWVhcDVqb1hKVFdIUU1seldvS3kwaGlTOS9YVmlCck8zSDlyMHg4VVN4aTJEZGN4Z2JIUWpEK2YxbjB4VHZ0MmljRE5CRHVCNTRXQitFVjcxY1J0YVJwTUV2VEVQaHBnTjBmdmhIVXcyMWZza2MrL296d3MwNG5BRDVxRmUxOEJFekhvbEdFU29CV0ZhZG9RWXJwbllXZzFUQWROd3ZTK045S0lwTDZNbWpQN0wzTzl4dWpnWWl6czhDWkhzVndScUUxVzA0Ry9KeVg5QndyOTVaQk15RHhRY0IyTXlwWU9aNGpNank1ZHdrMWVyMzc0UEh2MWVYbFBuSWZOcGRBTE9XcHhabVNRellvcTkvTDZZSSs5YWFtdWlSZXNmREl1THdpWVpSL2cvTmM9",
+      "source": "response",
+      "resource_type": "xhr",
+      "content_type": "application/x-mpegURL",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn23.top/p/jZ8aGjs94uWYnyaODk64TmpyzryeQ4oduc2vgrdwhjWaUDOVWBDNfzpJnNmIHP6jjAgwavgJnhCUuJmpE1xzOC5tJ8c1hboz8ifRJNVdnV8.css",
+      "source": "request",
+      "resource_type": "xhr",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn23.top/p/jZ8aGjs94uWYnyaODk64TmpyzryeQ4oduc2vgrdwhjWaUDOVWBDNfzpJnNmIHP6jjAgwavgJnhCUuJmpE1xzOC5tJ8c1hboz8ifRJNVdnV8.css",
+      "source": "response",
+      "resource_type": "xhr",
+      "content_type": "text/css",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn21.top/hls/YWVhcDVqb1hKVFdIUU1seldvS3kwaGlTOS9YVmlCck8zSDlyMHg4VVN4aTJEZGN4Z2JIUWpEK2YxbjB4VHZ0Mkx5RnRlUTd5aG9PYklMOVJITS9CeE8rSTJKWHJxeUZzelBWMmlNSG5mbEl1WjR4WnUrYjBvU3FXT0gvMUgrUDQvYzlSNzZkUmRtNEVrbHJRbWg4Qm8yWk11NXFtYWtkQ1E4UTh4Z0VocWl4M2VTYVNwNmVMNG9uNTQxTElDRHREZDdudno3T1pSV0xiaU0ybTIvV2dSQ3JUMnVLMWFXa0hrU2YyMkFZWm53R01BZVNVN1VPdmxTYjc1bmZMTlUxTFlRcUxpR3lGY0Q2b2VhTGtMSnRsNkcxb0xqTGlkaDlFQVNzRnJqR0JaSUU9",
+      "source": "request",
+      "resource_type": "xhr",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn21.top/hls/YWVhcDVqb1hKVFdIUU1seldvS3kwaGlTOS9YVmlCck8zSDlyMHg4VVN4aTJEZGN4Z2JIUWpEK2YxbjB4VHZ0Mkx5RnRlUTd5aG9PYklMOVJITS9CeE8rSTJKWHJxeUZzelBWMmlNSG5mbEl1WjR4WnUrYjBvU3FXT0gvMUgrUDQvYzlSNzZkUmRtNEVrbHJRbWg4Qm8yWk11NXFtYWtkQ1E4UTh4Z0VocWl4M2VTYVNwNmVMNG9uNTQxTElDRHREZDdudno3T1pSV0xiaU0ybTIvV2dSQ3JUMnVLMWFXa0hrU2YyMkFZWm53R01BZVNVN1VPdmxTYjc1bmZMTlUxTFlRcUxpR3lGY0Q2b2VhTGtMSnRsNkcxb0xqTGlkaDlFQVNzRnJqR0JaSUU9",
+      "source": "response",
+      "resource_type": "xhr",
+      "content_type": "application/x-mpegURL",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn24.top/p/jZ8aGjs94uWYnyaODk64TmpyzryeQ4oduc2vgrdwhjWaUDOVWBDNfzpJnNmIHP6jvOSO79WZuN2piVpa4S9FwMZFGA9-yzKhBfVhWJHRaA8.woff",
+      "source": "request",
+      "resource_type": "xhr",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn24.top/p/jZ8aGjs94uWYnyaODk64TmpyzryeQ4oduc2vgrdwhjWaUDOVWBDNfzpJnNmIHP6jvOSO79WZuN2piVpa4S9FwMZFGA9-yzKhBfVhWJHRaA8.woff",
+      "source": "response",
+      "resource_type": "xhr",
+      "content_type": "font/woff",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn25.top/p/jZ8aGjs94uWYnyaODk64TmpyzryeQ4oduc2vgrdwhjWaUDOVWBDNfzpJnNmIHP6j3c-hpNjTuzWfGjeJrBS2PSsdGaROW-tHzUn3vFBVLbo.js",
+      "source": "request",
+      "resource_type": "xhr",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn25.top/p/jZ8aGjs94uWYnyaODk64TmpyzryeQ4oduc2vgrdwhjWaUDOVWBDNfzpJnNmIHP6j3c-hpNjTuzWfGjeJrBS2PSsdGaROW-tHzUn3vFBVLbo.js",
+      "source": "response",
+      "resource_type": "xhr",
+      "content_type": "application/javascript",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn22.top/p/jZ8aGjs94uWYnyaODk64TmpyzryeQ4oduc2vgrdwhjWaUDOVWBDNfzpJnNmIHP6j3AS9BqtM52nO4wqm8QS0mc5nssYW39tGZFmtAN7yRQ0.css",
+      "source": "request",
+      "resource_type": "xhr",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn22.top/p/jZ8aGjs94uWYnyaODk64TmpyzryeQ4oduc2vgrdwhjWaUDOVWBDNfzpJnNmIHP6j3AS9BqtM52nO4wqm8QS0mc5nssYW39tGZFmtAN7yRQ0.css",
+      "source": "response",
+      "resource_type": "xhr",
+      "content_type": "text/css",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn23.top/p/jZ8aGjs94uWYnyaODk64TmpyzryeQ4oduc2vgrdwhjWaUDOVWBDNfzpJnNmIHP6j8elDcPPYXY1Qa0VRU5ybRlLKWKfpsNe6LVzIyNOEaNk.woff",
+      "source": "request",
+      "resource_type": "xhr",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn24.top/p/jZ8aGjs94uWYnyaODk64TmpyzryeQ4oduc2vgrdwhjUQhPgS6aiZDDlb523X3Xyq-ebWS_4CYUnv75CaJ9Z4PpwDrXmbWnJWjbq1q_Wn0qU.woff",
+      "source": "request",
+      "resource_type": "xhr",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn23.top/p/jZ8aGjs94uWYnyaODk64TmpyzryeQ4oduc2vgrdwhjWaUDOVWBDNfzpJnNmIHP6j8elDcPPYXY1Qa0VRU5ybRlLKWKfpsNe6LVzIyNOEaNk.woff",
+      "source": "response",
+      "resource_type": "xhr",
+      "content_type": "font/woff",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn24.top/p/jZ8aGjs94uWYnyaODk64TmpyzryeQ4oduc2vgrdwhjUQhPgS6aiZDDlb523X3Xyq-ebWS_4CYUnv75CaJ9Z4PpwDrXmbWnJWjbq1q_Wn0qU.woff",
+      "source": "response",
+      "resource_type": "xhr",
+      "content_type": "font/woff",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    },
+    {
+      "url": "https://as-cdn24.top/p/jZ8aGjs94uWYnyaODk64TmpyzryeQ4oduc2vgrdwhjWaUDOVWBDNfzpJnNmIHP6j08IAJEdut5I9VESPmbb2EwJ4H1qFdxh_rr-pRVKoyLs.js",
+      "source": "request",
+      "resource_type": "xhr",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2"
+    }
+  ],
+  "network_candidate_urls": [
+    "https://animedekho.app/wp-admin/admin-ajax.php",
+    "https://animedekho.app/24hr/verify.php?expires=1777572429&token=96b9d2edd5a895ac49ca0ec6272fed764d4c029b4d662ea0528a1a3d36cefc84",
+    "https://animedekho.app/embed/86031/4-27",
+    "https://animedekho.app/?trdekho=0&trid=56958&trtype=2",
+    "https://egotisticexcavateplywood.com/check.html",
+    "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2",
+    "https://coosync.com/sn/c?zoneid=2095019&eucx=3&srp=VSIlk3IIOokt0QH5vR7_M3P1EzJj3uycbM5-3JChPciP2fpV5TLXzleAfBb8xFc-wPrA4Zm_12JE_HuysYK6qxFwNKa9-f4Lab_l86OOE2sy-ysfVFaE_ODKoQOO2sQ=&im=1&wcks=1&ix=1",
+    "https://egotisticexcavateplywood.com/sn/ps/2095019?eucx=3&im=1&ix=1&puid=0&so=1&wcks=1",
+    "https://as-cdn21.top/player/assets/scripts.php?v=7",
+    "https://cdn.jsdelivr.net/npm/countup",
+    "https://coosync.com/sn/c?zoneid=2095019&eucx=3&srp=oyuco1XxCM5RhbuLbRO42xgzfL37ZPF-WBMI8OrAtU9tOOPF_ruu8_CkpK65hptnz5Hu6thYVKKVaqgCmh8Bg6CqtZZsqMV7uBGoRgFEZMJ1n5T-e3R_OUKBYq-4D4o=&im=1&wcks=1&ix=1",
+    "https://as-cdn21.top/player/index.php?data=9dcb6feace6c0d8d79ca29db1bcc5dd2&do=getVideo",
+    "https://as-cdn21.top/cdn-cgi/rum?",
+    "https://as-cdn21.top/cdn/hls/c82e85783aa07e54b7b35629034e59c8/master.m3u8?md5=GlIbMdlBMg64bxEN0Sbg1g&expires=1777576042",
+    "https://as-cdn21.top/hls/YWVhcDVqb1hKVFdIUU1seldvS3kwaGlTOS9YVmlCck8zSDlyMHg4VVN4aTJEZGN4Z2JIUWpEK2YxbjB4VHZ0Mmx5UWZSVTFEa3JOUDlzZjNTMFdadmtWVGxmS0J1YkY5UDAzbE5SQ1B2UFlqOVRxUExIV0RpQ0IwaVNwWm0rb1o3bWJhbkJNWDVxOTNsWE5GMndKdkVodnV2UE00b2xuajNndkkrMmMxU0dYd2dPdnhqNkVoVzhpRCswQkRxNFc4blM5cm0yempIYjRhdFMzSHE3NHRja2xMQVNCem1xcXhTdXV4WG92WG1iRTVhYmdtUHh1ZGFGZEtsT0w4TDlMREtIRWduRk92ZFM2TGJybFFpa0FpRGNNMkhEbERjRS9pZkFlNGliYWJxaDA9",
+    "https://as-cdn21.top/hls/YWVhcDVqb1hKVFdIUU1seldvS3kwaGlTOS9YVmlCck8zSDlyMHg4VVN4aTJEZGN4Z2JIUWpEK2YxbjB4VHZ0Mmg1N01mM096djdWZFRWaWh0NzVuRjVYKzRJRjhmMWhWazl4ZnkrVFRtdGQ2czNCWTdWZG1HdXN3VGx2WWlDblEzSnlHeTFjL1RRQ000ZUFQT0M4dEtQWW9pY2pqcEZURjE4dFdNaEYvS2ROdSs1WThYVnR5SGdqSVRyNjNxRmNpeFJsbWlGLzhHei8zVUVzN2FybkU3OGVyNExkQUV5NUZhbWhaY2tpTHdtdS9TczhlSlZzOWs5YnpiYTVobGdDNU9xQWc5Sk1vRUs3RXZjQytJT0pybXdGcEVrTVkrZmhnWG5HQUFBYXVpT1E9",
+    "https://as-cdn21.top/hls/YWVhcDVqb1hKVFdIUU1seldvS3kwaGlTOS9YVmlCck8zSDlyMHg4VVN4aTJEZGN4Z2JIUWpEK2YxbjB4VHZ0Mmg1N01mM096djdWZFRWaWh0NzVuRjVYKzRJRjhmMWhWazl4ZnkrVFRtdGQ2czNCWTdWZG1HdXN3VGx2WWlDblEzSnlHeTFjL1RRQ000ZUFQT0M4dEtQWW9pY2pqcEZURjE4dFdNaEYvS2RPRUtvbTJKc0JRL1RkbEVYOHdQYk0vSmcwa29KNExOWnZTbGlmaUM1dFI4RStURXJ3M0x4WVY5S1NOZUpwaS8zRUt0VzBPdWFjUTcxQ2duamJqM2ZTTlBxTGcrUkdYZ0o3MHdjWVJkYW1qTUtaNGtUOStwdml2alFqeDZVZjJ3OE09",
+    "https://as-cdn21.top/hls/YWVhcDVqb1hKVFdIUU1seldvS3kwaGlTOS9YVmlCck8zSDlyMHg4VVN4aTJEZGN4Z2JIUWpEK2YxbjB4VHZ0MmljRE5CRHVCNTRXQitFVjcxY1J0YVJwTUV2VEVQaHBnTjBmdmhIVXcyMWZza2MrL296d3MwNG5BRDVxRmUxOEJFekhvbEdFU29CV0ZhZG9RWXJwbllXZzFUQWROd3ZTK045S0lwTDZNbWpQN0wzTzl4dWpnWWl6czhDWkhzVndScUUxVzA0Ry9KeVg5QndyOTVaQk15RHhRY0IyTXlwWU9aNGpNank1ZHdrMWVyMzc0UEh2MWVYbFBuSWZOcGRBTE9XcHhabVNRellvcTkvTDZZSSs5YWFtdWlSZXNmREl1THdpWVpSL2cvTmM9",
+    "https://as-cdn21.top/hls/YWVhcDVqb1hKVFdIUU1seldvS3kwaGlTOS9YVmlCck8zSDlyMHg4VVN4aTJEZGN4Z2JIUWpEK2YxbjB4VHZ0Mkx5RnRlUTd5aG9PYklMOVJITS9CeE8rSTJKWHJxeUZzelBWMmlNSG5mbEl1WjR4WnUrYjBvU3FXT0gvMUgrUDQvYzlSNzZkUmRtNEVrbHJRbWg4Qm8yWk11NXFtYWtkQ1E4UTh4Z0VocWl4M2VTYVNwNmVMNG9uNTQxTElDRHREZDdudno3T1pSV0xiaU0ybTIvV2dSQ3JUMnVLMWFXa0hrU2YyMkFZWm53R01BZVNVN1VPdmxTYjc1bmZMTlUxTFlRcUxpR3lGY0Q2b2VhTGtMSnRsNkcxb0xqTGlkaDlFQVNzRnJqR0JaSUU9"
+  ],
+  "candidate_details": [
+    {
+      "url": "https://as-cdn21.top/player/index.php?data=9dcb6feace6c0d8d79ca29db1bcc5dd2&do=getVideo",
+      "score": 122,
+      "sources": [
+        "request",
+        "response"
+      ],
+      "resource_types": [
+        "xhr"
+      ],
+      "content_types": [
+        "text/html; charset=utf-8"
+      ],
+      "reasons": [
+        "soft-hint",
+        "network-xhr",
+        "cross-origin",
+        "has-query",
+        "provider-hint",
+        "response"
+      ]
+    },
+    {
+      "url": "https://as-cdn21.top/cdn/hls/c82e85783aa07e54b7b35629034e59c8/master.m3u8?md5=GlIbMdlBMg64bxEN0Sbg1g&expires=1777576042",
+      "score": 117,
+      "sources": [
+        "request",
+        "response"
+      ],
+      "resource_types": [
+        "xhr"
+      ],
+      "content_types": [
+        "application/x-mpegURL"
+      ],
+      "reasons": [
+        "soft-hint",
+        "network-xhr",
+        "cross-origin",
+        "has-query",
+        "direct-video-hint",
+        "media-content-type",
+        "response"
+      ]
+    },
+    {
+      "url": "https://as-cdn21.top/player/assets/scripts.php?v=7",
+      "score": 110,
+      "sources": [
+        "request",
+        "response"
+      ],
+      "resource_types": [
+        "script"
+      ],
+      "content_types": [
+        "application/javascript; charset=utf-8"
+      ],
+      "reasons": [
+        "soft-hint",
+        "cross-origin",
+        "has-query",
+        "provider-hint",
+        "response"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/embed/86031/4-27",
+      "score": 101,
+      "sources": [
+        "request",
+        "response",
+        "frame",
+        "dom",
+        "runtime",
+        "performance",
+        "server-option"
+      ],
+      "resource_types": [
+        "document",
+        "iframe",
+        "media",
+        "other"
+      ],
+      "content_types": [
+        "text/html; charset=UTF-8"
+      ],
+      "reasons": [
+        "network-document",
+        "provider-hint",
+        "response",
+        "network-iframe",
+        "frame",
+        "network-media",
+        "runtime"
+      ]
+    },
+    {
+      "url": "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2",
+      "score": 76,
+      "sources": [
+        "request",
+        "response",
+        "frame"
+      ],
+      "resource_types": [
+        "document",
+        "iframe"
+      ],
+      "content_types": [
+        "text/html; charset=utf-8"
+      ],
+      "reasons": [
+        "soft-hint",
+        "network-document",
+        "cross-origin",
+        "direct-video-hint",
+        "response",
+        "network-iframe",
+        "frame"
+      ]
+    },
+    {
+      "url": "https://as-cdn21.top/hls/YWVhcDVqb1hKVFdIUU1seldvS3kwaGlTOS9YVmlCck8zSDlyMHg4VVN4aTJEZGN4Z2JIUWpEK2YxbjB4VHZ0Mmx5UWZSVTFEa3JOUDlzZjNTMFdadmtWVGxmS0J1YkY5UDAzbE5SQ1B2UFlqOVRxUExIV0RpQ0IwaVNwWm0rb1o3bWJhbkJNWDVxOTNsWE5GMndKdkVodnV2UE00b2xuajNndkkrMmMxU0dYd2dPdnhqNkVoVzhpRCswQkRxNFc4blM5cm0yempIYjRhdFMzSHE3NHRja2xMQVNCem1xcXhTdXV4WG92WG1iRTVhYmdtUHh1ZGFGZEtsT0w4TDlMREtIRWduRk92ZFM2TGJybFFpa0FpRGNNMkhEbERjRS9pZkFlNGliYWJxaDA9",
+      "score": 65,
+      "sources": [
+        "request",
+        "response"
+      ],
+      "resource_types": [
+        "xhr"
+      ],
+      "content_types": [
+        "application/x-mpegURL"
+      ],
+      "reasons": [
+        "network-xhr",
+        "cross-origin",
+        "media-content-type",
+        "response"
+      ]
+    },
+    {
+      "url": "https://as-cdn21.top/hls/YWVhcDVqb1hKVFdIUU1seldvS3kwaGlTOS9YVmlCck8zSDlyMHg4VVN4aTJEZGN4Z2JIUWpEK2YxbjB4VHZ0MmljRE5CRHVCNTRXQitFVjcxY1J0YVJwTUV2VEVQaHBnTjBmdmhIVXcyMWZza2MrL296d3MwNG5BRDVxRmUxOEJFekhvbEdFU29CV0ZhZG9RWXJwbllXZzFUQWROd3ZTK045S0lwTDZNbWpQN0wzTzl4dWpnWWl6czhDWkhzVndScUUxVzA0Ry9KeVg5QndyOTVaQk15RHhRY0IyTXlwWU9aNGpNank1ZHdrMWVyMzc0UEh2MWVYbFBuSWZOcGRBTE9XcHhabVNRellvcTkvTDZZSSs5YWFtdWlSZXNmREl1THdpWVpSL2cvTmM9",
+      "score": 65,
+      "sources": [
+        "request",
+        "response"
+      ],
+      "resource_types": [
+        "xhr"
+      ],
+      "content_types": [
+        "application/x-mpegURL"
+      ],
+      "reasons": [
+        "network-xhr",
+        "cross-origin",
+        "media-content-type",
+        "response"
+      ]
+    },
+    {
+      "url": "https://as-cdn21.top/hls/YWVhcDVqb1hKVFdIUU1seldvS3kwaGlTOS9YVmlCck8zSDlyMHg4VVN4aTJEZGN4Z2JIUWpEK2YxbjB4VHZ0Mmg1N01mM096djdWZFRWaWh0NzVuRjVYKzRJRjhmMWhWazl4ZnkrVFRtdGQ2czNCWTdWZG1HdXN3VGx2WWlDblEzSnlHeTFjL1RRQ000ZUFQT0M4dEtQWW9pY2pqcEZURjE4dFdNaEYvS2RPRUtvbTJKc0JRL1RkbEVYOHdQYk0vSmcwa29KNExOWnZTbGlmaUM1dFI4RStURXJ3M0x4WVY5S1NOZUpwaS8zRUt0VzBPdWFjUTcxQ2duamJqM2ZTTlBxTGcrUkdYZ0o3MHdjWVJkYW1qTUtaNGtUOStwdml2alFqeDZVZjJ3OE09",
+      "score": 65,
+      "sources": [
+        "request",
+        "response"
+      ],
+      "resource_types": [
+        "xhr"
+      ],
+      "content_types": [
+        "application/x-mpegURL"
+      ],
+      "reasons": [
+        "network-xhr",
+        "cross-origin",
+        "media-content-type",
+        "response"
+      ]
+    },
+    {
+      "url": "https://as-cdn21.top/hls/YWVhcDVqb1hKVFdIUU1seldvS3kwaGlTOS9YVmlCck8zSDlyMHg4VVN4aTJEZGN4Z2JIUWpEK2YxbjB4VHZ0Mmg1N01mM096djdWZFRWaWh0NzVuRjVYKzRJRjhmMWhWazl4ZnkrVFRtdGQ2czNCWTdWZG1HdXN3VGx2WWlDblEzSnlHeTFjL1RRQ000ZUFQT0M4dEtQWW9pY2pqcEZURjE4dFdNaEYvS2ROdSs1WThYVnR5SGdqSVRyNjNxRmNpeFJsbWlGLzhHei8zVUVzN2FybkU3OGVyNExkQUV5NUZhbWhaY2tpTHdtdS9TczhlSlZzOWs5YnpiYTVobGdDNU9xQWc5Sk1vRUs3RXZjQytJT0pybXdGcEVrTVkrZmhnWG5HQUFBYXVpT1E9",
+      "score": 65,
+      "sources": [
+        "request",
+        "response"
+      ],
+      "resource_types": [
+        "xhr"
+      ],
+      "content_types": [
+        "application/x-mpegURL"
+      ],
+      "reasons": [
+        "network-xhr",
+        "cross-origin",
+        "media-content-type",
+        "response"
+      ]
+    },
+    {
+      "url": "https://as-cdn21.top/hls/YWVhcDVqb1hKVFdIUU1seldvS3kwaGlTOS9YVmlCck8zSDlyMHg4VVN4aTJEZGN4Z2JIUWpEK2YxbjB4VHZ0Mkx5RnRlUTd5aG9PYklMOVJITS9CeE8rSTJKWHJxeUZzelBWMmlNSG5mbEl1WjR4WnUrYjBvU3FXT0gvMUgrUDQvYzlSNzZkUmRtNEVrbHJRbWg4Qm8yWk11NXFtYWtkQ1E4UTh4Z0VocWl4M2VTYVNwNmVMNG9uNTQxTElDRHREZDdudno3T1pSV0xiaU0ybTIvV2dSQ3JUMnVLMWFXa0hrU2YyMkFZWm53R01BZVNVN1VPdmxTYjc1bmZMTlUxTFlRcUxpR3lGY0Q2b2VhTGtMSnRsNkcxb0xqTGlkaDlFQVNzRnJqR0JaSUU9",
+      "score": 65,
+      "sources": [
+        "request",
+        "response"
+      ],
+      "resource_types": [
+        "xhr"
+      ],
+      "content_types": [
+        "application/x-mpegURL"
+      ],
+      "reasons": [
+        "network-xhr",
+        "cross-origin",
+        "media-content-type",
+        "response"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0zJnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+      "score": 52,
+      "sources": [
+        "dom"
+      ],
+      "resource_types": [],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "has-query",
+        "direct-video-hint"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0yJnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+      "score": 52,
+      "sources": [
+        "dom"
+      ],
+      "resource_types": [],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "has-query",
+        "direct-video-hint"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0xMiZ0cmlkPTU2OTU4JnRydHlwZT0y",
+      "score": 52,
+      "sources": [
+        "dom"
+      ],
+      "resource_types": [],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "has-query",
+        "direct-video-hint"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0xMSZ0cmlkPTU2OTU4JnRydHlwZT0y",
+      "score": 52,
+      "sources": [
+        "dom"
+      ],
+      "resource_types": [],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "has-query",
+        "direct-video-hint"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0xMCZ0cmlkPTU2OTU4JnRydHlwZT0y",
+      "score": 52,
+      "sources": [
+        "dom"
+      ],
+      "resource_types": [],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "has-query",
+        "direct-video-hint"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0xJnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+      "score": 52,
+      "sources": [
+        "dom"
+      ],
+      "resource_types": [],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "has-query",
+        "direct-video-hint"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0wJnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+      "score": 52,
+      "sources": [
+        "dom"
+      ],
+      "resource_types": [],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "has-query",
+        "direct-video-hint"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz05JnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+      "score": 52,
+      "sources": [
+        "dom"
+      ],
+      "resource_types": [],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "has-query",
+        "direct-video-hint"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz04JnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+      "score": 52,
+      "sources": [
+        "dom"
+      ],
+      "resource_types": [],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "has-query",
+        "direct-video-hint"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz03JnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+      "score": 52,
+      "sources": [
+        "dom"
+      ],
+      "resource_types": [],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "has-query",
+        "direct-video-hint"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz02JnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+      "score": 52,
+      "sources": [
+        "dom"
+      ],
+      "resource_types": [],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "has-query",
+        "direct-video-hint"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz00JnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+      "score": 52,
+      "sources": [
+        "dom"
+      ],
+      "resource_types": [],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "has-query",
+        "direct-video-hint"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/download/dl1.php?url=https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz04JnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+      "score": 52,
+      "sources": [
+        "dom"
+      ],
+      "resource_types": [],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "has-query",
+        "direct-video-hint"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/download/dl1.php?url=https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz03JnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+      "score": 52,
+      "sources": [
+        "dom"
+      ],
+      "resource_types": [],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "has-query",
+        "direct-video-hint"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/download/dl1.php?url=https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz02JnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+      "score": 52,
+      "sources": [
+        "dom"
+      ],
+      "resource_types": [],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "has-query",
+        "direct-video-hint"
+      ]
+    },
+    {
+      "url": "https://egotisticexcavateplywood.com/sn/ps/2095019?eucx=3&im=1&ix=1&puid=0&so=1&wcks=1",
+      "score": 50,
+      "sources": [
+        "request",
+        "response"
+      ],
+      "resource_types": [
+        "document"
+      ],
+      "content_types": [
+        "text/html; charset=utf-8"
+      ],
+      "reasons": [
+        "soft-hint",
+        "network-document",
+        "cross-origin",
+        "has-query",
+        "response"
+      ]
+    },
+    {
+      "url": "https://coosync.com/sn/c?zoneid=2095019&eucx=3&srp=oyuco1XxCM5RhbuLbRO42xgzfL37ZPF-WBMI8OrAtU9tOOPF_ruu8_CkpK65hptnz5Hu6thYVKKVaqgCmh8Bg6CqtZZsqMV7uBGoRgFEZMJ1n5T-e3R_OUKBYq-4D4o=&im=1&wcks=1&ix=1",
+      "score": 50,
+      "sources": [
+        "request",
+        "response"
+      ],
+      "resource_types": [
+        "document"
+      ],
+      "content_types": [
+        "text/html; charset=utf-8"
+      ],
+      "reasons": [
+        "soft-hint",
+        "network-document",
+        "cross-origin",
+        "has-query",
+        "response"
+      ]
+    },
+    {
+      "url": "https://coosync.com/sn/c?zoneid=2095019&eucx=3&srp=VSIlk3IIOokt0QH5vR7_M3P1EzJj3uycbM5-3JChPciP2fpV5TLXzleAfBb8xFc-wPrA4Zm_12JE_HuysYK6qxFwNKa9-f4Lab_l86OOE2sy-ysfVFaE_ODKoQOO2sQ=&im=1&wcks=1&ix=1",
+      "score": 50,
+      "sources": [
+        "request",
+        "response"
+      ],
+      "resource_types": [
+        "document"
+      ],
+      "content_types": [
+        "text/html; charset=utf-8"
+      ],
+      "reasons": [
+        "soft-hint",
+        "network-document",
+        "cross-origin",
+        "has-query",
+        "response"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/24hr/verify.php?expires=1777572429&token=96b9d2edd5a895ac49ca0ec6272fed764d4c029b4d662ea0528a1a3d36cefc84",
+      "score": 38,
+      "sources": [
+        "request",
+        "response"
+      ],
+      "resource_types": [
+        "document"
+      ],
+      "content_types": [
+        "text/html; charset=UTF-8"
+      ],
+      "reasons": [
+        "soft-hint",
+        "network-document",
+        "has-query",
+        "response"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/wp-admin/admin-ajax.php",
+      "score": 36,
+      "sources": [
+        "request",
+        "response",
+        "performance"
+      ],
+      "resource_types": [
+        "xhr",
+        "other"
+      ],
+      "content_types": [
+        "text/html; charset=UTF-8"
+      ],
+      "reasons": [
+        "soft-hint",
+        "network-xhr",
+        "response"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/?trdekho=0&trid=56958&trtype=2",
+      "score": 32,
+      "sources": [
+        "request",
+        "server-option"
+      ],
+      "resource_types": [
+        "document",
+        "iframe"
+      ],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "network-document",
+        "has-query",
+        "network-iframe"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/?trdekho=8&trid=56958&trtype=2",
+      "score": 32,
+      "sources": [
+        "server-option"
+      ],
+      "resource_types": [
+        "iframe"
+      ],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "network-iframe",
+        "has-query"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/?trdekho=7&trid=56958&trtype=2",
+      "score": 32,
+      "sources": [
+        "server-option"
+      ],
+      "resource_types": [
+        "iframe"
+      ],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "network-iframe",
+        "has-query"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/?trdekho=6&trid=56958&trtype=2",
+      "score": 32,
+      "sources": [
+        "server-option"
+      ],
+      "resource_types": [
+        "iframe"
+      ],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "network-iframe",
+        "has-query"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/?trdekho=5&trid=56958&trtype=2",
+      "score": 32,
+      "sources": [
+        "server-option"
+      ],
+      "resource_types": [
+        "iframe"
+      ],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "network-iframe",
+        "has-query"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/?trdekho=4&trid=56958&trtype=2",
+      "score": 32,
+      "sources": [
+        "server-option"
+      ],
+      "resource_types": [
+        "iframe"
+      ],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "network-iframe",
+        "has-query"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/?trdekho=3&trid=56958&trtype=2",
+      "score": 32,
+      "sources": [
+        "server-option"
+      ],
+      "resource_types": [
+        "iframe"
+      ],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "network-iframe",
+        "has-query"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/?trdekho=2&trid=56958&trtype=2",
+      "score": 32,
+      "sources": [
+        "server-option"
+      ],
+      "resource_types": [
+        "iframe"
+      ],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "network-iframe",
+        "has-query"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/?trdekho=12&trid=56958&trtype=2",
+      "score": 32,
+      "sources": [
+        "server-option"
+      ],
+      "resource_types": [
+        "iframe"
+      ],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "network-iframe",
+        "has-query"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/?trdekho=1&trid=56958&trtype=2",
+      "score": 32,
+      "sources": [
+        "server-option"
+      ],
+      "resource_types": [
+        "iframe"
+      ],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "network-iframe",
+        "has-query"
+      ]
+    },
+    {
+      "url": "https://as-cdn21.top/cdn-cgi/rum?",
+      "score": 30,
+      "sources": [
+        "request",
+        "response"
+      ],
+      "resource_types": [
+        "xhr"
+      ],
+      "content_types": [
+        "text/plain"
+      ],
+      "reasons": [
+        "network-xhr",
+        "cross-origin",
+        "response"
+      ]
+    },
+    {
+      "url": "https://egotisticexcavateplywood.com/check.html",
+      "score": 28,
+      "sources": [
+        "request",
+        "response"
+      ],
+      "resource_types": [
+        "document"
+      ],
+      "content_types": [
+        "text/html; charset=utf-8"
+      ],
+      "reasons": [
+        "network-document",
+        "cross-origin",
+        "response"
+      ]
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/countup",
+      "score": 18,
+      "sources": [
+        "response"
+      ],
+      "resource_types": [
+        "script"
+      ],
+      "content_types": [
+        "application/javascript; charset=utf-8"
+      ],
+      "reasons": [
+        "cross-origin",
+        "response"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/video-playing-error/",
+      "score": 18,
+      "sources": [
+        "dom"
+      ],
+      "resource_types": [],
+      "content_types": [],
+      "reasons": [
+        "soft-hint"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/anime-dekho-android-app-download-apk/",
+      "score": 18,
+      "sources": [
+        "dom"
+      ],
+      "resource_types": [],
+      "content_types": [],
+      "reasons": [
+        "soft-hint"
+      ]
+    },
+    {
+      "url": "https://t.me/animeupdatesindia",
+      "score": 12,
+      "sources": [
+        "dom"
+      ],
+      "resource_types": [],
+      "content_types": [],
+      "reasons": [
+        "cross-origin"
+      ]
+    },
+    {
+      "url": "https://hindisubanime.co/",
+      "score": 12,
+      "sources": [
+        "dom"
+      ],
+      "resource_types": [],
+      "content_types": [],
+      "reasons": [
+        "cross-origin"
+      ]
+    },
+    {
+      "url": "https://hentaidekho.com/",
+      "score": 12,
+      "sources": [
+        "dom"
+      ],
+      "resource_types": [],
+      "content_types": [],
+      "reasons": [
+        "cross-origin"
+      ]
+    },
+    {
+      "url": "https://gmpg.org/xfn/11",
+      "score": 12,
+      "sources": [
+        "dom"
+      ],
+      "resource_types": [],
+      "content_types": [],
+      "reasons": [
+        "cross-origin"
+      ]
+    },
+    {
+      "url": "https://animedekho.co/dmca/",
+      "score": 12,
+      "sources": [
+        "dom"
+      ],
+      "resource_types": [],
+      "content_types": [],
+      "reasons": [
+        "cross-origin"
+      ]
+    }
+  ],
+  "candidate_embed_urls": [
+    "https://as-cdn21.top/player/index.php?data=9dcb6feace6c0d8d79ca29db1bcc5dd2&do=getVideo",
+    "https://as-cdn21.top/cdn/hls/c82e85783aa07e54b7b35629034e59c8/master.m3u8?md5=GlIbMdlBMg64bxEN0Sbg1g&expires=1777576042",
+    "https://as-cdn21.top/player/assets/scripts.php?v=7",
+    "https://animedekho.app/embed/86031/4-27",
+    "https://as-cdn21.top/video/9dcb6feace6c0d8d79ca29db1bcc5dd2",
+    "https://as-cdn21.top/hls/YWVhcDVqb1hKVFdIUU1seldvS3kwaGlTOS9YVmlCck8zSDlyMHg4VVN4aTJEZGN4Z2JIUWpEK2YxbjB4VHZ0Mmx5UWZSVTFEa3JOUDlzZjNTMFdadmtWVGxmS0J1YkY5UDAzbE5SQ1B2UFlqOVRxUExIV0RpQ0IwaVNwWm0rb1o3bWJhbkJNWDVxOTNsWE5GMndKdkVodnV2UE00b2xuajNndkkrMmMxU0dYd2dPdnhqNkVoVzhpRCswQkRxNFc4blM5cm0yempIYjRhdFMzSHE3NHRja2xMQVNCem1xcXhTdXV4WG92WG1iRTVhYmdtUHh1ZGFGZEtsT0w4TDlMREtIRWduRk92ZFM2TGJybFFpa0FpRGNNMkhEbERjRS9pZkFlNGliYWJxaDA9",
+    "https://as-cdn21.top/hls/YWVhcDVqb1hKVFdIUU1seldvS3kwaGlTOS9YVmlCck8zSDlyMHg4VVN4aTJEZGN4Z2JIUWpEK2YxbjB4VHZ0MmljRE5CRHVCNTRXQitFVjcxY1J0YVJwTUV2VEVQaHBnTjBmdmhIVXcyMWZza2MrL296d3MwNG5BRDVxRmUxOEJFekhvbEdFU29CV0ZhZG9RWXJwbllXZzFUQWROd3ZTK045S0lwTDZNbWpQN0wzTzl4dWpnWWl6czhDWkhzVndScUUxVzA0Ry9KeVg5QndyOTVaQk15RHhRY0IyTXlwWU9aNGpNank1ZHdrMWVyMzc0UEh2MWVYbFBuSWZOcGRBTE9XcHhabVNRellvcTkvTDZZSSs5YWFtdWlSZXNmREl1THdpWVpSL2cvTmM9",
+    "https://as-cdn21.top/hls/YWVhcDVqb1hKVFdIUU1seldvS3kwaGlTOS9YVmlCck8zSDlyMHg4VVN4aTJEZGN4Z2JIUWpEK2YxbjB4VHZ0Mmg1N01mM096djdWZFRWaWh0NzVuRjVYKzRJRjhmMWhWazl4ZnkrVFRtdGQ2czNCWTdWZG1HdXN3VGx2WWlDblEzSnlHeTFjL1RRQ000ZUFQT0M4dEtQWW9pY2pqcEZURjE4dFdNaEYvS2RPRUtvbTJKc0JRL1RkbEVYOHdQYk0vSmcwa29KNExOWnZTbGlmaUM1dFI4RStURXJ3M0x4WVY5S1NOZUpwaS8zRUt0VzBPdWFjUTcxQ2duamJqM2ZTTlBxTGcrUkdYZ0o3MHdjWVJkYW1qTUtaNGtUOStwdml2alFqeDZVZjJ3OE09",
+    "https://as-cdn21.top/hls/YWVhcDVqb1hKVFdIUU1seldvS3kwaGlTOS9YVmlCck8zSDlyMHg4VVN4aTJEZGN4Z2JIUWpEK2YxbjB4VHZ0Mmg1N01mM096djdWZFRWaWh0NzVuRjVYKzRJRjhmMWhWazl4ZnkrVFRtdGQ2czNCWTdWZG1HdXN3VGx2WWlDblEzSnlHeTFjL1RRQ000ZUFQT0M4dEtQWW9pY2pqcEZURjE4dFdNaEYvS2ROdSs1WThYVnR5SGdqSVRyNjNxRmNpeFJsbWlGLzhHei8zVUVzN2FybkU3OGVyNExkQUV5NUZhbWhaY2tpTHdtdS9TczhlSlZzOWs5YnpiYTVobGdDNU9xQWc5Sk1vRUs3RXZjQytJT0pybXdGcEVrTVkrZmhnWG5HQUFBYXVpT1E9",
+    "https://as-cdn21.top/hls/YWVhcDVqb1hKVFdIUU1seldvS3kwaGlTOS9YVmlCck8zSDlyMHg4VVN4aTJEZGN4Z2JIUWpEK2YxbjB4VHZ0Mkx5RnRlUTd5aG9PYklMOVJITS9CeE8rSTJKWHJxeUZzelBWMmlNSG5mbEl1WjR4WnUrYjBvU3FXT0gvMUgrUDQvYzlSNzZkUmRtNEVrbHJRbWg4Qm8yWk11NXFtYWtkQ1E4UTh4Z0VocWl4M2VTYVNwNmVMNG9uNTQxTElDRHREZDdudno3T1pSV0xiaU0ybTIvV2dSQ3JUMnVLMWFXa0hrU2YyMkFZWm53R01BZVNVN1VPdmxTYjc1bmZMTlUxTFlRcUxpR3lGY0Q2b2VhTGtMSnRsNkcxb0xqTGlkaDlFQVNzRnJqR0JaSUU9",
+    "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0zJnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+    "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0yJnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+    "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0xMiZ0cmlkPTU2OTU4JnRydHlwZT0y",
+    "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0xMSZ0cmlkPTU2OTU4JnRydHlwZT0y",
+    "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0xMCZ0cmlkPTU2OTU4JnRydHlwZT0y",
+    "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0xJnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+    "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0wJnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+    "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz05JnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+    "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz04JnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+    "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz03JnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+    "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz02JnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+    "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz00JnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+    "https://animedekho.app/download/dl1.php?url=https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz04JnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+    "https://animedekho.app/download/dl1.php?url=https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz03JnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+    "https://animedekho.app/download/dl1.php?url=https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz02JnRyaWQ9NTY5NTgmdHJ0eXBlPTI=",
+    "https://egotisticexcavateplywood.com/sn/ps/2095019?eucx=3&im=1&ix=1&puid=0&so=1&wcks=1",
+    "https://coosync.com/sn/c?zoneid=2095019&eucx=3&srp=oyuco1XxCM5RhbuLbRO42xgzfL37ZPF-WBMI8OrAtU9tOOPF_ruu8_CkpK65hptnz5Hu6thYVKKVaqgCmh8Bg6CqtZZsqMV7uBGoRgFEZMJ1n5T-e3R_OUKBYq-4D4o=&im=1&wcks=1&ix=1",
+    "https://coosync.com/sn/c?zoneid=2095019&eucx=3&srp=VSIlk3IIOokt0QH5vR7_M3P1EzJj3uycbM5-3JChPciP2fpV5TLXzleAfBb8xFc-wPrA4Zm_12JE_HuysYK6qxFwNKa9-f4Lab_l86OOE2sy-ysfVFaE_ODKoQOO2sQ=&im=1&wcks=1&ix=1",
+    "https://animedekho.app/24hr/verify.php?expires=1777572429&token=96b9d2edd5a895ac49ca0ec6272fed764d4c029b4d662ea0528a1a3d36cefc84",
+    "https://animedekho.app/wp-admin/admin-ajax.php",
+    "https://animedekho.app/?trdekho=0&trid=56958&trtype=2",
+    "https://animedekho.app/?trdekho=8&trid=56958&trtype=2",
+    "https://animedekho.app/?trdekho=7&trid=56958&trtype=2",
+    "https://animedekho.app/?trdekho=6&trid=56958&trtype=2",
+    "https://animedekho.app/?trdekho=5&trid=56958&trtype=2",
+    "https://animedekho.app/?trdekho=4&trid=56958&trtype=2",
+    "https://animedekho.app/?trdekho=3&trid=56958&trtype=2",
+    "https://animedekho.app/?trdekho=2&trid=56958&trtype=2",
+    "https://animedekho.app/?trdekho=12&trid=56958&trtype=2",
+    "https://animedekho.app/?trdekho=1&trid=56958&trtype=2",
+    "https://as-cdn21.top/cdn-cgi/rum?",
+    "https://egotisticexcavateplywood.com/check.html",
+    "https://cdn.jsdelivr.net/npm/countup",
+    "https://animedekho.app/video-playing-error/",
+    "https://animedekho.app/anime-dekho-android-app-download-apk/",
+    "https://t.me/animeupdatesindia",
+    "https://hindisubanime.co/",
+    "https://hentaidekho.com/",
+    "https://gmpg.org/xfn/11",
+    "https://animedekho.co/dmca/"
+  ]
+}

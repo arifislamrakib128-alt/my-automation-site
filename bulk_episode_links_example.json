@@ -1,0 +1,20 @@
+{
+  "key": "rkb128",
+  "max_items": 300,
+  "tmdb_id": 86031,
+  "q": "Dr. Stone",
+  "source_type": "embed",
+  "server_name": "HydraX",
+  "items": [
+    {
+      "season": 1,
+      "episode": 1,
+      "video_url": "https://example.com/embed/episode-1"
+    },
+    {
+      "season": 1,
+      "episode": 2,
+      "video_url": "https://example.com/embed/episode-2"
+    }
+  ]
+}

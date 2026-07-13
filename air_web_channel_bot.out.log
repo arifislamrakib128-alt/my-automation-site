@@ -1,0 +1,170 @@
+Air channel web uploader bot started.
+Bot username: airwubot
+Bot API base: http://127.0.0.1:8081/bot
+Fixed embed source: https://drive.google.com/file/d/1oCdUx4VNPvrAqyq9mEzwLkU7EYJ1h9eE/preview
+Source chat watcher IDs: [-1003506455433]
+Media required in source chats: True
+Automation label hints: ['airaumtiotion', 'airautomation', 'airautomition', 'airauto']
+Waiting for new Telegram messages...
+[2026-07-13 01:50:19] SKIP
+  Chat: -1003506455433
+  Reason: Ignored source chat status text without media
+[2026-07-13 01:50:24] SKIP
+  Chat: -1003506455433
+  Reason: Ignored source chat status text without media
+[2026-07-13 01:50:55] SKIP
+  Chat: -1003506455433
+  Reason: Ignored source chat status text without media
+[2026-07-13 01:52:05] SKIP
+  Chat: -1003506455433
+  Reason: Ignored source chat status text without media
+[2026-07-13 01:52:16] SKIP
+  Chat: -1003506455433
+  Reason: Ignored source chat status text without media
+Telegram HTTP error: HTTP Error 409: Conflict
+[2026-07-13 01:53:03] SKIP
+  Chat: -1003506455433
+  Reason: Ignored source chat status text without media
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Bot error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+Bot error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+Bot error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+Bot error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+Bot error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+Bot error: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+Telegram HTTP error: HTTP Error 409: Conflict
+[2026-07-13 02:10:02] SKIP
+  Chat: -1003506455433
+  Reason: Ignored source chat status text without media
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error: HTTP Error 409: Conflict
+Telegram HTTP error:

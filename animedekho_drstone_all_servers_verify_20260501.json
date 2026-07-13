@@ -1,0 +1,315 @@
+{
+  "created_at_utc": "2026-05-01T10:40:18.198409+00:00",
+  "series_url": "https://animedekho.app/serie/dr-stone/",
+  "tmdb_id": 86031,
+  "dry_run": true,
+  "source_type": "embed",
+  "episode_count": 1,
+  "count": 6,
+  "ok_count": 6,
+  "fail_count": 0,
+  "skipped": [
+    {
+      "url": "https://animedekho.app/epi/dr-stone-3x00/",
+      "season": 3,
+      "episode": 0,
+      "reason": "episode zero skipped"
+    }
+  ],
+  "results": [
+    {
+      "ok": true,
+      "dry_run": true,
+      "server_name": "VidStream",
+      "upload_url": "https://as-cdn21.top/video/0d3350e2519bca2aa09823ebbfd3d5ed",
+      "source_url": "https://animedekho.app/epi/dr-stone-1x1/",
+      "tmdb_id": 86031,
+      "season": 1,
+      "episode": 1,
+      "embed_url": "https://as-cdn21.top/video/0d3350e2519bca2aa09823ebbfd3d5ed",
+      "servers": [
+        {
+          "order": 1,
+          "name": "VidStream",
+          "url": "https://animedekho.app/embed/86031/1-1",
+          "provider_url": "https://as-cdn21.top/video/0d3350e2519bca2aa09823ebbfd3d5ed"
+        },
+        {
+          "order": 2,
+          "name": "MyCloud",
+          "url": "https://animedekho.app/?trdekho=7&trid=38789&trtype=2",
+          "provider_url": "https://blakiteapi.xyz/embed/86031/1-1"
+        },
+        {
+          "order": 3,
+          "name": "HydraX",
+          "url": "https://animedekho.app/?trdekho=1&trid=38789&trtype=2",
+          "provider_url": "https://short.icu/orx3q1rn2"
+        },
+        {
+          "order": 4,
+          "name": "Vidmoly",
+          "url": "https://animedekho.app/?trdekho=2&trid=38789&trtype=2",
+          "provider_url": "https://vidmoly.biz/embed-ykq770ypf9yy.html"
+        },
+        {
+          "order": 5,
+          "name": "MirrorBot",
+          "url": "https://animedekho.app/?trdekho=3&trid=38789&trtype=2",
+          "provider_url": "https://gdmirrorbot.nl/embed/xrs6538"
+        },
+        {
+          "order": 6,
+          "name": "SRuby",
+          "url": "https://animedekho.app/?trdekho=4&trid=38789&trtype=2",
+          "provider_url": "https://rubystm.com/e/t7038qxk9bwn.html"
+        }
+      ]
+    },
+    {
+      "ok": true,
+      "dry_run": true,
+      "server_name": "MyCloud",
+      "upload_url": "https://blakiteapi.xyz/embed/86031/1-1",
+      "source_url": "https://animedekho.app/epi/dr-stone-1x1/",
+      "tmdb_id": 86031,
+      "season": 1,
+      "episode": 1,
+      "embed_url": "https://as-cdn21.top/video/0d3350e2519bca2aa09823ebbfd3d5ed",
+      "servers": [
+        {
+          "order": 1,
+          "name": "VidStream",
+          "url": "https://animedekho.app/embed/86031/1-1",
+          "provider_url": "https://as-cdn21.top/video/0d3350e2519bca2aa09823ebbfd3d5ed"
+        },
+        {
+          "order": 2,
+          "name": "MyCloud",
+          "url": "https://animedekho.app/?trdekho=7&trid=38789&trtype=2",
+          "provider_url": "https://blakiteapi.xyz/embed/86031/1-1"
+        },
+        {
+          "order": 3,
+          "name": "HydraX",
+          "url": "https://animedekho.app/?trdekho=1&trid=38789&trtype=2",
+          "provider_url": "https://short.icu/orx3q1rn2"
+        },
+        {
+          "order": 4,
+          "name": "Vidmoly",
+          "url": "https://animedekho.app/?trdekho=2&trid=38789&trtype=2",
+          "provider_url": "https://vidmoly.biz/embed-ykq770ypf9yy.html"
+        },
+        {
+          "order": 5,
+          "name": "MirrorBot",
+          "url": "https://animedekho.app/?trdekho=3&trid=38789&trtype=2",
+          "provider_url": "https://gdmirrorbot.nl/embed/xrs6538"
+        },
+        {
+          "order": 6,
+          "name": "SRuby",
+          "url": "https://animedekho.app/?trdekho=4&trid=38789&trtype=2",
+          "provider_url": "https://rubystm.com/e/t7038qxk9bwn.html"
+        }
+      ]
+    },
+    {
+      "ok": true,
+      "dry_run": true,
+      "server_name": "HydraX",
+      "upload_url": "https://short.icu/orx3q1rn2",
+      "source_url": "https://animedekho.app/epi/dr-stone-1x1/",
+      "tmdb_id": 86031,
+      "season": 1,
+      "episode": 1,
+      "embed_url": "https://as-cdn21.top/video/0d3350e2519bca2aa09823ebbfd3d5ed",
+      "servers": [
+        {
+          "order": 1,
+          "name": "VidStream",
+          "url": "https://animedekho.app/embed/86031/1-1",
+          "provider_url": "https://as-cdn21.top/video/0d3350e2519bca2aa09823ebbfd3d5ed"
+        },
+        {
+          "order": 2,
+          "name": "MyCloud",
+          "url": "https://animedekho.app/?trdekho=7&trid=38789&trtype=2",
+          "provider_url": "https://blakiteapi.xyz/embed/86031/1-1"
+        },
+        {
+          "order": 3,
+          "name": "HydraX",
+          "url": "https://animedekho.app/?trdekho=1&trid=38789&trtype=2",
+          "provider_url": "https://short.icu/orx3q1rn2"
+        },
+        {
+          "order": 4,
+          "name": "Vidmoly",
+          "url": "https://animedekho.app/?trdekho=2&trid=38789&trtype=2",
+          "provider_url": "https://vidmoly.biz/embed-ykq770ypf9yy.html"
+        },
+        {
+          "order": 5,
+          "name": "MirrorBot",
+          "url": "https://animedekho.app/?trdekho=3&trid=38789&trtype=2",
+          "provider_url": "https://gdmirrorbot.nl/embed/xrs6538"
+        },
+        {
+          "order": 6,
+          "name": "SRuby",
+          "url": "https://animedekho.app/?trdekho=4&trid=38789&trtype=2",
+          "provider_url": "https://rubystm.com/e/t7038qxk9bwn.html"
+        }
+      ]
+    },
+    {
+      "ok": true,
+      "dry_run": true,
+      "server_name": "Vidmoly",
+      "upload_url": "https://vidmoly.biz/embed-ykq770ypf9yy.html",
+      "source_url": "https://animedekho.app/epi/dr-stone-1x1/",
+      "tmdb_id": 86031,
+      "season": 1,
+      "episode": 1,
+      "embed_url": "https://as-cdn21.top/video/0d3350e2519bca2aa09823ebbfd3d5ed",
+      "servers": [
+        {
+          "order": 1,
+          "name": "VidStream",
+          "url": "https://animedekho.app/embed/86031/1-1",
+          "provider_url": "https://as-cdn21.top/video/0d3350e2519bca2aa09823ebbfd3d5ed"
+        },
+        {
+          "order": 2,
+          "name": "MyCloud",
+          "url": "https://animedekho.app/?trdekho=7&trid=38789&trtype=2",
+          "provider_url": "https://blakiteapi.xyz/embed/86031/1-1"
+        },
+        {
+          "order": 3,
+          "name": "HydraX",
+          "url": "https://animedekho.app/?trdekho=1&trid=38789&trtype=2",
+          "provider_url": "https://short.icu/orx3q1rn2"
+        },
+        {
+          "order": 4,
+          "name": "Vidmoly",
+          "url": "https://animedekho.app/?trdekho=2&trid=38789&trtype=2",
+          "provider_url": "https://vidmoly.biz/embed-ykq770ypf9yy.html"
+        },
+        {
+          "order": 5,
+          "name": "MirrorBot",
+          "url": "https://animedekho.app/?trdekho=3&trid=38789&trtype=2",
+          "provider_url": "https://gdmirrorbot.nl/embed/xrs6538"
+        },
+        {
+          "order": 6,
+          "name": "SRuby",
+          "url": "https://animedekho.app/?trdekho=4&trid=38789&trtype=2",
+          "provider_url": "https://rubystm.com/e/t7038qxk9bwn.html"
+        }
+      ]
+    },
+    {
+      "ok": true,
+      "dry_run": true,
+      "server_name": "MirrorBot",
+      "upload_url": "https://gdmirrorbot.nl/embed/xrs6538",
+      "source_url": "https://animedekho.app/epi/dr-stone-1x1/",
+      "tmdb_id": 86031,
+      "season": 1,
+      "episode": 1,
+      "embed_url": "https://as-cdn21.top/video/0d3350e2519bca2aa09823ebbfd3d5ed",
+      "servers": [
+        {
+          "order": 1,
+          "name": "VidStream",
+          "url": "https://animedekho.app/embed/86031/1-1",
+          "provider_url": "https://as-cdn21.top/video/0d3350e2519bca2aa09823ebbfd3d5ed"
+        },
+        {
+          "order": 2,
+          "name": "MyCloud",
+          "url": "https://animedekho.app/?trdekho=7&trid=38789&trtype=2",
+          "provider_url": "https://blakiteapi.xyz/embed/86031/1-1"
+        },
+        {
+          "order": 3,
+          "name": "HydraX",
+          "url": "https://animedekho.app/?trdekho=1&trid=38789&trtype=2",
+          "provider_url": "https://short.icu/orx3q1rn2"
+        },
+        {
+          "order": 4,
+          "name": "Vidmoly",
+          "url": "https://animedekho.app/?trdekho=2&trid=38789&trtype=2",
+          "provider_url": "https://vidmoly.biz/embed-ykq770ypf9yy.html"
+        },
+        {
+          "order": 5,
+          "name": "MirrorBot",
+          "url": "https://animedekho.app/?trdekho=3&trid=38789&trtype=2",
+          "provider_url": "https://gdmirrorbot.nl/embed/xrs6538"
+        },
+        {
+          "order": 6,
+          "name": "SRuby",
+          "url": "https://animedekho.app/?trdekho=4&trid=38789&trtype=2",
+          "provider_url": "https://rubystm.com/e/t7038qxk9bwn.html"
+        }
+      ]
+    },
+    {
+      "ok": true,
+      "dry_run": true,
+      "server_name": "SRuby",
+      "upload_url": "https://rubystm.com/e/t7038qxk9bwn.html",
+      "source_url": "https://animedekho.app/epi/dr-stone-1x1/",
+      "tmdb_id": 86031,
+      "season": 1,
+      "episode": 1,
+      "embed_url": "https://as-cdn21.top/video/0d3350e2519bca2aa09823ebbfd3d5ed",
+      "servers": [
+        {
+          "order": 1,
+          "name": "VidStream",
+          "url": "https://animedekho.app/embed/86031/1-1",
+          "provider_url": "https://as-cdn21.top/video/0d3350e2519bca2aa09823ebbfd3d5ed"
+        },
+        {
+          "order": 2,
+          "name": "MyCloud",
+          "url": "https://animedekho.app/?trdekho=7&trid=38789&trtype=2",
+          "provider_url": "https://blakiteapi.xyz/embed/86031/1-1"
+        },
+        {
+          "order": 3,
+          "name": "HydraX",
+          "url": "https://animedekho.app/?trdekho=1&trid=38789&trtype=2",
+          "provider_url": "https://short.icu/orx3q1rn2"
+        },
+        {
+          "order": 4,
+          "name": "Vidmoly",
+          "url": "https://animedekho.app/?trdekho=2&trid=38789&trtype=2",
+          "provider_url": "https://vidmoly.biz/embed-ykq770ypf9yy.html"
+        },
+        {
+          "order": 5,
+          "name": "MirrorBot",
+          "url": "https://animedekho.app/?trdekho=3&trid=38789&trtype=2",
+          "provider_url": "https://gdmirrorbot.nl/embed/xrs6538"
+        },
+        {
+          "order": 6,
+          "name": "SRuby",
+          "url": "https://animedekho.app/?trdekho=4&trid=38789&trtype=2",
+          "provider_url": "https://rubystm.com/e/t7038qxk9bwn.html"
+        }
+      ]
+    }
+  ]
+}

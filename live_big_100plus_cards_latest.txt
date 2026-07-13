@@ -1,0 +1,45 @@
+episodes	title	url
+925	Shinchan	https://animedekho.app/serie/shin-chan-all/
+883	Doraemon	https://animedekho.app/serie/doraemon-all/
+379	Perman	https://animedekho.app/serie/perman/
+360	Naruto Shippuden	https://animedekho.app/serie/naruto-shippuden-hindi-tamil-telugu/
+278	Detective Conan	https://animedekho.app/serie/detective-conan/
+277	Fairy Tail	https://animedekho.app/serie/fairy-tail/
+276	Perman [Remastered]	https://animedekho.app/serie/perman-remastered/
+231	Beyblade Burst	https://animedekho.app/serie/beyblade-burst/
+224	Ninja Hattori	https://animedekho.app/serie/ninja-hattori/
+220	Naruto	https://animedekho.app/serie/naruto/
+208	Winx Club	https://animedekho.app/serie/winx-club/
+196	One Piece	https://animedekho.app/serie/one-piece/
+170	My Hero Academia	https://animedekho.app/serie/my-hero-academia/
+167	Dragon Ball Z Kai	https://animedekho.app/serie/dragon-ball-z-kai/
+163	Dexter's Laboratory	https://animedekho.app/serie/dexters-laboratory/
+156	Kiteretsu	https://animedekho.app/serie/kiteretsu/
+156	Bernard	https://animedekho.app/serie/bernard/
+156	Ninja Hattori Returns	https://animedekho.app/serie/ninja-hattori-returns/
+154	Beyblade	https://animedekho.app/serie/beyblade/
+150	Zatch Bell!	https://animedekho.app/serie/zatch-bell/
+148	Hunter x Hunter	https://animedekho.app/serie/hunter-x-hunter-hindi-dub/
+147	Haddi Mera Buddy	https://animedekho.app/serie/haddi-mera-buddy/
+142	Roll No. 21	https://animedekho.app/serie/roll-no-21/
+141	Beyblade: Metal Saga	https://animedekho.app/serie/beyblade-metal-saga/
+138	Mighty Cat Masked Niyander	https://animedekho.app/serie/mighty-cat-masked-niyander/
+137	Phineas and Ferb	https://animedekho.app/serie/phineas-and-ferb/
+132	Johnny Bravo	https://animedekho.app/serie/johnny-bravo/
+131	The Powerpuff Girls	https://animedekho.app/serie/the-powerpuff-girls/
+131	Miraculous: Tales of Ladybug & Cat Noir	https://animedekho.app/serie/miraculous-tales-of-ladybug-cat-noir/
+130	Dragon Ball Super	https://animedekho.app/serie/dragon-ball-super/
+130	Teen Titans Go!	https://animedekho.app/serie/teen-titans-go/
+130	Mr. Bean: The Animated Series	https://animedekho.app/serie/mr-bean-the-animated-series/
+127	Mickey Mouse Clubhouse	https://animedekho.app/serie/mickey-mouse-clubhouse/
+126	Avengers Assemble	https://animedekho.app/serie/marvels-avengers/
+121	We Bare Bears	https://animedekho.app/serie/we-bare-bears/
+121	Adventure Time	https://animedekho.app/serie/adventure-time/
+111	Oggy and the Cockroaches	https://animedekho.app/serie/oggy-and-the-cockroaches/
+104	Teenage Mutant Ninja Turtles	https://animedekho.app/serie/teenage-mutant-ninja-turtles/
+104	Transformers: Rescue Bots Academy	https://animedekho.app/serie/transformers-rescue-bots-academy/
+104	Transformers: Rescue Bots	https://animedekho.app/serie/transformers-rescue-bots/
+104	Ultimate Spider-Man	https://animedekho.app/serie/ultimate-spider-man/
+103	Hero - Bhakti Hi Shakti Hai	https://animedekho.app/serie/hero-bhakti-hi-shakti-hai/
+100	Ben 10 Reboot	https://animedekho.app/serie/ben-10-reboot/
+100	Best of Luck Nikki	https://animedekho.app/serie/best-of-luck-nikki/

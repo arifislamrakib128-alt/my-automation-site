@@ -1,0 +1,12 @@
+AnimeDekho live audit 20260516_033031
+Source log: C:\Users\User\Desktop\air aumtion\anime all auto uplader\batch_live_all_300fast_20260516_030150.log
+Total cards: 630
+Full OK cards: 12
+Fail cards: 0
+Started but incomplete cards: 100
+Never started cards: 518
+Remaining to resume: 618
+OK upload lines in log: 5091
+Fail upload lines in log: 0
+Remaining input: C:\Users\User\Desktop\air aumtion\anime all auto uplader\remaining_cards_skip_ok_20260516_033003.txt
+Card status CSV: C:\Users\User\Desktop\air aumtion\anime all auto uplader\live_audit_card_status_20260516_033031.csv

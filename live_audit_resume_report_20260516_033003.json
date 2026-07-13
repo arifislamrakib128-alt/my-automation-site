@@ -1,0 +1,968 @@
+{
+  "created_at": "2026-05-16T03:30:03",
+  "source_log": "C:\\Users\\User\\Desktop\\air aumtion\\anime all auto uplader\\batch_live_all_300fast_20260516_030150.log",
+  "total_cards": 630,
+  "log_size_bytes": 1076643,
+  "ok_upload_lines": 5091,
+  "fail_upload_lines": 0,
+  "started_cards": 112,
+  "done_cards": 12,
+  "ok_cards": 12,
+  "fail_cards": 0,
+  "started_not_done_cards": 100,
+  "never_started_cards": 518,
+  "remaining_cards": 618,
+  "batch_size_for_resume": 300,
+  "workers_for_resume": 300,
+  "live_summaries": [
+    {
+      "path": "C:\\Users\\User\\Desktop\\air aumtion\\anime all auto uplader\\batch_outputs\\live_all_300fast_20260516_030150\\batch_summary_20260516_030156.json",
+      "card_count": 12,
+      "ok_cards": 12,
+      "fail_cards": 0,
+      "batch_size": 300,
+      "workers": 100,
+      "episodes": 45,
+      "uploads": 399,
+      "ok_uploads": 399,
+      "mtime": 1778880294.7801926
+    }
+  ],
+  "ok_done": [
+    {
+      "index": 1,
+      "url": "https://animedekho.app/serie/snowball-earth/",
+      "status": "OK",
+      "episodes": 4,
+      "ok_uploads": 37,
+      "uploads": 37,
+      "title": "SNOWBALL EARTH"
+    },
+    {
+      "index": 2,
+      "url": "https://animedekho.app/serie/an-observation-log-of-my-fiancee-who-calls-herself-a-villainess/",
+      "status": "OK",
+      "episodes": 4,
+      "ok_uploads": 38,
+      "uploads": 38,
+      "title": "An Observation Log of My Fiancee Who Calls Herself a Villainess"
+    },
+    {
+      "index": 4,
+      "url": "https://animedekho.app/serie/karna-the-guardian/",
+      "status": "OK",
+      "episodes": 2,
+      "ok_uploads": 20,
+      "uploads": 20,
+      "title": "Karna the Guardian"
+    },
+    {
+      "index": 8,
+      "url": "https://animedekho.app/serie/the-warrior-princess-and-the-barbaric-king/",
+      "status": "OK",
+      "episodes": 3,
+      "ok_uploads": 22,
+      "uploads": 22,
+      "title": "The Warrior Princess and the Barbaric King"
+    },
+    {
+      "index": 11,
+      "url": "https://animedekho.app/serie/the-beginning-after-the-end/",
+      "status": "OK",
+      "episodes": 4,
+      "ok_uploads": 31,
+      "uploads": 31,
+      "title": "The Beginning After the End"
+    },
+    {
+      "index": 13,
+      "url": "https://animedekho.app/serie/witch-hat-atelier/",
+      "status": "OK",
+      "episodes": 4,
+      "ok_uploads": 32,
+      "uploads": 32,
+      "title": "Witch Hat Atelier"
+    },
+    {
+      "index": 15,
+      "url": "https://animedekho.app/serie/eren-the-southpaw/",
+      "status": "OK",
+      "episodes": 3,
+      "ok_uploads": 30,
+      "uploads": 30,
+      "title": "Eren the Southpaw"
+    },
+    {
+      "index": 17,
+      "url": "https://animedekho.app/serie/marriage-toxin/",
+      "status": "OK",
+      "episodes": 3,
+      "ok_uploads": 30,
+      "uploads": 30,
+      "title": "Marriage Toxin"
+    },
+    {
+      "index": 21,
+      "url": "https://animedekho.app/serie/liar-game/",
+      "status": "OK",
+      "episodes": 3,
+      "ok_uploads": 30,
+      "uploads": 30,
+      "title": "LIAR GAME"
+    },
+    {
+      "index": 24,
+      "url": "https://animedekho.app/serie/agents-of-the-four-seasons-dance-of-spring/",
+      "status": "OK",
+      "episodes": 4,
+      "ok_uploads": 40,
+      "uploads": 40,
+      "title": "Agents of the Four Seasons Dance of Spring"
+    },
+    {
+      "index": 32,
+      "url": "https://animedekho.app/serie/daemons-of-the-shadow-realm/",
+      "status": "OK",
+      "episodes": 4,
+      "ok_uploads": 40,
+      "uploads": 40,
+      "title": "Daemons of the Shadow Realm"
+    },
+    {
+      "index": 44,
+      "url": "https://animedekho.app/serie/dandelion/",
+      "status": "OK",
+      "episodes": 7,
+      "ok_uploads": 49,
+      "uploads": 49,
+      "title": "Dandelion"
+    }
+  ],
+  "fail_done": [],
+  "started_not_done": [
+    {
+      "index": 3,
+      "url": "https://animedekho.app/serie/the-angel-next-door-spoils-me-rotten/",
+      "batch": "1.3"
+    },
+    {
+      "index": 5,
+      "url": "https://animedekho.app/serie/the-ramparts-of-ice/",
+      "batch": "1.5"
+    },
+    {
+      "index": 6,
+      "url": "https://animedekho.app/serie/fullmetal-alchemist/",
+      "batch": "1.6"
+    },
+    {
+      "index": 7,
+      "url": "https://animedekho.app/serie/dr-stone/",
+      "batch": "1.7"
+    },
+    {
+      "index": 9,
+      "url": "https://animedekho.app/serie/fullmetal-alchemist-brotherhood/",
+      "batch": "1.9"
+    },
+    {
+      "index": 10,
+      "url": "https://animedekho.app/serie/dorohedoro/",
+      "batch": "1.10"
+    },
+    {
+      "index": 12,
+      "url": "https://animedekho.app/serie/easygoing-territory-defense-by-the-optimistic-lord/",
+      "batch": "1.12"
+    },
+    {
+      "index": 14,
+      "url": "https://animedekho.app/serie/reborn-as-a-vending-machine-i-now-wander-the-dungeon/",
+      "batch": "1.14"
+    },
+    {
+      "index": 16,
+      "url": "https://animedekho.app/serie/grand-blue-dreaming/",
+      "batch": "1.16"
+    },
+    {
+      "index": 18,
+      "url": "https://animedekho.app/serie/scum-of-the-brave/",
+      "batch": "1.18"
+    },
+    {
+      "index": 19,
+      "url": "https://animedekho.app/serie/release-that-witch/",
+      "batch": "1.19"
+    },
+    {
+      "index": 20,
+      "url": "https://animedekho.app/serie/captain-tsubasa/",
+      "batch": "1.20"
+    },
+    {
+      "index": 22,
+      "url": "https://animedekho.app/serie/nippon-sangoku-the-three-nations-of-the-crimson-sun/",
+      "batch": "1.22"
+    },
+    {
+      "index": 23,
+      "url": "https://animedekho.app/serie/wistoria-wand-and-sword/",
+      "batch": "1.23"
+    },
+    {
+      "index": 25,
+      "url": "https://animedekho.app/serie/cells-at-work-code-black/",
+      "batch": "1.25"
+    },
+    {
+      "index": 26,
+      "url": "https://animedekho.app/serie/cells-at-work/",
+      "batch": "1.26"
+    },
+    {
+      "index": 27,
+      "url": "https://animedekho.app/serie/fairy-tail/",
+      "batch": "1.27"
+    },
+    {
+      "index": 28,
+      "url": "https://animedekho.app/serie/frieren-beyond-journeys-end-hindi/",
+      "batch": "1.28"
+    },
+    {
+      "index": 29,
+      "url": "https://animedekho.app/serie/that-time-i-got-reincarnated-as-a-slime-multi-audio/",
+      "batch": "1.29"
+    },
+    {
+      "index": 30,
+      "url": "https://animedekho.app/serie/tokyo-ghoul/",
+      "batch": "1.30"
+    },
+    {
+      "index": 31,
+      "url": "https://animedekho.app/serie/one-piece/",
+      "batch": "1.31"
+    },
+    {
+      "index": 33,
+      "url": "https://animedekho.app/serie/a-misanthrope-teaches-a-class-for-demi-humans/",
+      "batch": "1.33"
+    },
+    {
+      "index": 34,
+      "url": "https://animedekho.app/serie/hana-kimi/",
+      "batch": "1.34"
+    },
+    {
+      "index": 35,
+      "url": "https://animedekho.app/serie/sentenced-to-be-a-hero/",
+      "batch": "1.35"
+    },
+    {
+      "index": 36,
+      "url": "https://animedekho.app/serie/bofuri-i-dont-want-to-get-hurt-so-ill-max-out-my-defense/",
+      "batch": "1.36"
+    },
+    {
+      "index": 37,
+      "url": "https://animedekho.app/serie/invincible/",
+      "batch": "1.37"
+    },
+    {
+      "index": 38,
+      "url": "https://animedekho.app/serie/there-was-a-cute-girl-in-the-heros-party-so-i-tried-confessing-to-her/",
+      "batch": "1.38"
+    },
+    {
+      "index": 39,
+      "url": "https://animedekho.app/serie/attack-on-titan-muse-dub/",
+      "batch": "1.39"
+    },
+    {
+      "index": 40,
+      "url": "https://animedekho.app/serie/kunon-the-sorcerer-can-see/",
+      "batch": "1.40"
+    },
+    {
+      "index": 41,
+      "url": "https://animedekho.app/serie/trigun-stampede/",
+      "batch": "1.41"
+    },
+    {
+      "index": 42,
+      "url": "https://animedekho.app/serie/jujutsu-kaisen-hindi/",
+      "batch": "1.42"
+    },
+    {
+      "index": 43,
+      "url": "https://animedekho.app/serie/roll-over-and-die-i-will-fight-for-an-ordinary-life-with-my-love-and-cursed-sword/",
+      "batch": "1.43"
+    },
+    {
+      "index": 45,
+      "url": "https://animedekho.app/serie/an-adventurers-daily-grind-at-age-29/",
+      "batch": "1.45"
+    },
+    {
+      "index": 46,
+      "url": "https://animedekho.app/serie/you-and-i-are-polar-opposites/",
+      "batch": "1.46"
+    },
+    {
+      "index": 47,
+      "url": "https://animedekho.app/serie/tojima-wants-to-be-a-kamen-rider/",
+      "batch": "1.47"
+    },
+    {
+      "index": 48,
+      "url": "https://animedekho.app/serie/one-punch-man/",
+      "batch": "1.48"
+    },
+    {
+      "index": 49,
+      "url": "https://animedekho.app/serie/jack-of-all-trades-party-of-none/",
+      "batch": "1.49"
+    },
+    {
+      "index": 50,
+      "url": "https://animedekho.app/serie/fire-force/",
+      "batch": "1.50"
+    },
+    {
+      "index": 51,
+      "url": "https://animedekho.app/serie/the-bad-guys-breaking-in/",
+      "batch": "1.51"
+    },
+    {
+      "index": 52,
+      "url": "https://animedekho.app/serie/the-daily-life-of-the-immortal-king-hindi/",
+      "batch": "1.52"
+    },
+    {
+      "index": 53,
+      "url": "https://animedekho.app/serie/dark-moon-the-blood-altar/",
+      "batch": "1.53"
+    },
+    {
+      "index": 54,
+      "url": "https://animedekho.app/serie/attack-on-titan/",
+      "batch": "1.54"
+    },
+    {
+      "index": 55,
+      "url": "https://animedekho.app/serie/the-rising-of-the-shield-hero/",
+      "batch": "1.55"
+    },
+    {
+      "index": 56,
+      "url": "https://animedekho.app/serie/gintama/",
+      "batch": "1.56"
+    },
+    {
+      "index": 57,
+      "url": "https://animedekho.app/serie/a-gatherers-adventure-in-isekai/",
+      "batch": "1.57"
+    },
+    {
+      "index": 58,
+      "url": "https://animedekho.app/serie/jojos-bizarre-adventure/",
+      "batch": "1.58"
+    },
+    {
+      "index": 59,
+      "url": "https://animedekho.app/serie/classroom-of-the-elite/",
+      "batch": "1.59"
+    },
+    {
+      "index": 60,
+      "url": "https://animedekho.app/serie/my-hero-academia/",
+      "batch": "1.60"
+    },
+    {
+      "index": 61,
+      "url": "https://animedekho.app/serie/to-be-hero-x/",
+      "batch": "1.61"
+    },
+    {
+      "index": 62,
+      "url": "https://animedekho.app/serie/baki-dou-the-invincible-samurai/",
+      "batch": "1.62"
+    },
+    {
+      "index": 63,
+      "url": "https://animedekho.app/serie/spy-x-family/",
+      "batch": "1.63"
+    },
+    {
+      "index": 64,
+      "url": "https://animedekho.app/serie/terror-in-resonance/",
+      "batch": "1.64"
+    },
+    {
+      "index": 65,
+      "url": "https://animedekho.app/serie/theatre-of-darkness-yamishibai/",
+      "batch": "1.65"
+    },
+    {
+      "index": 66,
+      "url": "https://animedekho.app/serie/im-standing-on-a-million-lives/",
+      "batch": "1.66"
+    },
+    {
+      "index": 67,
+      "url": "https://animedekho.app/serie/yuri-on-ice/",
+      "batch": "1.67"
+    },
+    {
+      "index": 68,
+      "url": "https://animedekho.app/serie/with-you-our-love-will-make-it-through/",
+      "batch": "1.68"
+    },
+    {
+      "index": 69,
+      "url": "https://animedekho.app/serie/campfire-cooking-in-another-world-with-my-absurd-skill/",
+      "batch": "1.69"
+    },
+    {
+      "index": 70,
+      "url": "https://animedekho.app/serie/mf-ghost/",
+      "batch": "1.70"
+    },
+    {
+      "index": 71,
+      "url": "https://animedekho.app/serie/bleach-hindi/",
+      "batch": "1.71"
+    },
+    {
+      "index": 72,
+      "url": "https://animedekho.app/serie/lets-play/",
+      "batch": "1.72"
+    },
+    {
+      "index": 73,
+      "url": "https://animedekho.app/serie/gachiakuta/",
+      "batch": "1.73"
+    },
+    {
+      "index": 74,
+      "url": "https://animedekho.app/serie/mechanical-marie/",
+      "batch": "1.74"
+    },
+    {
+      "index": 75,
+      "url": "https://animedekho.app/serie/naruto-shippuden-hindi-tamil-telugu/",
+      "batch": "1.75"
+    },
+    {
+      "index": 76,
+      "url": "https://animedekho.app/serie/a-wild-last-boss-appeared/",
+      "batch": "1.76"
+    },
+    {
+      "index": 77,
+      "url": "https://animedekho.app/serie/detective-conan/",
+      "batch": "1.77"
+    },
+    {
+      "index": 78,
+      "url": "https://animedekho.app/serie/kochikame/",
+      "batch": "1.78"
+    },
+    {
+      "index": 79,
+      "url": "https://animedekho.app/serie/your-lie-in-april/",
+      "batch": "1.79"
+    },
+    {
+      "index": 80,
+      "url": "https://animedekho.app/serie/the-mighty-nein/",
+      "batch": "1.80"
+    },
+    {
+      "index": 81,
+      "url": "https://animedekho.app/serie/my-status-as-an-assassin-obviously-exceeds-the-heros/",
+      "batch": "1.81"
+    },
+    {
+      "index": 82,
+      "url": "https://animedekho.app/serie/may-i-ask-for-one-final-thing/",
+      "batch": "1.82"
+    },
+    {
+      "index": 83,
+      "url": "https://animedekho.app/serie/if-my-favorite-pop-idol-made-it-to-the-budokan-i-would-die/",
+      "batch": "1.83"
+    },
+    {
+      "index": 84,
+      "url": "https://animedekho.app/serie/death-note/",
+      "batch": "1.84"
+    },
+    {
+      "index": 85,
+      "url": "https://animedekho.app/serie/let-this-grieving-soul-retire-hindi/",
+      "batch": "1.85"
+    },
+    {
+      "index": 86,
+      "url": "https://animedekho.app/serie/my-clueless-first-friend/",
+      "batch": "1.86"
+    },
+    {
+      "index": 87,
+      "url": "https://animedekho.app/serie/suicide-squad-isekai/",
+      "batch": "1.87"
+    },
+    {
+      "index": 88,
+      "url": "https://animedekho.app/serie/hunter-x-hunter-hindi-dub/",
+      "batch": "1.88"
+    },
+    {
+      "index": 89,
+      "url": "https://animedekho.app/serie/reborn-to-master-the-blade-from-hero-king-to-extraordinary-squire-%E2%99%80/",
+      "batch": "1.89"
+    },
+    {
+      "index": 90,
+      "url": "https://animedekho.app/serie/samurai-jack/",
+      "batch": "1.90"
+    },
+    {
+      "index": 91,
+      "url": "https://animedekho.app/serie/winx-club/",
+      "batch": "1.91"
+    },
+    {
+      "index": 92,
+      "url": "https://animedekho.app/serie/food-wars-shokugeki-no-soma/",
+      "batch": "1.92"
+    },
+    {
+      "index": 93,
+      "url": "https://animedekho.app/serie/hazbin-hotel/",
+      "batch": "1.93"
+    },
+    {
+      "index": 94,
+      "url": "https://animedekho.app/serie/bat-fam/",
+      "batch": "1.94"
+    },
+    {
+      "index": 95,
+      "url": "https://animedekho.app/serie/my-hero-academia-vigilantes/",
+      "batch": "1.95"
+    },
+    {
+      "index": 96,
+      "url": "https://animedekho.app/serie/ragna-crimson/",
+      "batch": "1.96"
+    },
+    {
+      "index": 97,
+      "url": "https://animedekho.app/serie/tatsuki-fujimoto-17-26/",
+      "batch": "1.97"
+    },
+    {
+      "index": 98,
+      "url": "https://animedekho.app/serie/yaiba-samurai-legend/",
+      "batch": "1.98"
+    },
+    {
+      "index": 99,
+      "url": "https://animedekho.app/serie/haikyu/",
+      "batch": "1.99"
+    },
+    {
+      "index": 100,
+      "url": "https://animedekho.app/serie/remonster/",
+      "batch": "1.100"
+    },
+    {
+      "index": 101,
+      "url": "https://animedekho.app/serie/the-summer-hikaru-died/",
+      "batch": "1.101"
+    },
+    {
+      "index": 102,
+      "url": "https://animedekho.app/serie/haikyuu-hotstar-dub/",
+      "batch": "1.102"
+    },
+    {
+      "index": 103,
+      "url": "https://animedekho.app/serie/i-was-reincarnated-as-the-7th-prince-so-i-can-take-my-time-perfecting-my-magical-ability/",
+      "batch": "1.103"
+    },
+    {
+      "index": 104,
+      "url": "https://animedekho.app/serie/tsukimichi-moonlit-fantasy/",
+      "batch": "1.104"
+    },
+    {
+      "index": 105,
+      "url": "https://animedekho.app/serie/mech-cadets/",
+      "batch": "1.105"
+    },
+    {
+      "index": 106,
+      "url": "https://animedekho.app/serie/mech-x4/",
+      "batch": "1.106"
+    },
+    {
+      "index": 107,
+      "url": "https://animedekho.app/serie/crayon-shin-chan-spin-off/",
+      "batch": "1.107"
+    },
+    {
+      "index": 108,
+      "url": "https://animedekho.app/serie/my-tiny-senpai/",
+      "batch": "1.108"
+    },
+    {
+      "index": 109,
+      "url": "https://animedekho.app/serie/bucchigiri/",
+      "batch": "1.109"
+    },
+    {
+      "index": 110,
+      "url": "https://animedekho.app/serie/roboticsnotes/",
+      "batch": "1.110"
+    },
+    {
+      "index": 111,
+      "url": "https://animedekho.app/serie/i-left-my-a-rank-party-to-help-my-former-students-reach-the-dungeon-depths/",
+      "batch": "1.111"
+    },
+    {
+      "index": 112,
+      "url": "https://animedekho.app/serie/takopis-original-sin-hindi/",
+      "batch": "1.112"
+    }
+  ],
+  "never_started_sample": [
+    {
+      "index": 113,
+      "url": "https://animedekho.app/serie/new-saga/"
+    },
+    {
+      "index": 114,
+      "url": "https://animedekho.app/serie/dolls-frontline/"
+    },
+    {
+      "index": 115,
+      "url": "https://animedekho.app/serie/heroines-run-the-show/"
+    },
+    {
+      "index": 116,
+      "url": "https://animedekho.app/serie/a-couple-of-cuckoos/"
+    },
+    {
+      "index": 117,
+      "url": "https://animedekho.app/serie/toilet-bound-hanako-kun/"
+    },
+    {
+      "index": 118,
+      "url": "https://animedekho.app/serie/my-dress-up-darling/"
+    },
+    {
+      "index": 119,
+      "url": "https://animedekho.app/serie/the-great-cleric/"
+    },
+    {
+      "index": 120,
+      "url": "https://animedekho.app/serie/rent-a-girlfriend/"
+    },
+    {
+      "index": 121,
+      "url": "https://animedekho.app/serie/kaiju-no-8-hin/"
+    },
+    {
+      "index": 122,
+      "url": "https://animedekho.app/serie/lord-of-mysteries/"
+    },
+    {
+      "index": 123,
+      "url": "https://animedekho.app/serie/after-school-dice-club/"
+    },
+    {
+      "index": 124,
+      "url": "https://animedekho.app/serie/shoot-goal-to-the-future/"
+    },
+    {
+      "index": 125,
+      "url": "https://animedekho.app/serie/dekin-no-mogura-the-earthbound-mole/"
+    },
+    {
+      "index": 126,
+      "url": "https://animedekho.app/serie/demon-lord-retry/"
+    },
+    {
+      "index": 127,
+      "url": "https://animedekho.app/serie/dan-da-dan/"
+    },
+    {
+      "index": 128,
+      "url": "https://animedekho.app/serie/welcome-to-the-outcasts-restaurant/"
+    },
+    {
+      "index": 129,
+      "url": "https://animedekho.app/serie/clevatess/"
+    },
+    {
+      "index": 130,
+      "url": "https://animedekho.app/serie/even-given-the-worthless-appraiser-class-im-actually-the-strongest/"
+    },
+    {
+      "index": 131,
+      "url": "https://animedekho.app/serie/demon-slayer-kimetsu-no-yaiba/"
+    },
+    {
+      "index": 132,
+      "url": "https://animedekho.app/serie/pokemon-concierge/"
+    },
+    {
+      "index": 133,
+      "url": "https://animedekho.app/serie/little-krishna/"
+    },
+    {
+      "index": 134,
+      "url": "https://animedekho.app/serie/baki/"
+    },
+    {
+      "index": 135,
+      "url": "https://animedekho.app/serie/sausage-party-foodtopia/"
+    },
+    {
+      "index": 136,
+      "url": "https://animedekho.app/serie/duck-dodgers/"
+    },
+    {
+      "index": 137,
+      "url": "https://animedekho.app/serie/dinosaur-king/"
+    },
+    {
+      "index": 138,
+      "url": "https://animedekho.app/serie/digimon-fusion/"
+    },
+    {
+      "index": 139,
+      "url": "https://animedekho.app/serie/my-unique-skill-makes-me-op-even-at-level-1/"
+    },
+    {
+      "index": 140,
+      "url": "https://animedekho.app/serie/miss-kuroitsu-from-the-monster-development-department/"
+    },
+    {
+      "index": 141,
+      "url": "https://animedekho.app/serie/why-raeliana-ended-up-at-the-dukes-mansion-hindi/"
+    },
+    {
+      "index": 142,
+      "url": "https://animedekho.app/serie/tower-of-god-hindi/"
+    }
+  ],
+  "remaining_sample": [
+    {
+      "index": 3,
+      "url": "https://animedekho.app/serie/the-angel-next-door-spoils-me-rotten/"
+    },
+    {
+      "index": 5,
+      "url": "https://animedekho.app/serie/the-ramparts-of-ice/"
+    },
+    {
+      "index": 6,
+      "url": "https://animedekho.app/serie/fullmetal-alchemist/"
+    },
+    {
+      "index": 7,
+      "url": "https://animedekho.app/serie/dr-stone/"
+    },
+    {
+      "index": 9,
+      "url": "https://animedekho.app/serie/fullmetal-alchemist-brotherhood/"
+    },
+    {
+      "index": 10,
+      "url": "https://animedekho.app/serie/dorohedoro/"
+    },
+    {
+      "index": 12,
+      "url": "https://animedekho.app/serie/easygoing-territory-defense-by-the-optimistic-lord/"
+    },
+    {
+      "index": 14,
+      "url": "https://animedekho.app/serie/reborn-as-a-vending-machine-i-now-wander-the-dungeon/"
+    },
+    {
+      "index": 16,
+      "url": "https://animedekho.app/serie/grand-blue-dreaming/"
+    },
+    {
+      "index": 18,
+      "url": "https://animedekho.app/serie/scum-of-the-brave/"
+    },
+    {
+      "index": 19,
+      "url": "https://animedekho.app/serie/release-that-witch/"
+    },
+    {
+      "index": 20,
+      "url": "https://animedekho.app/serie/captain-tsubasa/"
+    },
+    {
+      "index": 22,
+      "url": "https://animedekho.app/serie/nippon-sangoku-the-three-nations-of-the-crimson-sun/"
+    },
+    {
+      "index": 23,
+      "url": "https://animedekho.app/serie/wistoria-wand-and-sword/"
+    },
+    {
+      "index": 25,
+      "url": "https://animedekho.app/serie/cells-at-work-code-black/"
+    },
+    {
+      "index": 26,
+      "url": "https://animedekho.app/serie/cells-at-work/"
+    },
+    {
+      "index": 27,
+      "url": "https://animedekho.app/serie/fairy-tail/"
+    },
+    {
+      "index": 28,
+      "url": "https://animedekho.app/serie/frieren-beyond-journeys-end-hindi/"
+    },
+    {
+      "index": 29,
+      "url": "https://animedekho.app/serie/that-time-i-got-reincarnated-as-a-slime-multi-audio/"
+    },
+    {
+      "index": 30,
+      "url": "https://animedekho.app/serie/tokyo-ghoul/"
+    },
+    {
+      "index": 31,
+      "url": "https://animedekho.app/serie/one-piece/"
+    },
+    {
+      "index": 33,
+      "url": "https://animedekho.app/serie/a-misanthrope-teaches-a-class-for-demi-humans/"
+    },
+    {
+      "index": 34,
+      "url": "https://animedekho.app/serie/hana-kimi/"
+    },
+    {
+      "index": 35,
+      "url": "https://animedekho.app/serie/sentenced-to-be-a-hero/"
+    },
+    {
+      "index": 36,
+      "url": "https://animedekho.app/serie/bofuri-i-dont-want-to-get-hurt-so-ill-max-out-my-defense/"
+    },
+    {
+      "index": 37,
+      "url": "https://animedekho.app/serie/invincible/"
+    },
+    {
+      "index": 38,
+      "url": "https://animedekho.app/serie/there-was-a-cute-girl-in-the-heros-party-so-i-tried-confessing-to-her/"
+    },
+    {
+      "index": 39,
+      "url": "https://animedekho.app/serie/attack-on-titan-muse-dub/"
+    },
+    {
+      "index": 40,
+      "url": "https://animedekho.app/serie/kunon-the-sorcerer-can-see/"
+    },
+    {
+      "index": 41,
+      "url": "https://animedekho.app/serie/trigun-stampede/"
+    },
+    {
+      "index": 42,
+      "url": "https://animedekho.app/serie/jujutsu-kaisen-hindi/"
+    },
+    {
+      "index": 43,
+      "url": "https://animedekho.app/serie/roll-over-and-die-i-will-fight-for-an-ordinary-life-with-my-love-and-cursed-sword/"
+    },
+    {
+      "index": 45,
+      "url": "https://animedekho.app/serie/an-adventurers-daily-grind-at-age-29/"
+    },
+    {
+      "index": 46,
+      "url": "https://animedekho.app/serie/you-and-i-are-polar-opposites/"
+    },
+    {
+      "index": 47,
+      "url": "https://animedekho.app/serie/tojima-wants-to-be-a-kamen-rider/"
+    },
+    {
+      "index": 48,
+      "url": "https://animedekho.app/serie/one-punch-man/"
+    },
+    {
+      "index": 49,
+      "url": "https://animedekho.app/serie/jack-of-all-trades-party-of-none/"
+    },
+    {
+      "index": 50,
+      "url": "https://animedekho.app/serie/fire-force/"
+    },
+    {
+      "index": 51,
+      "url": "https://animedekho.app/serie/the-bad-guys-breaking-in/"
+    },
+    {
+      "index": 52,
+      "url": "https://animedekho.app/serie/the-daily-life-of-the-immortal-king-hindi/"
+    },
+    {
+      "index": 53,
+      "url": "https://animedekho.app/serie/dark-moon-the-blood-altar/"
+    },
+    {
+      "index": 54,
+      "url": "https://animedekho.app/serie/attack-on-titan/"
+    },
+    {
+      "index": 55,
+      "url": "https://animedekho.app/serie/the-rising-of-the-shield-hero/"
+    },
+    {
+      "index": 56,
+      "url": "https://animedekho.app/serie/gintama/"
+    },
+    {
+      "index": 57,
+      "url": "https://animedekho.app/serie/a-gatherers-adventure-in-isekai/"
+    },
+    {
+      "index": 58,
+      "url": "https://animedekho.app/serie/jojos-bizarre-adventure/"
+    },
+    {
+      "index": 59,
+      "url": "https://animedekho.app/serie/classroom-of-the-elite/"
+    },
+    {
+      "index": 60,
+      "url": "https://animedekho.app/serie/my-hero-academia/"
+    },
+    {
+      "index": 61,
+      "url": "https://animedekho.app/serie/to-be-hero-x/"
+    },
+    {
+      "index": 62,
+      "url": "https://animedekho.app/serie/baki-dou-the-invincible-samurai/"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+episodes	excluded_now	title	url
+925	true	Shinchan	https://animedekho.app/serie/shin-chan-all/
+883	true	Doraemon	https://animedekho.app/serie/doraemon-all/
+379	true	Perman	https://animedekho.app/serie/perman/
+360	false	Naruto Shippuden	https://animedekho.app/serie/naruto-shippuden-hindi-tamil-telugu/
+278	false	Detective Conan	https://animedekho.app/serie/detective-conan/
+277	false	Fairy Tail	https://animedekho.app/serie/fairy-tail/
+276	false	Perman [Remastered]	https://animedekho.app/serie/perman-remastered/
+231	false	Beyblade Burst	https://animedekho.app/serie/beyblade-burst/
+224	false	Ninja Hattori	https://animedekho.app/serie/ninja-hattori/
+220	false	Naruto	https://animedekho.app/serie/naruto/
+215	false	Winx Club	https://animedekho.app/serie/winx-club/
+196	false	One Piece	https://animedekho.app/serie/one-piece/
+175	false	My Hero Academia	https://animedekho.app/serie/my-hero-academia/
+167	false	Dragon Ball Z Kai	https://animedekho.app/serie/dragon-ball-z-kai/
+163	false	Dexter's Laboratory	https://animedekho.app/serie/dexters-laboratory/
+156	false	Ninja Hattori Returns	https://animedekho.app/serie/ninja-hattori-returns/
+156	false	Kiteretsu	https://animedekho.app/serie/kiteretsu/
+156	false	Bernard	https://animedekho.app/serie/bernard/
+154	false	Beyblade	https://animedekho.app/serie/beyblade/
+150	false	Zatch Bell!	https://animedekho.app/serie/zatch-bell/
+148	false	Hunter x Hunter	https://animedekho.app/serie/hunter-x-hunter-hindi-dub/
+147	false	Haddi Mera Buddy	https://animedekho.app/serie/haddi-mera-buddy/
+142	false	Roll No. 21	https://animedekho.app/serie/roll-no-21/
+141	false	Beyblade: Metal Saga	https://animedekho.app/serie/beyblade-metal-saga/
+138	false	Mighty Cat Masked Niyander	https://animedekho.app/serie/mighty-cat-masked-niyander/
+137	false	Phineas and Ferb	https://animedekho.app/serie/phineas-and-ferb/
+132	false	Johnny Bravo	https://animedekho.app/serie/johnny-bravo/
+132	false	Avengers Assemble	https://animedekho.app/serie/marvels-avengers/
+131	false	The Powerpuff Girls	https://animedekho.app/serie/the-powerpuff-girls/
+131	false	Miraculous: Tales of Ladybug & Cat Noir	https://animedekho.app/serie/miraculous-tales-of-ladybug-cat-noir/
+131	false	Dragon Ball Super	https://animedekho.app/serie/dragon-ball-super/
+130	false	Teen Titans Go!	https://animedekho.app/serie/teen-titans-go/
+130	false	Mr. Bean: The Animated Series	https://animedekho.app/serie/mr-bean-the-animated-series/
+127	false	Mickey Mouse Clubhouse	https://animedekho.app/serie/mickey-mouse-clubhouse/
+121	false	We Bare Bears	https://animedekho.app/serie/we-bare-bears/
+121	false	Adventure Time	https://animedekho.app/serie/adventure-time/
+111	false	Oggy and the Cockroaches	https://animedekho.app/serie/oggy-and-the-cockroaches/
+104	false	Ultimate Spider-Man	https://animedekho.app/serie/ultimate-spider-man/
+104	false	Teenage Mutant Ninja Turtles	https://animedekho.app/serie/teenage-mutant-ninja-turtles/
+104	false	Transformers: Rescue Bots	https://animedekho.app/serie/transformers-rescue-bots/
+104	false	Transformers: Rescue Bots Academy	https://animedekho.app/serie/transformers-rescue-bots-academy/
+103	false	Hero - Bhakti Hi Shakti Hai	https://animedekho.app/serie/hero-bhakti-hi-shakti-hai/
+100	false	Ben 10 Reboot	https://animedekho.app/serie/ben-10-reboot/
+100	false	Best of Luck Nikki	https://animedekho.app/serie/best-of-luck-nikki/

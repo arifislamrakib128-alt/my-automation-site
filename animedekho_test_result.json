@@ -1,0 +1,1561 @@
+{
+  "created_at_utc": "2026-04-27T16:44:15.572836+00:00",
+  "requested_url": "https://animedekho.app/epi/captain-tsubasa-1x1/",
+  "launch": {
+    "mode": "playwright-fallback-headless",
+    "chrome_path": "C:\\Users\\User\\AppData\\Local\\Google\\Chrome\\Application\\chrome.exe",
+    "user_data_dir": "C:\\Users\\User\\AppData\\Local\\Google\\Chrome\\User Data",
+    "used_profile_dir": "",
+    "profile_search_hint": "Arif Islam",
+    "profile_display_name": "Arif islam",
+    "profile_email": "arifislamrakib128@gmail.com",
+    "cdp_port": null,
+    "spawned_new_chrome_process": false
+  },
+  "launch_error": "Real Arif Islam Chrome profile-e attach kora gelo na. Sob Chrome window bondho kore abar run korun. Normal Chrome khola thakle debug port active hoy na, tai adblock/extension-o dhora pore na.",
+  "unlock": {
+    "attempted_verify": false,
+    "shortlink": "",
+    "verification_value": "",
+    "server_link_count": 10,
+    "data_src_count": 10,
+    "final_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+  },
+  "server_options": [
+    {
+      "index": 1,
+      "name": "VidStream",
+      "encoded": "aHR0cHM6Ly9hbmltZWRla2hvLmFwcC9lbWJlZC83NzI0MC8xLTE=",
+      "decoded": "https://animedekho.app/embed/77240/1-1",
+      "href": "#!"
+    },
+    {
+      "index": 2,
+      "name": "HydraX",
+      "encoded": "aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0wJnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+      "decoded": "https://animedekho.app/?trdekho=0&trid=56426&trtype=2",
+      "href": "#!"
+    },
+    {
+      "index": 3,
+      "name": "Vidmoly",
+      "encoded": "aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz00JnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+      "decoded": "https://animedekho.app/?trdekho=4&trid=56426&trtype=2",
+      "href": "#!"
+    },
+    {
+      "index": 4,
+      "name": "VidSrc",
+      "encoded": "aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz04JnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+      "decoded": "https://animedekho.app/?trdekho=8&trid=56426&trtype=2",
+      "href": "#!"
+    },
+    {
+      "index": 5,
+      "name": "VidSrc-480p",
+      "encoded": "aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz02JnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+      "decoded": "https://animedekho.app/?trdekho=6&trid=56426&trtype=2",
+      "href": "#!"
+    },
+    {
+      "index": 6,
+      "name": "VidSrc-720p",
+      "encoded": "aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz03JnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+      "decoded": "https://animedekho.app/?trdekho=7&trid=56426&trtype=2",
+      "href": "#!"
+    },
+    {
+      "index": 7,
+      "name": "Omega",
+      "encoded": "aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz01JnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+      "decoded": "https://animedekho.app/?trdekho=5&trid=56426&trtype=2",
+      "href": "#!"
+    },
+    {
+      "index": 8,
+      "name": "MirrorBot",
+      "encoded": "aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0zJnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+      "decoded": "https://animedekho.app/?trdekho=3&trid=56426&trtype=2",
+      "href": "#!"
+    },
+    {
+      "index": 9,
+      "name": "VidCloud",
+      "encoded": "aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0yJnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+      "decoded": "https://animedekho.app/?trdekho=2&trid=56426&trtype=2",
+      "href": "#!"
+    },
+    {
+      "index": 10,
+      "name": "SRuby",
+      "encoded": "aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0xJnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+      "decoded": "https://animedekho.app/?trdekho=1&trid=56426&trtype=2",
+      "href": "#!"
+    }
+  ],
+  "pages": [
+    {
+      "title": "Watch Online Captain Tsubasa Season 1 Episode 1 in Hindi | AnimeDekho",
+      "url": "https://animedekho.app/epi/captain-tsubasa-1x1/",
+      "frames": [
+        "https://animedekho.app/epi/captain-tsubasa-1x1/",
+        "about:blank",
+        "https://animedekho.app/embed/77240/1-1"
+      ],
+      "dom_urls": [
+        "https://animedekho.app/wp-content/plugins/search-in-place/css/codepeople_shearch_in_place.min.css?ver=1.5.2",
+        "https://animedekho.app/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.5",
+        "https://animedekho.app/wp-content/themes/toronites/resources/assets/css/pub.min.css?ver=1678090111",
+        "https://animedekho.app/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "https://animedekho.app/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+        "https://animedekho.app/wp-content/plugins/search-in-place/js/codepeople_shearch_in_place.min.js?ver=1.5.2",
+        "https://animedekho.app/wp-json/",
+        "https://animedekho.app/xmlrpc.php?rsd",
+        "https://animedekho.app/wp-content/uploads/2023/02/cropped-favicon-32x32.png",
+        "https://animedekho.app/wp-content/uploads/2023/02/cropped-favicon-192x192.png",
+        "https://animedekho.app/wp-content/uploads/2023/02/cropped-favicon-180x180.png",
+        "https://gmpg.org/xfn/11",
+        "https://www.googletagmanager.com/gtag/js?id=G-EJ4KLKMPZZ",
+        "https://animedekho.app/category/crunchyroll/",
+        "https://animedekho.app/category/anime/",
+        "https://animedekho.app/category/cartoon/",
+        "https://animedekho.app/serie/",
+        "https://animedekho.app/movies/",
+        "https://animedekho.app/category/hindi-dub/",
+        "https://animedekho.app/category/tamil/",
+        "https://animedekho.app/category/telugu/",
+        "https://hindisubanime.co/",
+        "https://hentaidekho.com/",
+        "https://onepace.co",
+        "https://animedekho.app/",
+        "https://animedekho.app/wp-content/uploads/2023/07/AnimeDekho-Logo-300x-1.png",
+        "https://animedekho.app/home/",
+        "https://animedekho.app/video-playing-error/",
+        "https://animedekho.app",
+        "https://animedekho.app/series",
+        "https://animedekho.app/serie/captain-tsubasa/",
+        "https://animedekho.app/epi/captain-tsubasa-1x1/aHR0cHM6Ly9hbmltZWRla2hvLmFwcC9lbWJlZC83NzI0MC8xLTE=",
+        "https://animedekho.app/epi/captain-tsubasa-1x1/aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0wJnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+        "https://animedekho.app/epi/captain-tsubasa-1x1/aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz00JnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+        "https://animedekho.app/epi/captain-tsubasa-1x1/aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz04JnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+        "https://animedekho.app/epi/captain-tsubasa-1x1/aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz02JnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+        "https://animedekho.app/epi/captain-tsubasa-1x1/aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz03JnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+        "https://animedekho.app/epi/captain-tsubasa-1x1/aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz01JnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+        "https://animedekho.app/epi/captain-tsubasa-1x1/aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0zJnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+        "https://animedekho.app/epi/captain-tsubasa-1x1/aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0yJnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+        "https://animedekho.app/epi/captain-tsubasa-1x1/aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0xJnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+        "https://animedekho.app/embed/77240/1-1",
+        "https://animedekho.app/epi/captain-tsubasa-1x2/",
+        "https://animedekho.app/download/dl1.php?url=https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz04JnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+        "https://animedekho.app/download/dl1.php?url=https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz02JnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+        "https://animedekho.app/download/dl1.php?url=https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz03JnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+        "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz04JnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+        "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz02JnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+        "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz03JnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+        "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0xMSZ0cmlkPTU2NDI2JnRydHlwZT0y",
+        "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz05JnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+        "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0xMCZ0cmlkPTU2NDI2JnRydHlwZT0y",
+        "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0zJnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+        "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0yJnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+        "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0wJnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+        "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0xJnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+        "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz00JnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+        "https://image.tmdb.org/t/p/w500/zHgc9nTXiP77qoy14BO7WUFTwkp.jpg",
+        "https://animedekho.app/category/anime-times/",
+        "https://animedekho.app/category/comedy/",
+        "https://animedekho.app/category/drama/",
+        "https://animedekho.app/category/shounen/",
+        "https://animedekho.app/category/sports/",
+        "https://animedekho.app/cast_tv/ayaka-fukuhara/",
+        "https://animedekho.app/cast_tv/kenichi-suzumura/",
+        "https://animedekho.app/cast_tv/mutsumi-tamura/",
+        "https://animedekho.app/cast_tv/takuya-sato/",
+        "https://animedekho.app/cast_tv/yuko-sanpei/",
+        "https://image.tmdb.org/t/p/w92/5ebcN4fDDk9QdGTvVrD7TIa18za.jpg",
+        "https://image.tmdb.org/t/p/w185/zrEDY1JXBPGG17XK054jzHXLFpr.jpg",
+        "https://animedekho.app/epi/captain-tsubasa-1x1/",
+        "https://image.tmdb.org/t/p/w185/rr8wTcSEE82HCmj8ZbFvXb5bs8x.jpg",
+        "https://image.tmdb.org/t/p/w185/vkbFyHUaXP1qRIfIbn6kqtIFOUZ.jpg",
+        "https://animedekho.app/epi/captain-tsubasa-1x3/",
+        "https://image.tmdb.org/t/p/w185/wmCjuBlDPiJq7ljyjCuvzoX7Bno.jpg",
+        "https://animedekho.app/epi/captain-tsubasa-1x4/",
+        "https://image.tmdb.org/t/p/w185/XCH5svpMfsk3hn3KnMqhgO8ggo.jpg",
+        "https://animedekho.app/epi/captain-tsubasa-1x5/",
+        "https://image.tmdb.org/t/p/w185/5H2CX319NaoUmiQfs2qWhMoJBSK.jpg",
+        "https://animedekho.app/epi/captain-tsubasa-1x6/",
+        "https://image.tmdb.org/t/p/w185/5dogAzfq77M3CICm376uX7CJUze.jpg",
+        "https://animedekho.app/epi/captain-tsubasa-1x7/",
+        "https://image.tmdb.org/t/p/w185/xoaEFtPbmWMxkb4OihC8DYZGszq.jpg",
+        "https://animedekho.app/epi/captain-tsubasa-1x8/",
+        "https://image.tmdb.org/t/p/w185/xiwZVQ1egfQmdVxp9QKTlAZfsmP.jpg",
+        "https://animedekho.app/epi/captain-tsubasa-1x9/",
+        "https://image.tmdb.org/t/p/w185/3xkBfZpYVY92QZ98v4qDeJQum63.jpg",
+        "https://animedekho.app/epi/captain-tsubasa-1x10/",
+        "https://image.tmdb.org/t/p/w185/hR5jLwALZbZaMgpUWASPmuEJLs9.jpg",
+        "https://animedekho.app/epi/captain-tsubasa-1x11/",
+        "https://image.tmdb.org/t/p/w185/gEmdXJCuMIu4llPtHdMzHvKnmJC.jpg",
+        "https://animedekho.app/epi/captain-tsubasa-1x12/",
+        "https://image.tmdb.org/t/p/w185/37Ek26F7HcazDXgNwHsQ1rw5rwv.jpg",
+        "https://animedekho.app/epi/captain-tsubasa-1x13/",
+        "https://image.tmdb.org/t/p/w185/kMC6mATguhqqP5DG6DdFHgPjryw.jpg",
+        "https://animedekho.app/epi/captain-tsubasa-1x14/",
+        "https://image.tmdb.org/t/p/w185/ySIVrgrED6FVTLcdK7dQAeoQhtd.jpg",
+        "https://animedekho.app/epi/captain-tsubasa-1x15/",
+        "https://image.tmdb.org/t/p/w185/GgEOQBR3lEp8R3enL9KwBnXzGY.jpg",
+        "https://animedekho.app/epi/captain-tsubasa-1x16/",
+        "https://image.tmdb.org/t/p/w185/9rlDhjs9wMhbpe0LYszPk3CABiu.jpg",
+        "https://animedekho.app/epi/captain-tsubasa-1x17/",
+        "https://image.tmdb.org/t/p/w185/9zLQi7nipzAtolG7qlO24tfsq2V.jpg",
+        "https://animedekho.app/epi/captain-tsubasa-1x18/",
+        "https://image.tmdb.org/t/p/w185/4d6j1zLJuAm28MBDLTO2fdJ821s.jpg",
+        "https://animedekho.app/epi/captain-tsubasa-1x19/",
+        "https://image.tmdb.org/t/p/w185/l3oOOWtQJKHAVDXi7XQysvMAfEZ.jpg",
+        "https://animedekho.app/epi/captain-tsubasa-1x20/",
+        "https://image.tmdb.org/t/p/w185/2DlyZt7ZOWf0y1SBSvQUkcblfrs.jpg",
+        "https://animedekho.app/epi/captain-tsubasa-1x21/",
+        "https://animedekho.app/tag/captain-tsubasa/",
+        "https://animedekho.app/letter/0-9",
+        "https://animedekho.app/letter/A",
+        "https://animedekho.app/letter/B",
+        "https://animedekho.app/letter/C",
+        "https://animedekho.app/letter/D",
+        "https://animedekho.app/letter/E",
+        "https://animedekho.app/letter/F",
+        "https://animedekho.app/letter/G",
+        "https://animedekho.app/letter/H",
+        "https://animedekho.app/letter/I",
+        "https://animedekho.app/letter/J",
+        "https://animedekho.app/letter/K",
+        "https://animedekho.app/letter/L",
+        "https://animedekho.app/letter/M",
+        "https://animedekho.app/letter/N",
+        "https://animedekho.app/letter/O",
+        "https://animedekho.app/letter/P",
+        "https://animedekho.app/letter/Q",
+        "https://animedekho.app/letter/R",
+        "https://animedekho.app/letter/S",
+        "https://animedekho.app/letter/T",
+        "https://animedekho.app/letter/U",
+        "https://animedekho.app/letter/V",
+        "https://animedekho.app/letter/W",
+        "https://animedekho.app/letter/X",
+        "https://animedekho.app/letter/Y",
+        "https://animedekho.app/letter/Z",
+        "https://hindisubanime.co/wp-content/uploads/2024/04/HindiSubbedAnime-logo-300.png",
+        "https://hentaidekho.com/wp-content/uploads/2025/03/hentaidekho_logo.png",
+        "https://animedekho.app/anime-dekho-android-app-download-apk/",
+        "https://animedekho.app/credits/",
+        "https://animedekho.app/privacy-policy/",
+        "https://animedekho.app/contact-us/",
+        "https://animedekho.app/dmca/",
+        "https://animedekho.co/dmca/",
+        "https://animedekho.app/wp-includes/js/dist/hooks.min.js?ver=dd5603f07f9220ed27f1",
+        "https://animedekho.app/wp-includes/js/dist/i18n.min.js?ver=c26c3dc7bed366793375",
+        "https://animedekho.app/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.5",
+        "https://animedekho.app/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.5",
+        "https://animedekho.app/wp-content/themes/toronites/js/my-ajax-script.js",
+        "https://animedekho.app/wp-content/themes/toronites/js/visited-epis2.js",
+        "https://animedekho.app/wp-content/themes/toronites/js/user-choice-4.js",
+        "https://animedekho.app/wp-content/themes/toronites/resources/assets/js/libs.min.js?ver=1635368204",
+        "https://animedekho.app/wp-content/themes/toronites/resources/assets/js/pub.min.js?ver=1636673886",
+        "https://t.me/animeupdatesindia",
+        "https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516"
+      ],
+      "performance_urls": [
+        "https://animedekho.app/cdn-cgi/speculation",
+        "https://animedekho.app/wp-content/plugins/search-in-place/css/codepeople_shearch_in_place.min.css?ver=1.5.2",
+        "https://animedekho.app/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.5",
+        "https://animedekho.app/wp-content/themes/toronites/resources/assets/css/pub.min.css?ver=1678090111",
+        "https://animedekho.app/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "https://animedekho.app/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+        "https://animedekho.app/wp-content/plugins/search-in-place/js/codepeople_shearch_in_place.min.js?ver=1.5.2",
+        "https://animedekho.app/wp-content/uploads/2023/07/AnimeDekho-Logo-300x-1.png",
+        "https://hindisubanime.co/wp-content/uploads/2024/04/HindiSubbedAnime-logo-300.png",
+        "https://hentaidekho.com/wp-content/uploads/2025/03/hentaidekho_logo.png",
+        "https://animedekho.app/wp-includes/js/dist/hooks.min.js?ver=dd5603f07f9220ed27f1",
+        "https://animedekho.app/wp-includes/js/dist/i18n.min.js?ver=c26c3dc7bed366793375",
+        "https://animedekho.app/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.5",
+        "https://animedekho.app/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.5",
+        "https://animedekho.app/wp-content/themes/toronites/js/my-ajax-script.js",
+        "https://animedekho.app/wp-content/themes/toronites/js/visited-epis2.js",
+        "https://animedekho.app/wp-content/themes/toronites/js/user-choice-4.js",
+        "https://animedekho.app/wp-content/themes/toronites/resources/assets/js/libs.min.js?ver=1635368204",
+        "https://animedekho.app/wp-content/themes/toronites/resources/assets/js/pub.min.js?ver=1636673886",
+        "https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516",
+        "https://animedekho.app/cf-fonts/v/montserrat/5.0.16/latin/wght/normal.woff2",
+        "https://animedekho.app/embed/77240/1-1",
+        "https://animedekho.app/wp-content/themes/toronites/resources/assets/fonts/fa-brands-400.woff"
+      ],
+      "runtime_urls": [
+        "https://animedekho.app/embed/77240/1-1"
+      ],
+      "candidate_urls": [
+        "https://animedekho.app/embed/77240/1-1",
+        "https://animedekho.app/video-playing-error/",
+        "https://animedekho.app/download/dl1.php?url=https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz04JnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+        "https://animedekho.app/download/dl1.php?url=https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz02JnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+        "https://animedekho.app/download/dl1.php?url=https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz03JnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+        "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz04JnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+        "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz02JnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+        "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz03JnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+        "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0xMSZ0cmlkPTU2NDI2JnRydHlwZT0y",
+        "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz05JnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+        "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0xMCZ0cmlkPTU2NDI2JnRydHlwZT0y",
+        "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0zJnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+        "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0yJnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+        "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0wJnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+        "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0xJnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+        "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz00JnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+        "https://animedekho.app/anime-dekho-android-app-download-apk/"
+      ]
+    }
+  ],
+  "network_events": [
+    {
+      "url": "https://animedekho.app/epi/captain-tsubasa-1x1/",
+      "source": "request",
+      "resource_type": "document",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "about:blank"
+    },
+    {
+      "url": "https://animedekho.app/epi/captain-tsubasa-1x1/",
+      "source": "response",
+      "resource_type": "document",
+      "content_type": "text/html; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "about:blank"
+    },
+    {
+      "url": "https://animedekho.app/cdn-cgi/speculation",
+      "source": "request",
+      "resource_type": "other",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/plugins/search-in-place/css/codepeople_shearch_in_place.min.css?ver=1.5.2",
+      "source": "request",
+      "resource_type": "stylesheet",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.5",
+      "source": "request",
+      "resource_type": "stylesheet",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/themes/toronites/resources/assets/css/pub.min.css?ver=1678090111",
+      "source": "request",
+      "resource_type": "stylesheet",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://animedekho.app/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://animedekho.app/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/plugins/search-in-place/js/codepeople_shearch_in_place.min.js?ver=1.5.2",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://www.googletagmanager.com/gtag/js?id=G-EJ4KLKMPZZ",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/uploads/2023/07/AnimeDekho-Logo-300x-1.png",
+      "source": "request",
+      "resource_type": "image",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://hindisubanime.co/wp-content/uploads/2024/04/HindiSubbedAnime-logo-300.png",
+      "source": "request",
+      "resource_type": "image",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://hentaidekho.com/wp-content/uploads/2025/03/hentaidekho_logo.png",
+      "source": "request",
+      "resource_type": "image",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://animedekho.app/wp-includes/js/dist/hooks.min.js?ver=dd5603f07f9220ed27f1",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://animedekho.app/wp-includes/js/dist/i18n.min.js?ver=c26c3dc7bed366793375",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.5",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.5",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/themes/toronites/js/my-ajax-script.js",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/themes/toronites/js/visited-epis2.js",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/themes/toronites/js/user-choice-4.js",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/themes/toronites/resources/assets/js/libs.min.js?ver=1635368204",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/themes/toronites/resources/assets/js/pub.min.js?ver=1636673886",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://animedekho.app/cdn-cgi/speculation",
+      "source": "response",
+      "resource_type": "other",
+      "content_type": "application/speculationrules+json",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/plugins/search-in-place/css/codepeople_shearch_in_place.min.css?ver=1.5.2",
+      "source": "response",
+      "resource_type": "stylesheet",
+      "content_type": "text/css; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.5",
+      "source": "response",
+      "resource_type": "stylesheet",
+      "content_type": "text/css; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/themes/toronites/resources/assets/css/pub.min.css?ver=1678090111",
+      "source": "response",
+      "resource_type": "stylesheet",
+      "content_type": "text/css; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://hindisubanime.co/wp-content/uploads/2024/04/HindiSubbedAnime-logo-300.png",
+      "source": "response",
+      "resource_type": "image",
+      "content_type": "image/png",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/uploads/2023/07/AnimeDekho-Logo-300x-1.png",
+      "source": "response",
+      "resource_type": "image",
+      "content_type": "image/png",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://animedekho.app/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "text/javascript; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/plugins/search-in-place/js/codepeople_shearch_in_place.min.js?ver=1.5.2",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "text/javascript; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://animedekho.app/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "text/javascript; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://animedekho.app/cf-fonts/v/montserrat/5.0.16/latin/wght/normal.woff2",
+      "source": "request",
+      "resource_type": "font",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/themes/toronites/resources/assets/fonts/fa-solid-900.woff",
+      "source": "request",
+      "resource_type": "font",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://animedekho.app/embed/77240/1-1",
+      "source": "request",
+      "resource_type": "document",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": ""
+    },
+    {
+      "url": "https://animedekho.app/wp-content/themes/toronites/resources/assets/fonts/fa-brands-400.woff",
+      "source": "request",
+      "resource_type": "font",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w500/zHgc9nTXiP77qoy14BO7WUFTwkp.jpg",
+      "source": "request",
+      "resource_type": "image",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w92/5ebcN4fDDk9QdGTvVrD7TIa18za.jpg",
+      "source": "request",
+      "resource_type": "image",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://animedekho.app/wp-includes/js/dist/hooks.min.js?ver=dd5603f07f9220ed27f1",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "text/javascript; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://animedekho.app/wp-includes/js/dist/i18n.min.js?ver=c26c3dc7bed366793375",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "text/javascript; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.5",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "text/javascript; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://hentaidekho.com/wp-content/uploads/2025/03/hentaidekho_logo.png",
+      "source": "response",
+      "resource_type": "image",
+      "content_type": "image/png",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://animedekho.app/embed/77240/1-1",
+      "source": "response",
+      "resource_type": "document",
+      "content_type": "text/html; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": ""
+    },
+    {
+      "url": "https://animedekho.app/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.5",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "text/javascript; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://egotisticexcavateplywood.com/on.js",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/embed/77240/1-1"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/themes/toronites/js/my-ajax-script.js",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "text/javascript; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "text/javascript;charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/embed/77240/1-1"
+    },
+    {
+      "url": "https://animedekho.app/cdn-cgi/challenge-platform/scripts/jsd/main.js",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "about:blank"
+    },
+    {
+      "url": "https://animedekho.app/cf-fonts/v/montserrat/5.0.16/latin/wght/normal.woff2",
+      "source": "response",
+      "resource_type": "font",
+      "content_type": "font/woff2",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/themes/toronites/js/user-choice-4.js",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "text/javascript; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://animedekho.app/cdn-cgi/challenge-platform/scripts/jsd/main.js",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": 302,
+      "frame_url": "about:blank"
+    },
+    {
+      "url": "https://animedekho.app/cdn-cgi/challenge-platform/h/g/scripts/jsd/a80f1640690f/main.js?",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "about:blank"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/themes/toronites/resources/assets/js/pub.min.js?ver=1636673886",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "text/javascript; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://animedekho.app/cdn-cgi/challenge-platform/h/g/scripts/jsd/a80f1640690f/main.js?",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "application/javascript; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "about:blank"
+    },
+    {
+      "url": "https://animedekho.app/cdn-cgi/challenge-platform/h/g/jsd/oneshot/a80f1640690f/0.930299828316257:1777299086:P7bDZ7I-M2zvPhq3oTZiI3bM6U5g0JvAqGfOhlMMOuM/9f2f4a4abe50a494",
+      "source": "request",
+      "resource_type": "xhr",
+      "content_type": "",
+      "method": "POST",
+      "status": null,
+      "frame_url": "about:blank"
+    },
+    {
+      "url": "https://egotisticexcavateplywood.com/on.js",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "application/javascript; charset=utf-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/embed/77240/1-1"
+    },
+    {
+      "url": "https://animedekho.app/cdn-cgi/challenge-platform/h/g/jsd/oneshot/a80f1640690f/0.930299828316257:1777299086:P7bDZ7I-M2zvPhq3oTZiI3bM6U5g0JvAqGfOhlMMOuM/9f2f4a4abe50a494",
+      "source": "response",
+      "resource_type": "xhr",
+      "content_type": "text/plain; charset=UTF-8",
+      "method": "POST",
+      "status": 200,
+      "frame_url": "about:blank"
+    },
+    {
+      "url": "https://animedekho.app/cdn-cgi/rum?",
+      "source": "request",
+      "resource_type": "xhr",
+      "content_type": "",
+      "method": "POST",
+      "status": null,
+      "frame_url": "https://animedekho.app/embed/77240/1-1"
+    },
+    {
+      "url": "https://egotisticexcavateplywood.com/check.html",
+      "source": "request",
+      "resource_type": "document",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": ""
+    },
+    {
+      "url": "https://animedekho.app/wp-content/themes/toronites/resources/assets/fonts/fa-brands-400.woff",
+      "source": "response",
+      "resource_type": "font",
+      "content_type": "font/woff",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/themes/toronites/resources/assets/js/libs.min.js?ver=1635368204",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "text/javascript; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://egotisticexcavateplywood.com/check.html",
+      "source": "response",
+      "resource_type": "document",
+      "content_type": "text/html; charset=utf-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": ""
+    },
+    {
+      "url": "https://animedekho.app/cdn-cgi/rum?",
+      "source": "response",
+      "resource_type": "xhr",
+      "content_type": "text/plain",
+      "method": "POST",
+      "status": 204,
+      "frame_url": "https://animedekho.app/embed/77240/1-1"
+    },
+    {
+      "url": "https://animedekho.app/wp-content/themes/toronites/js/visited-epis2.js",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "text/javascript; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://animedekho.app/?trdekho=0&trid=56426&trtype=2",
+      "source": "request",
+      "resource_type": "document",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "about:blank"
+    },
+    {
+      "url": "https://animedekho.app/cdn-cgi/challenge-platform/scripts/jsd/main.js",
+      "source": "response",
+      "resource_type": "script",
+      "content_type": "application/javascript; charset=UTF-8",
+      "method": "GET",
+      "status": 200,
+      "frame_url": "about:blank"
+    },
+    {
+      "url": "https://egotisticexcavateplywood.com/solid.gif?z=2095019&nojs=0&bavar=0&febuild=1.1.45-st&t=0&wcks=1&wgl=1&cnvs=1&os=-360&tz=UTC+360&ss=1&ls=1&bb=0&cti=2&fn=3&es=15&ge=2&th=yLrPCW5BWuvD&pcs=2&lang=en-US&pf=Win32&cd=24&vcv=Google%20Inc.%20(Google)&vcn=ANGLE%20(Google,%20Vulkan%201.3.0%20(SwiftShader%20Device%20(Subzero)%20(0x0000C0DE)),%20SwiftShader%20driver)&psr=oe5z9UWaHR0cHM6Ly9hbmltZWRla2hvLmFwcC9lcGkvY2FwdGFpbi10c3ViYXNhLTF4MS8&ix=0&x=801&y=801&md=0&psu=alTSeVJaHR0cHM6Ly9hbmltZWRla2hvLmFwcC9lbWJlZC83NzI0MC8xLTE&afid=960902603866372&dl=10&eclog=0&snc=0&ssc=0&vp=0&pkw=0&pload=3839&rlp=%5B0%2C3.0999999998603016%2C1412.4000000001397%2C143.10000000009313%2C2410.8000000000466%2C3990.399999999907%2C2346.2999999998137%2C2262.899999999907%2C0%5D&srw=1280&srh=720&im=1&cha=x86&chb=64&chbr=%22Not%3AA-Brand%22%3Bv%3D%2299%22%2C%20%22HeadlessChrome%22%3Bv%3D%22145%22%2C%20%22Chromium%22%3Bv%3D%22145%22&chf=%22Not%3AA-Brand%22%3Bv%3D%2299.0.0.0%22%2C%20%22HeadlessChrome%22%3Bv%3D%22145.0.7632.6%22%2C%20%22Chromium%22%3Bv%3D%22145.0.7632.6%22&chm=false&chmd=&chp=Windows&chv=19.0.0&cs=5",
+      "source": "request",
+      "resource_type": "ping",
+      "content_type": "",
+      "method": "POST",
+      "status": null,
+      "frame_url": "https://animedekho.app/embed/77240/1-1"
+    },
+    {
+      "url": "https://egotisticexcavateplywood.com/get/2095019?id=2095019&jp=_clbixvsdixkuopuegxwafg&dr=49&cuaa=1&nojs=0&bavar=0&febuild=1.1.45-st&t=0&wcks=1&wgl=1&cnvs=1&os=-360&tz=UTC+360&ss=1&ls=1&bb=0&cti=2&fn=3&es=15&ge=2&th=yLrPCW5BWuvD&pcs=2&lang=en-US&pf=Win32&cd=24&vcv=Google%20Inc.%20(Google)&vcn=ANGLE%20(Google,%20Vulkan%201.3.0%20(SwiftShader%20Device%20(Subzero)%20(0x0000C0DE)),%20SwiftShader%20driver)&psr=oe5z9UWaHR0cHM6Ly9hbmltZWRla2hvLmFwcC9lcGkvY2FwdGFpbi10c3ViYXNhLTF4MS8&ix=0&x=801&y=801&md=0&psu=alTSeVJaHR0cHM6Ly9hbmltZWRla2hvLmFwcC9lbWJlZC83NzI0MC8xLTE&afid=960902603866372&dl=10&eclog=0&snc=0&ssc=0&vp=0&pkw=0&pload=3839&rlp=%5B0%2C3.0999999998603016%2C1412.4000000001397%2C143.10000000009313%2C2410.8000000000466%2C3990.399999999907%2C2346.2999999998137%2C2262.899999999907%2C0%5D&srw=1280&srh=720&im=1&cha=x86&chb=64&chbr=%22Not%3AA-Brand%22%3Bv%3D%2299%22%2C%20%22HeadlessChrome%22%3Bv%3D%22145%22%2C%20%22Chromium%22%3Bv%3D%22145%22&chf=%22Not%3AA-Brand%22%3Bv%3D%2299.0.0.0%22%2C%20%22HeadlessChrome%22%3Bv%3D%22145.0.7632.6%22%2C%20%22Chromium%22%3Bv%3D%22145.0.7632.6%22&chm=false&chmd=&chp=Windows&chv=19.0.0&cs=5&uf=0",
+      "source": "request",
+      "resource_type": "script",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/embed/77240/1-1"
+    },
+    {
+      "url": "https://animedekho.app/wp-admin/admin-ajax.php",
+      "source": "request",
+      "resource_type": "xhr",
+      "content_type": "",
+      "method": "POST",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w185/zrEDY1JXBPGG17XK054jzHXLFpr.jpg",
+      "source": "request",
+      "resource_type": "image",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w185/rr8wTcSEE82HCmj8ZbFvXb5bs8x.jpg",
+      "source": "request",
+      "resource_type": "image",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w185/vkbFyHUaXP1qRIfIbn6kqtIFOUZ.jpg",
+      "source": "request",
+      "resource_type": "image",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w185/wmCjuBlDPiJq7ljyjCuvzoX7Bno.jpg",
+      "source": "request",
+      "resource_type": "image",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w185/XCH5svpMfsk3hn3KnMqhgO8ggo.jpg",
+      "source": "request",
+      "resource_type": "image",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w185/5H2CX319NaoUmiQfs2qWhMoJBSK.jpg",
+      "source": "request",
+      "resource_type": "image",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w185/5dogAzfq77M3CICm376uX7CJUze.jpg",
+      "source": "request",
+      "resource_type": "image",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w185/xoaEFtPbmWMxkb4OihC8DYZGszq.jpg",
+      "source": "request",
+      "resource_type": "image",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w185/xiwZVQ1egfQmdVxp9QKTlAZfsmP.jpg",
+      "source": "request",
+      "resource_type": "image",
+      "content_type": "",
+      "method": "GET",
+      "status": null,
+      "frame_url": "https://animedekho.app/epi/captain-tsubasa-1x1/"
+    },
+    {
+      "url": "https://animedekho.app/cdn-cgi/challenge-platform/h/g/jsd/oneshot/a80f1640690f/0.930299828316257:1777299086:P7bDZ7I-M2zvPhq3oTZiI3bM6U5g0JvAqGfOhlMMOuM/9f2f49d4b805a48e",
+      "source": "request",
+      "resource_type": "xhr",
+      "content_type": "",
+      "method": "POST",
+      "status": null,
+      "frame_url": "about:blank"
+    }
+  ],
+  "network_candidate_urls": [
+    "https://animedekho.app/embed/77240/1-1",
+    "https://egotisticexcavateplywood.com/check.html",
+    "https://animedekho.app/?trdekho=0&trid=56426&trtype=2",
+    "https://animedekho.app/wp-admin/admin-ajax.php"
+  ],
+  "candidate_details": [
+    {
+      "url": "https://animedekho.app/embed/77240/1-1",
+      "score": 101,
+      "sources": [
+        "request",
+        "response",
+        "frame",
+        "dom",
+        "runtime",
+        "performance",
+        "server-option"
+      ],
+      "resource_types": [
+        "document",
+        "iframe",
+        "media",
+        "other"
+      ],
+      "content_types": [
+        "text/html; charset=UTF-8"
+      ],
+      "reasons": [
+        "network-document",
+        "provider-hint",
+        "response",
+        "network-iframe",
+        "frame",
+        "network-media",
+        "runtime"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0zJnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+      "score": 52,
+      "sources": [
+        "dom"
+      ],
+      "resource_types": [],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "has-query",
+        "direct-video-hint"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0yJnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+      "score": 52,
+      "sources": [
+        "dom"
+      ],
+      "resource_types": [],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "has-query",
+        "direct-video-hint"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0xMSZ0cmlkPTU2NDI2JnRydHlwZT0y",
+      "score": 52,
+      "sources": [
+        "dom"
+      ],
+      "resource_types": [],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "has-query",
+        "direct-video-hint"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0xMCZ0cmlkPTU2NDI2JnRydHlwZT0y",
+      "score": 52,
+      "sources": [
+        "dom"
+      ],
+      "resource_types": [],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "has-query",
+        "direct-video-hint"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0xJnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+      "score": 52,
+      "sources": [
+        "dom"
+      ],
+      "resource_types": [],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "has-query",
+        "direct-video-hint"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0wJnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+      "score": 52,
+      "sources": [
+        "dom"
+      ],
+      "resource_types": [],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "has-query",
+        "direct-video-hint"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz05JnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+      "score": 52,
+      "sources": [
+        "dom"
+      ],
+      "resource_types": [],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "has-query",
+        "direct-video-hint"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz04JnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+      "score": 52,
+      "sources": [
+        "dom"
+      ],
+      "resource_types": [],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "has-query",
+        "direct-video-hint"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz03JnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+      "score": 52,
+      "sources": [
+        "dom"
+      ],
+      "resource_types": [],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "has-query",
+        "direct-video-hint"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz02JnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+      "score": 52,
+      "sources": [
+        "dom"
+      ],
+      "resource_types": [],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "has-query",
+        "direct-video-hint"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz00JnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+      "score": 52,
+      "sources": [
+        "dom"
+      ],
+      "resource_types": [],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "has-query",
+        "direct-video-hint"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/download/dl1.php?url=https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz04JnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+      "score": 52,
+      "sources": [
+        "dom"
+      ],
+      "resource_types": [],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "has-query",
+        "direct-video-hint"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/download/dl1.php?url=https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz03JnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+      "score": 52,
+      "sources": [
+        "dom"
+      ],
+      "resource_types": [],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "has-query",
+        "direct-video-hint"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/download/dl1.php?url=https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz02JnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+      "score": 52,
+      "sources": [
+        "dom"
+      ],
+      "resource_types": [],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "has-query",
+        "direct-video-hint"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/?trdekho=0&trid=56426&trtype=2",
+      "score": 32,
+      "sources": [
+        "request",
+        "server-option"
+      ],
+      "resource_types": [
+        "document",
+        "iframe"
+      ],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "network-document",
+        "has-query",
+        "network-iframe"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/?trdekho=8&trid=56426&trtype=2",
+      "score": 32,
+      "sources": [
+        "server-option"
+      ],
+      "resource_types": [
+        "iframe"
+      ],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "network-iframe",
+        "has-query"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/?trdekho=7&trid=56426&trtype=2",
+      "score": 32,
+      "sources": [
+        "server-option"
+      ],
+      "resource_types": [
+        "iframe"
+      ],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "network-iframe",
+        "has-query"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/?trdekho=6&trid=56426&trtype=2",
+      "score": 32,
+      "sources": [
+        "server-option"
+      ],
+      "resource_types": [
+        "iframe"
+      ],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "network-iframe",
+        "has-query"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/?trdekho=5&trid=56426&trtype=2",
+      "score": 32,
+      "sources": [
+        "server-option"
+      ],
+      "resource_types": [
+        "iframe"
+      ],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "network-iframe",
+        "has-query"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/?trdekho=4&trid=56426&trtype=2",
+      "score": 32,
+      "sources": [
+        "server-option"
+      ],
+      "resource_types": [
+        "iframe"
+      ],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "network-iframe",
+        "has-query"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/?trdekho=3&trid=56426&trtype=2",
+      "score": 32,
+      "sources": [
+        "server-option"
+      ],
+      "resource_types": [
+        "iframe"
+      ],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "network-iframe",
+        "has-query"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/?trdekho=2&trid=56426&trtype=2",
+      "score": 32,
+      "sources": [
+        "server-option"
+      ],
+      "resource_types": [
+        "iframe"
+      ],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "network-iframe",
+        "has-query"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/?trdekho=1&trid=56426&trtype=2",
+      "score": 32,
+      "sources": [
+        "server-option"
+      ],
+      "resource_types": [
+        "iframe"
+      ],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "network-iframe",
+        "has-query"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/wp-admin/admin-ajax.php",
+      "score": 30,
+      "sources": [
+        "request"
+      ],
+      "resource_types": [
+        "xhr"
+      ],
+      "content_types": [],
+      "reasons": [
+        "soft-hint",
+        "network-xhr"
+      ]
+    },
+    {
+      "url": "https://egotisticexcavateplywood.com/check.html",
+      "score": 28,
+      "sources": [
+        "request",
+        "response"
+      ],
+      "resource_types": [
+        "document"
+      ],
+      "content_types": [
+        "text/html; charset=utf-8"
+      ],
+      "reasons": [
+        "network-document",
+        "cross-origin",
+        "response"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/video-playing-error/",
+      "score": 18,
+      "sources": [
+        "dom"
+      ],
+      "resource_types": [],
+      "content_types": [],
+      "reasons": [
+        "soft-hint"
+      ]
+    },
+    {
+      "url": "https://animedekho.app/anime-dekho-android-app-download-apk/",
+      "score": 18,
+      "sources": [
+        "dom"
+      ],
+      "resource_types": [],
+      "content_types": [],
+      "reasons": [
+        "soft-hint"
+      ]
+    },
+    {
+      "url": "https://t.me/animeupdatesindia",
+      "score": 12,
+      "sources": [
+        "dom"
+      ],
+      "resource_types": [],
+      "content_types": [],
+      "reasons": [
+        "cross-origin"
+      ]
+    },
+    {
+      "url": "https://hindisubanime.co/",
+      "score": 12,
+      "sources": [
+        "dom"
+      ],
+      "resource_types": [],
+      "content_types": [],
+      "reasons": [
+        "cross-origin"
+      ]
+    },
+    {
+      "url": "https://hentaidekho.com/",
+      "score": 12,
+      "sources": [
+        "dom"
+      ],
+      "resource_types": [],
+      "content_types": [],
+      "reasons": [
+        "cross-origin"
+      ]
+    },
+    {
+      "url": "https://gmpg.org/xfn/11",
+      "score": 12,
+      "sources": [
+        "dom"
+      ],
+      "resource_types": [],
+      "content_types": [],
+      "reasons": [
+        "cross-origin"
+      ]
+    },
+    {
+      "url": "https://animedekho.co/dmca/",
+      "score": 12,
+      "sources": [
+        "dom"
+      ],
+      "resource_types": [],
+      "content_types": [],
+      "reasons": [
+        "cross-origin"
+      ]
+    }
+  ],
+  "candidate_embed_urls": [
+    "https://animedekho.app/embed/77240/1-1",
+    "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0zJnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+    "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0yJnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+    "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0xMSZ0cmlkPTU2NDI2JnRydHlwZT0y",
+    "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0xMCZ0cmlkPTU2NDI2JnRydHlwZT0y",
+    "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0xJnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+    "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz0wJnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+    "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz05JnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+    "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz04JnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+    "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz03JnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+    "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz02JnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+    "https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz00JnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+    "https://animedekho.app/download/dl1.php?url=https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz04JnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+    "https://animedekho.app/download/dl1.php?url=https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz03JnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+    "https://animedekho.app/download/dl1.php?url=https://animedekho.app/download/dl2.php?url=aHR0cHM6Ly9hbmltZWRla2hvLmFwcC8/dHJkZWtobz02JnRyaWQ9NTY0MjYmdHJ0eXBlPTI=",
+    "https://animedekho.app/?trdekho=0&trid=56426&trtype=2",
+    "https://animedekho.app/?trdekho=8&trid=56426&trtype=2",
+    "https://animedekho.app/?trdekho=7&trid=56426&trtype=2",
+    "https://animedekho.app/?trdekho=6&trid=56426&trtype=2",
+    "https://animedekho.app/?trdekho=5&trid=56426&trtype=2",
+    "https://animedekho.app/?trdekho=4&trid=56426&trtype=2",
+    "https://animedekho.app/?trdekho=3&trid=56426&trtype=2",
+    "https://animedekho.app/?trdekho=2&trid=56426&trtype=2",
+    "https://animedekho.app/?trdekho=1&trid=56426&trtype=2",
+    "https://animedekho.app/wp-admin/admin-ajax.php",
+    "https://egotisticexcavateplywood.com/check.html",
+    "https://animedekho.app/video-playing-error/",
+    "https://animedekho.app/anime-dekho-android-app-download-apk/",
+    "https://t.me/animeupdatesindia",
+    "https://hindisubanime.co/",
+    "https://hentaidekho.com/",
+    "https://gmpg.org/xfn/11",
+    "https://animedekho.co/dmca/"
+  ]
+}

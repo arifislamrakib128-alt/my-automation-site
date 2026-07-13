@@ -1,0 +1,8 @@
+episodes	status	title	url
+925	REMAINING	Shinchan	https://animedekho.app/serie/shin-chan-all/
+883	REMAINING	Doraemon	https://animedekho.app/serie/doraemon-all/
+379	REMAINING	Perman	https://animedekho.app/serie/perman/
+360	REMAINING	Naruto Shippuden	https://animedekho.app/serie/naruto-shippuden-hindi-tamil-telugu/
+278	REMAINING	Detective Conan	https://animedekho.app/serie/detective-conan/
+277	REMAINING	Fairy Tail	https://animedekho.app/serie/fairy-tail/
+276	REMAINING	Perman [Remastered]	https://animedekho.app/serie/perman-remastered/

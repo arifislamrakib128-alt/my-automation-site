@@ -1,0 +1,20 @@
+{
+  "total_cards": 15,
+  "pages": [
+    {
+      "page": 1,
+      "url": "https://animedekho.app/serie/",
+      "cards_on_page": 15,
+      "new_cards": 15,
+      "total_seen": 15
+    },
+    {
+      "page": 2,
+      "url": "https://animedekho.app/serie/page/2/",
+      "cards_on_page": 15,
+      "new_cards": 0,
+      "total_seen": 15
+    }
+  ],
+  "errors": []
+}

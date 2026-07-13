@@ -1,0 +1,188 @@
+AIR FULL WORKFLOW PLAN
+Date: 2026-05-26
+
+Goal:
+- Telegram/source message theke movie/episode detect.
+- Allowed/public download link diye file download.
+- File local PC te process/convert/split.
+- Own upload server/provider e upload.
+- Stable embed link generate.
+- Website API128 diye movie/episode source + download row add.
+
+Current project capability:
+1. AIR main bot
+   File: airdw.py
+   It can:
+   - Watch SOURCE_CHANNEL for MovieLinkBD URL.
+   - Open public download page and click available download button.
+   - Download file into movie_downloads job folder.
+   - Convert or split video using ffmpeg.
+   - Upload output to Telegram using Local Bot API or browser fallback.
+   - Build Telegram message link / bot start link.
+   - Clean local files after confirmed upload.
+
+2. AIR launcher
+   File: air.py
+   It can:
+   - Start main AIR bot.
+   - Start web watcher bot.
+   - Stop/restart/check status.
+   - Run one local file/folder/URL target.
+
+3. Website watcher bot
+   File: air_channel_web_uploader_bot.py
+   It can:
+   - Watch source Telegram chat/private bot messages.
+   - Parse caption/title.
+   - Detect movie vs series episode from labels like "Title - S01E01 - air automation".
+   - Call API128 client.
+   - Add source/embed row.
+   - Add download rows from Telegram deeplink or provided URLs.
+
+   Current limitation:
+   - It uses one fixed default embed URL unless a real embed URL is supplied.
+   - It does not yet upload to Dood/Hydrax/O5/MKVC server by API.
+
+4. API128 client
+   File: ovoo_air128_client.py
+   It can:
+   - Search/import movie/series/episode by TMDB/name.
+   - Add movie/episode source links.
+   - Add movie/episode download links.
+   - Parse raw labels automatically.
+
+5. AnimeDekho uploader
+   Folder: anime all auto uplader
+   It can:
+   - Scan AnimeDekho cards/episodes.
+   - Upload/update API128 anime episode embeds.
+   - Audit OK/partial/remaining cards.
+
+Important rule:
+- 24 hour iframe/watch links should not be saved as final embed.
+- If the link expires, site video will break.
+- Final site should use stable embed from own authorized provider/API upload.
+
+Legal/safe boundary:
+- Do not extract hidden/protected direct stream source from third-party players.
+- Use public/allowed download button, your own files, or official provider APIs.
+
+Best final chain:
+1. Telegram source message arrives.
+2. AIR detects title/caption and download URL.
+3. AIR downloads file only through visible/allowed download route.
+4. AIR checks file name, quality, size, season/episode.
+5. AIR uploads file to chosen provider using official API.
+   Examples of provider adapter names to build:
+   - provider_dood_api.py
+   - provider_hydrax_api.py
+   - provider_o5_api.py
+   - provider_mkvc_api.py
+6. Provider returns stable embed URL.
+7. API128 client saves:
+   - source_type = embed
+   - video_url = provider embed URL
+   - valid server name = provider/server label
+8. API128 client also saves download row if needed.
+9. Bot replies with:
+   - title
+   - episode/movie detected
+   - provider upload OK/FAIL
+   - website add OK/FAIL
+   - final watch URL
+10. Job summary stays in movie_downloads/job_summary.txt.
+
+Where it can fail:
+- Source caption has wrong title or season/episode format.
+- Download page button missing or expired.
+- File too large for free disk.
+- ffmpeg conversion fails.
+- Provider API rate limit or upload timeout.
+- Provider returns temporary link instead of permanent embed.
+- API128 cannot find/import title from TMDB.
+- Wrong server label creates broken UI/server tabs.
+- Duplicate source rows if same episode is uploaded repeatedly.
+- cPanel disk is small, so large video files should not be hosted directly on cPanel.
+
+Commands:
+1. Start everything:
+   python air.py
+
+2. Restart everything:
+   python air.py restart
+
+3. Check running state:
+   python air.py status
+
+4. Stop AIR bots:
+   python air.py stop
+
+5. Process one local video:
+   python air.py "C:\path\to\video.mkv"
+
+6. Process one folder:
+   python air.py "C:\path\to\folder"
+
+7. Process one URL:
+   python airdw.py "https://example.com/watch-or-download-page"
+
+8. Start Local Bot API only:
+   local_bot_api\start_local_bot_api.bat
+
+9. API128 status:
+   python ovoo_air128_client.py status
+
+10. Add/import source by raw label:
+   python ovoo_air128_client.py auto_label "Title - S01E01 - air automation" "https://embed-link" embed
+
+11. Add download row by raw label:
+   python ovoo_air128_client.py auto_download_label "Title - S01E01 - air automation" "1080p" "500 MB" "https://download-link"
+
+12. Add source + download together:
+   python ovoo_air128_client.py auto_full_label "Title - S01E01 - air automation" "https://embed-link" embed "1080p" "500 MB" "https://download-link"
+
+AnimeDekho commands:
+- Status: anime all auto uplader\UPLOAD_STATUS_LIVE.bat
+- Stop chain: anime all auto uplader\STOP_UPLOAD_CHAIN.bat
+- Bulk embed chain: anime all auto uplader\START_BULK_EMBED_UPLOAD_CHAIN.bat
+- Clean chain: anime all auto uplader\START_CLEAN_UPLOAD_CHAIN.bat
+
+Next coding tasks needed:
+1. Add provider API adapter layer.
+2. Add config file for provider API keys, not hardcoded in scripts.
+3. Change web watcher so it waits for provider upload result before API128 source save.
+4. Add stable server label mapping.
+5. Add duplicate guard: same movie/episode/source already exists -> update/skip.
+6. Add final report JSON/CSV: downloaded, provider uploaded, API128 saved, failed.
+7. Add retry queue for failed uploads.
+
+Recommended final report fields:
+- raw_label
+- content_type movie/episode
+- title
+- season
+- episode
+- source_url
+- local_file
+- provider
+- provider_file_id
+- embed_url
+- download_url
+- api128_result
+- final_watch_url
+- status
+- error
+- created_at
+
+Current plan percent:
+- Existing AIR/Telegram/download/upload base: about 60%
+- Website API128 add source/download: about 70%
+- AnimeDekho bulk sync: about 98% from latest old audit
+- Stable provider API embed workflow: about 20%, because provider adapter is not built yet
+- Full final automation from Telegram to stable site embed: about 45-55%
+
+Best next step:
+- Choose provider first: Dood/Hydrax/O5/MKVC.
+- Give official API key + upload endpoint docs/page.
+- Build one provider adapter and test with one small file.
+- After one provider works, connect it into air_channel_web_uploader_bot.py and airdw.py.
